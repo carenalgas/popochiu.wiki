@@ -1,3 +1,5 @@
+![cover](https://github.com/mapedorr/popochiu/blob/main/imgs/popochiu_hero.png "Popochiu")
+
 **Popochiu is a Godot addon for creating 2D point n' click and graphic adventure games.**
 
 It is inspired in [Adventure Game Studio](https://www.adventuregamestudio.co.uk/) and Unity's tool [PowerQuest](https://powerhoof.itch.io/powerquest).
