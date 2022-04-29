@@ -16,19 +16,23 @@ Popochiu works on Godot 3.3 and later versions.
    > If you don't know where your project is, right-click the _**res://**_ folder in the **FileSystem** dock and then select _**Open in File Manager**_.
 3. Enable the plugin: _**Project > Project Settings... > Plugins**_ (the tab on the top). Click on the _**Enable**_ checkbox.
 4. A popup will ask you to restart Godot. Close the **Project Settings** window and then _**Project > Reload Current Project**_.
-5. You'll see the Popochiu dock at the right.
+5. You'll see the Popochiu dock at the right. And this message in the **Output** panel.
+```
+[es] Estás usando Popochiu, un plugin para crear juegos point n' click
+[en] You're using Popochiu, a plugin for making point n' click games
+▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ \( o )3(o)/ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+```
 
 # Popochiu dock (quick view)
 
-![installation-first_time_dock](https://user-images.githubusercontent.com/4536477/165502070-0a90a65b-20bd-4224-a918-24751e59c7ab.png)
+![Popochiu dock empty](https://user-images.githubusercontent.com/4536477/165502070-0a90a65b-20bd-4224-a918-24751e59c7ab.png)
 
 ## Main tab
-Shows the ![room](https://user-images.githubusercontent.com/4536477/165503374-7c54c91f-cb93-4e6a-a33e-814a77e4f499.png) Rooms, Characters, Inventory items and Dialog trees in your game. You can think of it as the hub for your project. In each group you'll see a button to create the corresponding scene for each type (in the screenshot above, to see those buttons one have to click the group header).
+Shows the Rooms, Characters, Inventory items and Dialog trees in your game. You can think of it as the hub for your project. In each group you'll see a button to create ➕ the corresponding scene for each type (in the screenshot above, to see those buttons one have to click the group header).
 
-![dock_quick_view-tab_main](https://user-images.githubusercontent.com/4536477/165510846-987e071b-904b-4be6-bb59-105c3eeac8c4.png)
+![Popochiu Main tab](https://user-images.githubusercontent.com/4536477/165510846-987e071b-904b-4be6-bb59-105c3eeac8c4.png)
 
-Some actions to highlight here:
-
+Things to highlight here:
 * To go to the folder (in the **FileSystem** dock) where the files for each object are placed, click the corresponding row. In the screenshot, the **Beetle** character shows this.
 * Click the 🎬 icon to open the object's scene file (**.tscn**) in the Editor.
 * Use the three vertical dots button to open the actions menu for each type. Some actions will appear for specific objects, but others are common to everyone:
@@ -39,9 +43,14 @@ Some actions to highlight here:
 
 ## Room tab
 
-![dock_quick_view-tab_room](https://user-images.githubusercontent.com/4536477/165507677-96cf3886-5e69-4c73-9df2-87219bff26b4.png)
+Shows the Props, Hotspots, Regions and Points (not working at the moment) in the Room that is being edited in the Editor. The props, hotspots and regions groups have a create ➕ button that will allow you to create a node of each type. The name of the room appears on the top with a blue background.
 
-Shows you the nodes in a specific Room grouped by Props, Hotspots, Regions and Points. We will see this in detail later.
+![Popochiu Room tab](https://user-images.githubusercontent.com/4536477/165951991-02780465-2f0f-417d-9aa3-bec73f3097fa.png)
+
+Things to highlight here:
+* If you click a row in any group the corresponding node in the scene tree will be selected. Therefore the view in the Editor will change to 2D to show you the node. In the screenshot below that is shown in the Whisky prop.
+* If you double-click a row in any group it will open the script for that node.
+* The three vertical dots button opens a context menu for each type. At the moment you can only 🗑️ Remove the node from the scene (this option allows you to delete all the files in the system too!).
 
 ## Audio tab
 
