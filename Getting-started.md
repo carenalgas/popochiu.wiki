@@ -54,6 +54,7 @@ Things to highlight here:
 
 ## Audio tab
 
-To do...
+![dock_quick_view-tab_audio](https://user-images.githubusercontent.com/4536477/165959875-4c52852e-2b0e-48bf-9456-6c26dc108fba.png)
+
 
 
