@@ -68,5 +68,59 @@ Things to highlight in the screenshot:
 * Popochiu uses a set fo prefixes to automatically categorize the files for you: mx_ (for music), sfx_ (for sound effects), vo_ (for voices), and (ui_) for graphic interface sounds.
 * New audio files will be automatically scanned if you add them while the Editor is open. But the 🔍 **Search audio files** button is there in case your files doesn't appear.
 
- 
+## Settings tab
 
+Here you can change the transition color when moving between rooms or skipping a cutscene.
+
+![dock_quick_view-tab_settings](https://user-images.githubusercontent.com/4536477/166223014-b090f347-fbfd-47d8-9219-1e1abb5e42a4.png)
+
+# Popochiu core (quick view)
+
+When scripting, Popochiu gives you access to functions that will help you to make an adventure game. Those functions are split between Engine (**E**), Character (**C**), Inventory (**I**), Dialog (**D**), Audio (**A**), Graphic interface (**G**), and Cursor (**Cursor**). The letters are the names you have to use when writting code. Those are Singleton classes you can use in any script.
+
+**Let's see examples of each one:**
+
+* **E. (for Engine).** Is the shortcut for `Popochiu.gd`. It is the system main class, and is in charge of a making the game you build to work.
+```gdscript
+E.goto_room('FirstFloor')
+E.run(['Player: Hi', 'Player: How is it going?'])
+E.wait(3)
+E.current_room.get_props()
+E.runnable(self, 'open_vault', [], 'completed')
+```
+* **C. (for Character).** The shortcut for `ICharacter.gd`. The singleton that you can use to make characters do actions.
+```gdscript
+C.walk_to_clicked()
+C.player_say('My scythe!')
+C.get_character('Glottis')
+C.character_say('Glottis', 'Ey! Manny')
+```
+* **I. (for Inventory).** The shortcut for `IInventory.gd`. Use it to handle the inventory.
+```gdscript
+I.add_item('Key')
+I.add_item_as_active('CeremonialBread')
+I.remove_item('Beer')
+I.set_active_item('ChewingGum')
+```
+* **D. (for Dialog).** The shortcut for `IDialog.gd`. Use it to start branching dialog.
+```gdscript
+D.show_dialog('Welcome')
+```
+* **A. (for Audio).** The shortcut for `AudioManager.gd`. Use it to play music and sounds.
+```gdscript
+A.play({cue = 'sfx_open_door'})
+A.play_music('mx_shop', true, 1.2, true)
+A.change_cue_pitch('sfx_alarm', 2.1)
+```
+* **G. (for Graphic interface).** The shortcut for `IGraphicInterface.gd`. Use it to show or hide elements in the graphic interface.
+```gdscript
+G.hide_interface()
+G.show_history()
+G.show_inventory()
+```
+* **Cursor. (for the mouse pointer).** The shortcut for `Cursor.tscn`. Use it to show or hide the mouse pointer.
+```gdscript
+Cursor.set_cursor(Cursor.Type.WAIT)
+Cursor.toggle_visibility(false)
+Cursor.block()
+```
