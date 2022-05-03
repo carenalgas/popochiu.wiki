@@ -2,7 +2,7 @@
 
 ### Get Godot
 Popochiu works on Godot 3.3 and later versions.
-> This steps are for a Windows setup and a new Godot user. If you have experience with Godot, and with using addons, jump to Popochiu dock (quick view)
+> This steps are for a Windows setup and a new Godot user. If you have experience with Godot, and with using addons, jump to [Popochiu dock (quick view)](./Getting-started#popochiu-dock-quick-view)
 1. Download the latest version of the engine [here](https://godotengine.org/download).
 2. Unzip its content and open the **.exe** file.
 3. Create a new project by clicking the _**New project**_ button.
