@@ -31,6 +31,31 @@ The basic elements every Popochiu room has are:
 - **Points**: [Position2D](https://docs.godotengine.org/en/stable/classes/class_position2d.html) nodes one can use to make the PC move to.
 - **WalkableAreas**: the [Navigation2D](https://docs.godotengine.org/en/stable/classes/class_navigation2d.html) that defines the area Godot will use to make our character move through the room.
 
+In the **FileSystem** panel you should see something like this:
+
+![03-making_little_game-04-room_101_filesystem](https://user-images.githubusercontent.com/4536477/166445657-4239c1d2-1a4c-49ae-b0e2-03fc2b130bf6.png)
+
 ## Adding visual elements
-bla bla bla
+
+Now lets add some _Props_ to our room. When you open a _Popochiu Room_ in the Editor the Room tab is autoselected in the dock. Because the room we just created was automatically opened, the Room tab should now be selected. Click on the ![icon_prop](https://user-images.githubusercontent.com/4536477/166449207-ccef669f-a041-46bc-bdd3-8534565df644.png) **Props** category, and then click the **+ Create prop** button.
+
+![03-making_little_game-05-create_prop](https://user-images.githubusercontent.com/4536477/166449307-61dd4b90-02df-4b62-a3ed-89e0cfbce59d.png)
+
+The popup to create a **Prop** appears. This will be the background image of our 101 room, so it won't has interaction. Give a name to the **Prop** (in this case Bg, a short version of Background), and then click **OK**.
+
+![03-making_little_game-06-create_prop_popup](https://user-images.githubusercontent.com/4536477/166450177-bce8293b-1bd2-40d3-883f-778b4cfc51e2.png)
+
+Now the scene tree in the **Scene** panel should show our **Bg** prop.
+
+![03-making_little_game-07-room_101_scene_tree](https://user-images.githubusercontent.com/4536477/166450380-68bbf25a-49c9-4263-ab95-2532745d160b.png)
+
+We have to assign a texture (image) to our background. To do so, open the **Props** folder (Popochiu created this for us to place some of the assets related to the Room101 props) by right clicking it in the **FileSystem** panel and then selecting **Open in File Manager**.
+
+![03-making_little_game-08-open_room_101_props_folder](https://user-images.githubusercontent.com/4536477/166450855-e1e93c9c-7637-42f8-b161-e62e76233b81.png)
+
+> If you don't see the Props folder, just minimize and restore the Godot window.
+
+
+
+
 
