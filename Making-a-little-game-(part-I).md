@@ -49,11 +49,34 @@ Now the scene tree in the **Scene** panel should show our **Bg** prop.
 
 ![03-making_little_game-07-room_101_scene_tree](https://user-images.githubusercontent.com/4536477/166450380-68bbf25a-49c9-4263-ab95-2532745d160b.png)
 
-We have to assign a texture (image) to our background. To do so, open the **Props** folder (Popochiu created this for us to place some of the assets related to the Room101 props) by right clicking it in the **FileSystem** panel and then selecting **Open in File Manager**.
+We have to assign a texture (image) to our background. To do so, open the **Props** folder (Popochiu created this for us to place some of the assets related to the 101 room props) by right clicking it in the **FileSystem** panel and then selecting **Open in File Manager**.
 
 ![03-making_little_game-08-open_room_101_props_folder](https://user-images.githubusercontent.com/4536477/166450855-e1e93c9c-7637-42f8-b161-e62e76233b81.png)
 
 > If you don't see the Props folder, just minimize and restore the Godot window.
+
+Copy the image you want to use for your background and paste it there. In this tutorial we'll use the following one:
+
+![bg](https://user-images.githubusercontent.com/4536477/166680304-f2c2526a-0599-454a-954a-aa545b9f7ad0.png)
+
+Go back to Godot. You should see the image in the **FileSystem** panel.
+
+![03-making_little_game-09-room_101_bg_in_filesystem](https://user-images.githubusercontent.com/4536477/166684371-b0716f84-c133-4ba2-92b5-dbad5e5a48a5.png)
+
+To assign the image as the texture for our background, select the ![icon_prop](https://user-images.githubusercontent.com/4536477/166449207-ccef669f-a041-46bc-bdd3-8534565df644.png) **Bg** node in the **Scene** panel, or click the Bg row in the Popochiu's Room tab. You should see this in the **Inspector** panel.
+
+![03-making_little_game-10-room_101_bg_inspector](https://user-images.githubusercontent.com/4536477/166681747-d70ad036-55ab-45a6-972a-52cc9500e342.png)
+
+Drag the **bg.png** from the **FileSystem** panel to the Texture field in the **Inspector** panel. You should see this:
+
+![03-making_little_game-11-room_101_bg_texture_inspector](https://user-images.githubusercontent.com/4536477/166682929-2d81b1ca-a513-4d3c-9082-f5c93f02e38c.png)
+
+Now the 2D editor should show the background for room 101.
+
+![03-making_little_game-12-room_101_2d_editor](https://user-images.githubusercontent.com/4536477/166684675-a8d6921e-7103-4279-a7b3-57436e6aeae2.png)
+
+> If you don't see that, make sure you have the 2D editor open. You can see the editors at the top of the Godot window (2D, 3D, Script and AssetLib).
+
 
 
 
