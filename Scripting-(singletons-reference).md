@@ -4,7 +4,7 @@ Those are split between this main classes: Engine (E), Character (C), Inventory 
 
 Each letter is the shortcut you have to use when writting code, and a list of properties and functions will appear when you write the letter followed by a dot (.).
 
-This are the Popochiu singletons Popochiu:
+This are the Popochiu singletons:
 
 - [E. for Engine](./Scripting-(singletons-reference)#engine-e) - The shortcut for **Popochiu.gd**. It is the system main class, and is in charge of making the game to work.
 - [C. (for Character)](./Scripting-(singletons-reference)#character-c) - The shortcut for **ICharacter.gd**. Use it to make characters do actions.
