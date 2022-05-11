@@ -1,7 +1,7 @@
 * [Home](./)
   * [Features](./#features)
   * [Quick example](./#a-quick-example)
-  * Long example (only Spanish)
+  * Long example (Spanish only)
   * [Made with Popochiu](./#made-with-popochiu)
 * [Getting started](./Getting-started)
   * [The dock (quick view)](./Getting-started#popochiu-dock-quick-view)
