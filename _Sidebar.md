@@ -8,4 +8,5 @@
 * [Scripting (Singletons reference)](./Scripting-(Singletons-reference))
   * [(E) Engine](./(E)-Engine)
   * [(C) Character](./(C)-Character)
+  * [(I) Inventory](./(I)-Inventory)
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
