@@ -8,14 +8,14 @@ Some things you can do with it:
 * Access the main camera.
 * Access game settings.
 * Run commands sequentialy.
-* Utility methods.
+* Use some utility methods.
 
 Examples
 ```
-E.current_room # The PopochiuRoom that is in screen.
-E.run(['Player: Hi', '...']) # Makes the PC say "Hi" and the waits for one second.
+E.current_room # The PopochiuRoom that is currently open.
+E.run(['Player: Hi', '...']) # Makes the PC say "Hi" and then waits for one second.
 E.shake_camera({strength = 8, duration = 12})
-E.text_speed_idx # The current text speed
+E.text_speed_idx # The current dialog text speed
 ```
 
 # Properties
