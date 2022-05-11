@@ -7,7 +7,7 @@ Each letter is the shortcut you have to use when writting code, and a list of pr
 This are the Popochiu singletons:
 
 - [E. (for Engine)](./(E)-Engine) - The shortcut for **Popochiu.gd**. It is the system main class, and is in charge of making the game to work.
-- [C. (for Character)](./) - The shortcut for **ICharacter.gd**. Use it to make characters do actions.
+- [C. (for Character)](./(C)-Character) - The shortcut for **ICharacter.gd**. Use it to make characters do actions.
 - [I. (for Inventory).](./) - The shortcut for **IInventory.gd**. Use it to handle the inventory.
 - [D. (for Dialog).](./) - The shortcut for **IDialog.gd**. Use it to start branching dialog.
 - [A. (for Audio).](./) - The shortcut for **AudioManager.gd**. Use it to play music and sounds.
