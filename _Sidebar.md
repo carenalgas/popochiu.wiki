@@ -9,4 +9,5 @@
   * [(E) Engine](./(E)-Engine)
   * [(C) Character](./(C)-Character)
   * [(I) Inventory](./(I)-Inventory)
+  * [(D) Dialog](./(D)-Dialog)
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
