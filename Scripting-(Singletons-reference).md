@@ -6,30 +6,10 @@ Each letter is the shortcut you have to use when writting code, and a list of pr
 
 This are the Popochiu singletons:
 
-- [E. for Engine](./(E)-Engine) - The shortcut for **Popochiu.gd**. It is the system main class, and is in charge of making the game to work.
-- [C. (for Character)](./Scripting-(singletons-reference)#character-c) - The shortcut for **ICharacter.gd**. Use it to make characters do actions.
-- [I. (for Inventory).](./Scripting-(singletons-reference)#inventory-i) - The shortcut for **IInventory.gd**. Use it to handle the inventory.
-- [D. (for Dialog).](./Scripting-(singletons-reference)#dialog-d) - The shortcut for **IDialog.gd**. Use it to start branching dialog.
-- [A. (for Audio).](./Scripting-(singletons-reference)#audio-a) - The shortcut for **AudioManager.gd**. Use it to play music and sounds.
-- [G. (for Graphic interface).](./Scripting-(singletons-reference)#graphic-interface-g) - The shortcut for **IGraphicInterface.gd**. Use it to show or hide elements in the graphic interface.
-- [Cursor. (for the mouse pointer).](./Scripting-(singletons-reference)#cursor-cursor) - The shortcut for **Cursor.tscn**. Use it to show or hide the mouse pointer, or change its appearance.
-
----
-
-# Character (C)
-> ***TODO: Write the content for this singleton***
-
-# Inventory (I)
-> ***TODO: Write the content for this singleton***
-
-# Dialog (D)
-> ***TODO: Write the content for this singleton***
-
-# Audio (A)
-> ***TODO: Write the content for this singleton***
-
-# Graphic interface (G)
-> ***TODO: Write the content for this singleton***
-
-# Cursor (Cursor)
-> ***TODO: Write the content for this singleton***
+- [E. (for Engine)](./(E)-Engine) - The shortcut for **Popochiu.gd**. It is the system main class, and is in charge of making the game to work.
+- [C. (for Character)](./) - The shortcut for **ICharacter.gd**. Use it to make characters do actions.
+- [I. (for Inventory).](./) - The shortcut for **IInventory.gd**. Use it to handle the inventory.
+- [D. (for Dialog).](./) - The shortcut for **IDialog.gd**. Use it to start branching dialog.
+- [A. (for Audio).](./) - The shortcut for **AudioManager.gd**. Use it to play music and sounds.
+- [G. (for Graphic interface).](./) - The shortcut for **IGraphicInterface.gd**. Use it to show or hide elements in the graphic interface.
+- [Cursor. (for the mouse pointer).](./) - The shortcut for **Cursor.tscn**. Use it to show or hide the mouse pointer, or change its appearance.
