@@ -12,4 +12,5 @@
   * [(D) Dialog](./(D)-Dialog)
   * [(A) Audio](./(A)-Audio)
   * [(G) Graphic interface](./(G)-Graphic-Interface)
+  * [(Cursor) Mouse pointer](./(Cursor)-Mouse-pointer)
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
