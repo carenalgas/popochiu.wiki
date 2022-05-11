@@ -10,4 +10,5 @@
   * [(C) Character](./(C)-Character)
   * [(I) Inventory](./(I)-Inventory)
   * [(D) Dialog](./(D)-Dialog)
+  * [(A) Audio](./(A)-Audio)
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
