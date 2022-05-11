@@ -1,5 +1,5 @@
 * [Home](./)
-  * [Feature](./#features)
+  * [Features](./#features)
   * [Quick example](./#a-quick-example)
   * [Made with Popochiu](./#made-with-popochiu)
 * [Getting started](./Getting-started)
