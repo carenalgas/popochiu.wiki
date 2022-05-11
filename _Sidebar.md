@@ -1,12 +1,12 @@
 * [Home](./)
   * [Features](./#features)
   * [Quick example](./#a-quick-example)
-  * Long example (only Spanish) [ To do... ]
+  * Long example (only Spanish)
   * [Made with Popochiu](./#made-with-popochiu)
 * [Getting started](./Getting-started)
   * [The dock (quick view)](./Getting-started#popochiu-dock-quick-view)
   * [The core (quick view)](./Getting-started#popochiu-core-quick-view)
-* Editor manual [ To do... ]
+* Editor manual
 * [Scripting (Singletons reference)](./Scripting-(Singletons-reference))
   * [(E) Engine](./(E)-Engine)
   * [(C) Character](./(C)-Character)
@@ -16,3 +16,10 @@
   * [(G) Graphic interface](./(G)-Graphic-Interface)
   * [(Cursor) Mouse pointer](./(Cursor)-Mouse-pointer)
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
+  * Room
+    * Prop
+    * Hotspot
+    * Region
+  * Character
+  * InventoryItem
+  * Dialog
