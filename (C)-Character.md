@@ -1,6 +1,6 @@
 # Description
 
-The shortcut for **ICharacter.gd**. Use it to make characters do actions. Is accessed (from any script) with **C** (E.g. C.walk_to_clicked()).
+Use it to make characters do actions. Is the shortcut for **ICharacter.gd**, and can be used (from any script) with **C** (E.g. C.walk_to_clicked()).
 
 Some things you can do with it:
 
