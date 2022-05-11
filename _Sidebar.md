@@ -26,7 +26,7 @@
   * [(G) Graphic interface](./(G)-Graphic-Interface)
   * [(Cursor) Mouse pointer](./(Cursor)-Mouse-pointer)
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
-  * Room
+  * ![icon_room-trimmed](https://user-images.githubusercontent.com/4536477/167853940-fee272a5-8bed-4b1d-a1c8-5ed4c6735fb6.png) Room
     * Prop
     * Hotspot
     * Region
