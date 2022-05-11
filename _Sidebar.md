@@ -11,4 +11,5 @@
   * [(I) Inventory](./(I)-Inventory)
   * [(D) Dialog](./(D)-Dialog)
   * [(A) Audio](./(A)-Audio)
+  * [(G) Graphic interface](./(G)-Graphic-Interface)
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
