@@ -1,11 +1,12 @@
 * [Home](./)
   * [Features](./#features)
   * [Quick example](./#a-quick-example)
+  * Long example (only Spanish) [ To do... ]
   * [Made with Popochiu](./#made-with-popochiu)
 * [Getting started](./Getting-started)
   * [The dock (quick view)](./Getting-started#popochiu-dock-quick-view)
   * [The core (quick view)](./Getting-started#popochiu-core-quick-view)
-* Editor manual (To do...)
+* Editor manual [ To do... ]
 * [Scripting (Singletons reference)](./Scripting-(Singletons-reference))
   * [(E) Engine](./(E)-Engine)
   * [(C) Character](./(C)-Character)
