@@ -24,9 +24,8 @@ E.text_speed_idx # The current text speed
 | :--- | :--- | :--- |
 | float | **skip_cutscene_time** (0.02) | The time it takes to skip a cutscene. |
 -->
-* Clickable **clicked** The last clicked node (of type Clickable (e.g. a PopochiuCharacter, a PopochiuProp, etc.)).
-* PopochiuRoom **current_room** The room that is currently opened (on screen).
-
+* **clicked** _Clickable_. The last clicked node of type Clickable (e.g. a PopochiuCharacter, a PopochiuProp, etc.).
+* **current_room** _PopochiuRoom_. The room that is currently opened (on screen).
 
 # Methods
 <!--
@@ -34,18 +33,19 @@ E.text_speed_idx # The current text speed
 | :--- | :--- | :--- |
 | void | run(instructions: Array, show_gi := true) | Excecutes a series of instructions one by one. Can show the GI once all instructions are ran. |
 -->
-* void **run(**`instructions: Array, show_gi := true`**)**
+* **goto_room(**`script_name: String, use_transition: bool = true`**)** _void_
 
-Excecutes a series of instructions one by one. By default shows the Graphic Interface once all instructions are ran.
+Loads the room with `script_name`. `use_transition` can be used to trigger a fade out animation before loading the room, and a fade in animation once it is ready.
+
+* **run(**`instructions: Array, show_gi: bool = true`**)** _void_
+
+Excecutes a series of `instructions` one by one. `show_gi` determines if the Graphic Interface will appear once all instructions are ran. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 ```
-E.run([
+yield(E.run([
   'Player: Hi',
   '...',
   C.player.face_right(),
-])
+]), 'completed')
+prints('This will appear once all the instructions have run')
 ```
-
-* void **goto_room(**`script_name := '', use_transition := true`**)**
-
-Loads the room which `script_name` property is the one received as parameter. By default it uses an animation transition.
-
+> When characters talk, it will continue to the next instruction after players click the screen anywhere (unless automatic text continue is enabled).
