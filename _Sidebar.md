@@ -7,6 +7,16 @@
   * [The dock (quick view)](./Getting-started#popochiu-dock-quick-view)
   * [The core (quick view)](./Getting-started#popochiu-core-quick-view)
 * Editor manual
+  * Main tab
+  * Room tab
+  * Audio tab
+  * Room (Inspector)
+    * Prop (Inspector)
+    * Hotspot (Inspector)
+    * Region (Inspector)
+  * Character (Inspector)
+  * Inventory item (Inspector)
+  * Dialog (Inspector)
 * [Scripting (Singletons reference)](./Scripting-(Singletons-reference))
   * [(E) Engine](./(E)-Engine)
   * [(C) Character](./(C)-Character)
