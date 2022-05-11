@@ -1,6 +1,6 @@
 # Description
 
-This is the system main class, and is in charge of making the game to work. Is accessed (from any script) with **E** (E.g. `E.goto_room('Cave')`).
+This is the system main class, and is in charge of making the game to work. Is the shortcut for **Popochiu.gd**, and can be used (from any script) with **E** (E.g. `E.goto_room('Cave')`).
 
 Some things you can do with it:
 
