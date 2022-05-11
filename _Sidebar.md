@@ -5,6 +5,7 @@
 * [Getting started](./Getting-started)
   * [The dock (quick view)](./Getting-started#popochiu-dock-quick-view)
   * [The core (quick view)](./Getting-started#popochiu-core-quick-view)
+* Editor manual (To do...)
 * [Scripting (Singletons reference)](./Scripting-(Singletons-reference))
   * [(E) Engine](./(E)-Engine)
   * [(C) Character](./(C)-Character)
