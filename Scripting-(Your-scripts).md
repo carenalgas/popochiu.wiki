@@ -4,8 +4,8 @@ Popochiu objects (those created with the **+ Create ______** buttons) have a scr
 - [Character](./Character)
 - [InventoryItem](./InventoryItem)
 - [Dialog](./Dialog)
-- [Prop](./)
-- [Hotspot](./)
-- [Region](./)
+- Prop
+- Hotspot
+- Region
 
 > Each script file has one of this prefix followed by the name you gave them in the creation popup: E.g. Room101.gd, CharacterManny.gd, PropNotebook.gd.
