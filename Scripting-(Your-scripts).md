@@ -1,7 +1,7 @@
 Popochiu objects (those created with the **+ Create ______** buttons) have a script file (**.gd**) that is created for you automatically. Those files have functions where you can put your code (in Godot this are known as _Script templates_).
 
-- [Room](./)
-- [Character](./)
+- [Room](./Room)
+- [Character](./Character)
 - [InventoryItem](./)
 - [Dialog](./)
 - [Prop](./)
