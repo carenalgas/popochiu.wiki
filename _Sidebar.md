@@ -27,7 +27,7 @@
   * [(G) Graphic interface](./(G)-Graphic-Interface)
   * [(Cursor) Mouse pointer](./(Cursor)-Mouse-pointer)
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
-  * ![icon_room-trimmed](https://user-images.githubusercontent.com/4536477/167853940-fee272a5-8bed-4b1d-a1c8-5ed4c6735fb6.png) Room
+  * ![icon_room-trimmed](https://user-images.githubusercontent.com/4536477/167853940-fee272a5-8bed-4b1d-a1c8-5ed4c6735fb6.png) [Room](./Room)
     * ![icon_prop](https://user-images.githubusercontent.com/4536477/167877783-8c6c4b7c-7269-4de3-a7d9-50b28d13d11d.png) Prop
     * ![icon_hotspot](https://user-images.githubusercontent.com/4536477/167877842-e5a47af3-c31e-4263-9bcd-6bbca681cc0d.png) Hotspot
     * ![icon_region](https://user-images.githubusercontent.com/4536477/167877877-0f06a598-00d2-467a-9939-7b412d02e302.png) Region
