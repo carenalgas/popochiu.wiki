@@ -3,7 +3,7 @@ Popochiu objects (those created with the **+ Create ______** buttons) have a scr
 - [Room](./Room)
 - [Character](./Character)
 - [InventoryItem](./InventoryItem)
-- [Dialog](./)
+- [Dialog](./Dialog)
 - [Prop](./)
 - [Hotspot](./)
 - [Region](./)
