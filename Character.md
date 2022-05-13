@@ -26,7 +26,7 @@ func on_look() -> void:
   E.run([
     C.face_clicked(),
     'Player: It is really small.',
-    'Player: I can't believe Glottis fits in there.'
+    "Player: I can't believe Glottis fits in there."
   ])
 ```
 
