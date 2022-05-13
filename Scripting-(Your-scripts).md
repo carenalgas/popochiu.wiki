@@ -4,7 +4,7 @@ Popochiu objects (those created with the **+ Create ______** buttons) have a scr
 - [Character](./Character)
 - [InventoryItem](./InventoryItem)
 - [Dialog](./Dialog)
-- Prop
+- [Prop](./Prop)
 - Hotspot
 - Region
 
