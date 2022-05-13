@@ -1,0 +1,44 @@
+# Description
+Each prop you create will have its own script file (based on **PropTemplate.gd**). This is created with the name you give the prop in the **Create prop** popup prefixed by Prop: E.g. PropWhiskyBottle.gd, PropNotebook.gd.
+
+# Methods
+* **on_interact()** _void_
+
+Called when _"popochiu-interact"_ (set to Left Mouse Button in the project's Input Map) is used on the prop. You can use it to make the PC do something with the prop when players interact with it.
+> By default this calls to `.on_interact()`. In case you don't overwrite this, it will use the default **PopochiuClickable.gd** ***on_interact()*** call, which shows a game message.
+```
+func on_interact() -> void:
+  yield(E.run([
+    C.walk_to_clicked(), # The PC walks to the clicked prop's walk_to_point property
+    "Player: I'll take this deck of cards with me",
+    I.add_item('CardDeck'),
+    disable() # Makes the prop disappear
+  ]), 'completed')
+```
+
+* **on_look()** _void_
+
+Called when _"popochiu-look"_ (set to Right Mouse Button in the project's Input Map) is used on the prop. You can use it to make the character say something about it.
+> By default this calls to `.on_look()`. In case you don't overwrite this, it will use the default **PopochiuClickable.gd** ***on_look()*** call, which shows a game message.
+```
+func on_look() -> void:
+  E.run([
+    C.face_clicked(),
+    'Player: My deck of cards.',
+    'Player: It was a gift from the company.',
+    '..', # Wait 0.5 seconds
+    'Player: Tacaños.'
+  ])
+```
+
+* **on_item_used(**`item: PopochiuInventoryItem`**)** _void_
+
+Called when an inventory item is used on the prop. Use the ***script_name*** property of `item` to see which was used.
+> By default this calls to `.on_item_used(item)`. In case you don't overwrite this, it will use the default **PopochiuClickable.gd** ***on_item_used(item: PopochiuInventoryItem)*** call, which shows a game message.
+```
+func on_item_used(item: PopochiuInventoryItem) -> void:
+  E.run([
+    "Player: No. I don't want to spoil it."
+    'Player: It is a cheap gift, but a gift after all.'
+  ])
+```
