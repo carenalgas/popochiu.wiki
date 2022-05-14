@@ -1,3 +1,4 @@
+![icon_region-x4](https://user-images.githubusercontent.com/4536477/168418939-c63eaded-c686-40e1-acb8-fd1868250fef.png)
 # Description
 Each region you create will have its own script file (based on **RegionTemplate.gd**). This is created with the name you give the region in the **Create region** popup prefixed by Region: E.g. RegionMysteriousCorner.gd, RegionMetalFloor.gd.
 
