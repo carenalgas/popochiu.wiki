@@ -6,6 +6,6 @@ Popochiu objects (those created with the **+ Create ______** buttons) have a scr
 - [Dialog](./Dialog)
 - [Prop](./Prop)
 - [Hotspot](./Hotspot)
-- Region
+- [Region](./Region)
 
 > Each script file has one of this prefix followed by the name you gave them in the creation popup: E.g. Room101.gd, CharacterManny.gd, PropNotebook.gd.
