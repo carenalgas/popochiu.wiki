@@ -1,3 +1,4 @@
+![icon_inventory_item-x4](https://user-images.githubusercontent.com/4536477/168418969-0231ef4c-864d-4ba0-846c-c9ca3be2b86d.png)
 # Description
 Each inventory item you create will have its own script file (based on **InventoryItemTemplate.gd**). This is created with the name you give the item in the **Create inventory item** popup prefixed by Inventory: E.g. InventoryMasterKey.gd, InventoryScythe.gd, InventoryCardDeck.gd.
 
