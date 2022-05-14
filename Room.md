@@ -1,3 +1,4 @@
+![icon_room-x10](https://user-images.githubusercontent.com/4536477/168418693-438b1c42-d480-442d-8569-9adf0d3380a5.png)
 # Description
 Each room you create will have its own script file (based on **RoomTemplate.gd**). This is created with the name you give the room in the **Create room** popup prefixed by Room: E.g. RoomOffice.gd, RoomGarage.gd, RoomForest.gd.
 
