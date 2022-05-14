@@ -1,3 +1,5 @@
+> **IMPORTANT:** This are not all the properties and methods for this class. I'm showing the most important ones while I manage to work on something that makes the plugin documentation process easier 🤓 . That, and maybe some things will change in the coming weeks 😊 .
+
 # Description
 
 This is the system main class, and is in charge of making the game to work. Is the shortcut for **Popochiu.gd**, and can be used (from any script) with **E** (E.g. `E.goto_room('Cave')`).
@@ -55,11 +57,13 @@ E.text_speed_idx # The current dialog text speed
 # Methods
 * **goto_room(**`script_name: String, use_transition: bool = true`**)** _void_
 
-Loads the room with `script_name`. `use_transition` can be used to trigger a fade out animation before loading the room, and a fade in animation once it is ready.
+  Loads the room with `script_name`. `use_transition` can be used to trigger a fade out animation before loading the room, and a fade in animation once it is ready.
 
 * **run(**`instructions: Array, show_gi: bool = true`**)** _void_
 
-Excecutes a series of `instructions` one by one. `show_gi` determines if the Graphic Interface will appear once all instructions are ran. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Excecutes a series of `instructions` one by one. `show_gi` determines if the Graphic Interface will appear once all instructions are ran. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+  > When characters talk, it will continue to the next instruction after players click the screen anywhere (unless automatic text continue is enabled).
 ```
 yield(E.run([
   'Player: Hi',
@@ -68,4 +72,60 @@ yield(E.run([
 ]), 'completed')
 prints('This will appear once all the instructions have run')
 ```
-> When characters talk, it will continue to the next instruction after players click the screen anywhere (unless automatic text continue is enabled).
+
+* **run_cutscene(**`instructions: Array`**)** _void_
+
+  Excecutes a series of `instructions` one by one **than can be skipped**. When skipped, it triggers a transition animation to give players feedback.
+  > Popochiu uses the **popochiu-skip** (_Escape_ by default) in the ***InputMap*** to skip cutscenes.
+
+* **runnable(**`node: Node, method: String, params: Array = [], yield_signal: String = ''`**)** _void_
+
+  Makes a `method` in `node` to be able to be used in a **run** call. Method parameters can be passed with `params`, and `yield_signal` is the signal that will notify the function has been completed (so **run** can continue with the next command in the queue).
+  > If **'func_comp'** is passed as `yield_signal`, then it will wait `method` to complete.
+
+```
+# run pauses until the $AnimationPlayer 'animation_finished' signal is emitted
+E.run([
+  'Player: Ok. This is a runnable example',
+  E.runnable($AnimationPlayer, 'play', ['glottis_appears'], 'animation_finished'),
+  'Glottis: Hi Manny!',
+  "Player: You're finally hear..."
+])
+```
+```
+# run pauses until _make_glottis_appear 'completed' signal is emitted
+func _ready() -> void:
+  E.run([
+    'Player: Ok. This is another runnable example',
+    E.runnable(self, '_make_glottis_appear', [], 'func_comp'),
+    'Glottis: Hi Manny!',
+    "Player: So... you're finally hear...",
+  ])
+
+func _make_glottis_appear() -> void:
+  $AnimationPlayer.play('make_glottis_appear')
+  yield($AnimationPlayer, 'animation_finished')
+  Globals.glottis_appeared = true
+  yield(get_tree().create_timer(3.0), 'timeout')
+```
+```
+# run pauses until $GI 'clicked' signal is emitted
+# ---- In some prop ----
+func on_interact() -> void:
+  E.run([
+    C.walk_to_clicked(),
+    'Player: Ok. This is the last runnable example.',
+    'Player: Promise!',
+    E.runnable($GI, '_show_button', [], 'clicked'),
+    'Player: What was that!?',
+  ])
+
+# ---- In the $GI node ----
+func _show_button() -> void:
+  $BtnPlay.show()
+
+func _on_BtnPlay_pressed() -> void:
+  A.play_music('mx_mysterious_place', false)
+  emit_signal('clicked')
+```
+
