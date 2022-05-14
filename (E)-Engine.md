@@ -129,3 +129,19 @@ func _on_BtnPlay_pressed() -> void:
   emit_signal('clicked')
 ```
 
+* **shake_camera(**`props: Dictionary = {}`**)** _void_
+
+  `⌛ Coming soon...`
+
+* **show_inline_dialog(**`opts: Array`**)** _String_
+
+  `⌛ Coming soon...`
+
+* **tween_zoom(**`target: Vector2, duration: float = 1.0, is_in_queue: bool = true`**)** _void_
+
+  `⌛ Coming soon...`
+
+* **wait(**`time: float = 1.0, is_in_queue: bool = true`**)** _void_
+
+  `⌛ Coming soon...`
+
