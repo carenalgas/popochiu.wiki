@@ -5,7 +5,7 @@ Each character you create will have its own script file (based on **CharacterTem
 # Methods
 * **on_interact()** _void_
 
-Called when _"popochiu-interact"_ (set to Left Mouse Button in the project's Input Map) is used on the character. You can use it to make the character react to players interaction.
+Called when _"popochiu-interact"_ (set to Left Mouse Button in the project's Input Map) is used on the character. _E.g. You can use it to make the character react to players interaction_.
 > By default this calls to `.on_interact()`. In case you don't overwrite this, it will use the default **PopochiuClickable.gd** ***on_interact()*** call, which shows a game message.
 ```
 func on_interact() -> void:
@@ -20,7 +20,7 @@ func on_interact() -> void:
 
 * **on_look()** _void_
 
-Called when _"popochiu-look"_ (set to Right Mouse Button in the project's Input Map) is used on the character. You can use it to make the character react to players looking interaction.
+Called when _"popochiu-look"_ (set to Right Mouse Button in the project's Input Map) is used on the character. _E.g. You can use it to make the character react to players looking interaction_.
 > By default this calls to `.on_look()`. In case you don't overwrite this, it will use the default **PopochiuClickable.gd** ***on_look()*** call, which shows a game message.
 ```
 func on_look() -> void:
