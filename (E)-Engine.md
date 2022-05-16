@@ -1,4 +1,4 @@
-> **IMPORTANT:** This are not all the properties and methods for this class. I'm showing the most important ones while I manage to work on something that makes the plugin documentation process easier 🤓 . That, and maybe some things will change in the coming weeks 😊 .
+> **IMPORTANT:** This are not all the properties and methods for this class. I'm showing the most important ones while I manage to work on something that makes the documentation process easier 🤓 . That, and maybe some things will change in the coming weeks 😊 .
 
 # Description
 
@@ -23,10 +23,9 @@ E.text_speed_idx # The current dialog text speed
 * **clicked** _PopochiuClickable_. The last clicked node of type PopochiuClickable (e.g. a PopochiuCharacter, a PopochiuProp, etc.).
 * **current_room** _PopochiuRoom_. The room that is currently opened (on screen).
 * **cutscene_skipped** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_. If `true`, the current cutscene was skipped (done with **popochiu-skip** (_Escape_ in the ***InputMap***)).
-* **game_height** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_. The height (in pixels) of the game's viewport.
-* **game_width** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_. The width (in pixels) of the game's viewport.
 * **half_height** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_. The half height of the game's viewport.
 * **half_width** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_. The half width of the game's viewport.
+* **height** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_. The height (in pixels) of the game's viewport.
 * **history** _[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)_. Array of _[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)_ that stores information about the actions done by players.
   ```
   # An example of how the history may look. Last actions go first.
@@ -53,11 +52,45 @@ E.text_speed_idx # The current dialog text speed
     },
   }
   ```
+* **width** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_. The width (in pixels) of the game's viewport.
 
 # Methods
+
+* **camera_offset(**`offset := Vector2.ZERO, is_in_queue := true`**)** _void_
+
+  Changes the main camera's `offset` (useful when zooming the camera). If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+* **camera_shake(**`strength := 1.0, duration := 1.0, is_in_queue := true`**)** _void_
+
+  Makes the camera shake with `strength` for `duration` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+* **camera_zoom(**`target := Vector2.ONE, duration := 1.0, is_in_queue := true`**)** _void_
+
+  Changes the camera zoom. If `target` is larger than `Vector2(1, 1)` the camera will zoom out, smaller values make it zoom in. The effect will last `duration` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+```
+E.run([
+  # Offset the camera before it zooms in so dialogs are shown inside the viewport
+  E.camera_offset(Vector2(0.0, -16.0)),
+  E.camera_zoom(Vector2.ONE * 0.5, 0.5),
+  'Player: Oh, oh.',
+  # Restore the camera's offset to its default value before zooming out
+  E.camera_offset(),
+  E.camera_zoom(Vector2.ONE, 0.5)
+])
+```
+
 * **goto_room(**`script_name: String, use_transition: bool = true`**)** _void_
 
   Loads the room with `script_name`. `use_transition` can be used to trigger a fade out animation before loading the room, and a fade in animation once it is ready.
+
+* **play_transition(**`type: int, duration: float, is_in_queue := true`**)** _void_
+
+  `⌛ coming soon...`
+
+* **room_exists(**`script_name: String`**)** _bool_:
+
+  `⌛ coming soon...`
 
 * **run(**`instructions: Array, show_gi: bool = true`**)** _void_
 
@@ -129,19 +162,16 @@ func _on_BtnPlay_pressed() -> void:
   emit_signal('clicked')
 ```
 
-* **shake_camera(**`props: Dictionary = {}`**)** _void_
-
-  `⌛ Coming soon...`
-
-* **show_inline_dialog(**`opts: Array`**)** _String_
-
-  `⌛ Coming soon...`
-
-* **tween_zoom(**`target: Vector2, duration: float = 1.0, is_in_queue: bool = true`**)** _void_
-
-  `⌛ Coming soon...`
-
 * **wait(**`time: float = 1.0, is_in_queue: bool = true`**)** _void_
 
-  `⌛ Coming soon...`
+  Creates a delay timer that will last `time` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+```
+E.run([
+  E.wait(3),
+  'Player: It is ready!',
+  '...', # Same as E.wait(1)
+  'Player: Wait, this is not what I wanted.'
+])
+```
 
