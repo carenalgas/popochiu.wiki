@@ -56,15 +56,15 @@ E.text_speed_idx # The current dialog text speed
 
 # Methods
 
-* **camera_offset(**`offset := Vector2.ZERO, is_in_queue := true`**)** _void_
+* **camera_offset(**`offset: Vector2 = Vector2.ZERO, is_in_queue: bool = true`**)** _void_
 
   Changes the main camera's `offset` (useful when zooming the camera). If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-* **camera_shake(**`strength := 1.0, duration := 1.0, is_in_queue := true`**)** _void_
+* **camera_shake(**`strength: float = 1.0, duration: float = 1.0, is_in_queue: bool = true`**)** _void_
 
   Makes the camera shake with `strength` for `duration` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-* **camera_zoom(**`target := Vector2.ONE, duration := 1.0, is_in_queue := true`**)** _void_
+* **camera_zoom(**`target: Vector2 = Vector2.ONE, duration: float = 1.0, is_in_queue: bool = true`**)** _void_
 
   Changes the camera zoom. If `target` is larger than `Vector2(1, 1)` the camera will zoom out, smaller values make it zoom in. The effect will last `duration` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
@@ -86,11 +86,21 @@ E.run([
 
 * **play_transition(**`type: int, duration: float, is_in_queue := true`**)** _void_
 
-  `⌛ coming soon...`
+  Plays the transition `type` animation in **TransitionLayer.tscn** that last `duration` in seconds. Possible `type` values can be found in `TransitionLayer` (**TransitionLayer.gd**).
+
+```
+E.run([
+  E.play_transition(TransitionLayer.PASS_DOWN_IN, 0.5),
+  '...',
+  E.play_transition(TransitionLayer.PASS_DOWN_OUT, 0.5),
+  'Player: What was that?',
+])
+```
+![E play_transition](https://user-images.githubusercontent.com/4536477/168628108-662313a7-6442-40ab-a29e-45849c3b0e1b.gif)
 
 * **room_exists(**`script_name: String`**)** _bool_:
 
-  `⌛ coming soon...`
+  Checks if the room with `script_name` exists in the array of rooms of Popochiu.
 
 * **run(**`instructions: Array, show_gi: bool = true`**)** _void_
 
