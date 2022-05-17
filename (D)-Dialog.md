@@ -25,6 +25,8 @@ D.connect('dialog_finished', self, '_leave_room') # Calls the "_leave_room" meth
 
 ![idialog-dialog_script_names](https://user-images.githubusercontent.com/4536477/168791094-36abc4a4-90df-4e6b-8bb4-9ef52a292d87.png)
 
+☝️ _Example list of dialogs for the project (in development) Tales of Unsolved Mysteries_
+
 * **show_inline_dialog(**`opts: Array`**)** _[String](https://docs.godotengine.org/en/stable/classes/class_string.html)_
 
   Shows a list of options (like a dialog three would do) and returns a **PopochiuDialogOption.gd** of the selected option.
@@ -61,6 +63,7 @@ func on_interact() -> void:
         'Player: Yeah, better to leave like it is.'
       ])
 ```
+![D show_inline_dialog](https://user-images.githubusercontent.com/4536477/168792517-59d5b67e-36ce-4f82-a734-4019f7f0cab6.gif)
 
 # Signals
 * **dialog_finished**
