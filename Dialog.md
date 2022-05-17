@@ -7,7 +7,7 @@ Each dialog tree you create will have its own script file (based on **DialogTemp
 
 Called when the dialog starts. Use it to trigger something you want to happen before the dialog options appear.
 > You have to call `.start()` in order to make the dialog options to appear.
-```
+```GDScript
 func start() -> void:
   yield(E.run([
     C.walk_to_clicked(),
@@ -22,7 +22,7 @@ func start() -> void:
 * **option_selected(**`opt: PopochiuDialogOption`**)** _void_
 
 Called when a dialog option is clicked. `opt` have an ***id: String*** that can be used to check which was the one selected.
-```
+```GDScript
 func option_selected(opt: PopochiuDialogOption) -> void:
   match opt.id:
     case 'Opt1':
