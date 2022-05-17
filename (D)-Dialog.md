@@ -29,7 +29,7 @@ D.connect('dialog_finished', self, '_leave_room') # Calls the "_leave_room" meth
 
 * **show_inline_dialog(**`opts: Array`**)** _PopochiuDialogOption_
 
-  Shows a list of options (like a dialog three would do) and returns a **PopochiuDialogOption.gd** of the selected option.
+  Shows a list of options (like a dialog tree would do) and returns a **PopochiuDialogOption.gd** of the selected option.
 ```GDScript
 func on_interact() -> void:
   yield(E.run([
