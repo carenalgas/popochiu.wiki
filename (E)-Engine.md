@@ -12,7 +12,7 @@ Some things you can do with it:
 * Use some utility methods (such as making a function of yours able to be in a run queue).
 
 Examples
-```
+```GDScript
 E.current_room # The PopochiuRoom that is currently open.
 E.run(['Player: Hi', '...']) # Makes the PC say "Hi" and then waits for one second.
 E.shake_camera({strength = 8, duration = 12})
@@ -27,7 +27,7 @@ E.text_speed_idx # The current dialog text speed
 * **half_width** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_. The half width of the game's viewport.
 * **height** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_. The height (in pixels) of the game's viewport.
 * **history** _[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)_. Array of _[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)_ that stores information about the actions done by players.
-  ```
+  ```GDScript
   # An example of how the history may look. Last actions go first.
   [
     {"character": "Manny", "text": "That's where I keep my suit and my scythe."},
@@ -37,7 +37,7 @@ E.text_speed_idx # The current dialog text speed
   ```
 * **in_run** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_. If `true`, Popochiu is busy excecuting queue commands.
 * **rooms_states** _[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)_. Stores the state of all rooms. Each room is stored by its `script_name` as the unique key.
-  ```
+  ```GDScript
   # The PC started in Office, then moved to Garage, and then went back to Office.
   {
     "Office": {
@@ -68,7 +68,7 @@ E.text_speed_idx # The current dialog text speed
 
   Changes the camera zoom. If `target` is larger than `Vector2(1, 1)` the camera will zoom out, smaller values make it zoom in. The effect will last `duration` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-```
+```GDScript
 E.run([
   # Offset the camera before it zooms in so dialogs are shown inside the viewport
   E.camera_offset(Vector2(0.0, -16.0)),
@@ -88,7 +88,7 @@ E.run([
 
   Plays the transition `type` animation in **TransitionLayer.tscn** that last `duration` in seconds. Possible `type` values can be found in `TransitionLayer` (**TransitionLayer.gd**).
 
-```
+```GDScript
 E.run([
   E.play_transition(TransitionLayer.PASS_DOWN_IN, 0.5),
   '...',
@@ -107,7 +107,7 @@ E.run([
   Excecutes a series of `instructions` one by one. `show_gi` determines if the Graphic Interface will appear once all instructions are ran. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
   > When characters talk, it will continue to the next instruction after players click the screen anywhere (unless automatic text continue is enabled).
-```
+```GDScript
 yield(E.run([
   'Player: Hi',
   '...',
@@ -126,7 +126,7 @@ prints('This will appear once all the instructions have run')
   Makes a `method` in `node` to be able to be used in a **run** call. Method parameters can be passed with `params`, and `yield_signal` is the signal that will notify the function has been completed (so **run** can continue with the next command in the queue).
   > If **'func_comp'** is passed as `yield_signal`, then it will wait `method` to complete.
 
-```
+```GDScript
 # run pauses until the $AnimationPlayer 'animation_finished' signal is emitted
 E.run([
   'Player: Ok. This is a runnable example',
@@ -135,7 +135,7 @@ E.run([
   "Player: You're finally hear..."
 ])
 ```
-```
+```GDScript
 # run pauses until _make_glottis_appear 'completed' signal is emitted
 func _ready() -> void:
   E.run([
@@ -151,7 +151,7 @@ func _make_glottis_appear() -> void:
   Globals.glottis_appeared = true
   yield(get_tree().create_timer(3.0), 'timeout')
 ```
-```
+```GDScript
 # run pauses until $GI 'clicked' signal is emitted
 # ---- In some prop ----
 func on_interact() -> void:
@@ -176,7 +176,7 @@ func _on_BtnPlay_pressed() -> void:
 
   Creates a delay timer that will last `time` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-```
+```GDScript
 E.run([
   E.wait(3),
   'Player: It is ready!',
