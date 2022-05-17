@@ -27,7 +27,7 @@ D.connect('dialog_finished', self, '_leave_room') # Calls the "_leave_room" meth
 
 ☝️ _Example list of dialogs for the project (in development) Tales of Unsolved Mysteries_
 
-* **show_inline_dialog(**`opts: Array`**)** _[String](https://docs.godotengine.org/en/stable/classes/class_string.html)_
+* **show_inline_dialog(**`opts: Array`**)** _PopochiuDialogOption_
 
   Shows a list of options (like a dialog three would do) and returns a **PopochiuDialogOption.gd** of the selected option.
 ```GDScript
