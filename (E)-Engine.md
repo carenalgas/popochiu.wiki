@@ -98,7 +98,7 @@ E.run([
 ```
 ![E play_transition](https://user-images.githubusercontent.com/4536477/168628108-662313a7-6442-40ab-a29e-45849c3b0e1b.gif)
 
-* **room_exists(**`script_name: String`**)** _bool_:
+* **room_exists(**`script_name: String`**)** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_:
 
   Checks if the room with `script_name` exists in the array of rooms of Popochiu.
 
