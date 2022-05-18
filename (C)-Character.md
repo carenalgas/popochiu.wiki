@@ -113,22 +113,16 @@ func on_interact() -> void:
 ```
 
 # Signals
-* **character_moved(** character: PopochiuCharacter **)**
-
-  `⌛ coming soon...`
-
 * **character_move_ended(** character: PopochiuCharacter **)**
 
-  `⌛ coming soon...`
+  Emitted when a `character` finishes moving through a room. This happens in the `_clear_navigation_path()` method of **PopochiuRoom.gd**.
 
 * **character_spoke(** character: PopochiuCharacter, message: [String](https://docs.godotengine.org/en/stable/classes/class_string.html) **)**
 
-  `⌛ coming soon...`
+  Emitted when a `character` says `message`. This is what makes the graphic interface display the text of what the character is saying. Emitted by the `say()` method in **PopochiuCharacter.gd**.
 
-* **character_say(** chr_name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), dialog: [String](https://docs.godotengine.org/en/stable/classes/class_string.html) **)**
-
-  `⌛ coming soon...`
-
+<!--
 * **character_grab_done(** character: PopochiuCharacter **)**
 
   `⌛ coming soon...`
+-->
