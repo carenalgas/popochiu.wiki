@@ -59,27 +59,58 @@ func on_item_used(item: PopochiuInventoryItem) -> void:
 
 * **face_clicked(**`is_in_queue: bool = true`**)** _void_
 
-  `⌛ coming soon...`
+  Makes the PC (player character) look at the last clicked **PopochiuClickable**. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **get_character(**`script_name: String`**)** _PopochiuCharacter_
 
-  `⌛ coming soon...`
+  Looks for a **PopochiuCharacter** whith `script_name` and returns it, otherwise returns `null`.
 
-* **is_valid_character(**`chr_name: String`**)** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_
+  > It looks for the **PopochiuCharacter** in the array of `characters` in **Popochiu.gd**
 
-  `⌛ coming soon...`
+* **is_valid_character(**`script_name: String`**)** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_
+
+  Checks if the character with `script_name` exists in the array of **PopochiuCharacter** instances in this class.
 
 * **player_say(**`dialog: String, is_in_queue: bool = true`**)** _void_
 
-  `⌛ coming soon...`
+  Makes the PC (player character) say `dialog`. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+```GDScript
+func on_room_transition_finished() -> void:
+  yield(C.player_say("I'm not in a run", false), 'completed')
+  E.run([
+    C.player_say("Now I'm in a run")
+  ])
+```
 
 * **player_walk_to(**`position: Vector2, is_in_queue: bool = true`**)** _void_
 
-  `⌛ coming soon...`
+  Makes the PC (player character) walk to a `position` in the current room. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+```GDScript
+func on_room_transition_finished() -> void:
+  yield(
+    C.player_walk_to(room.get_hotspot('Stairs').walk_to_point, false),
+    'completed'
+  )
+
+  E.run([
+    'Player: What!?',
+    'Player: I have to climb all those steps?'
+  ])
+```
 
 * **walk_to_clicked(**`is_in_queue: bool = true`**)** _void_
 
-  `⌛ coming soon...`
+  Makes the PC (player character) walk to the ***walk_to_point*** position of the last clicked **PopochiuClickable** (e.g. a PopochiuProp, a PopochiuHotspot, another PopochiuCharacter) in the current room.
+
+![C walk_to_clicked](https://user-images.githubusercontent.com/4536477/169019794-514590ac-d312-4b63-afab-47b283d3a200.gif)
+
+☝️  _The clicked prop (the file cabinet) and hotspots (the blueprint and the window) in this room have this:_
+```GDScript
+func on_interact() -> void:
+  C.walk_to_clicked(false)
+```
 
 # Signals
 * **character_moved(** character: PopochiuCharacter **)**
