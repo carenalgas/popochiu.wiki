@@ -58,7 +58,28 @@ func on_interact() -> void:
 
   Makes the cursor use the texture of `item`. Call this method without parameters tomake the cursor takes its default appeareance.
 
+* **show_inventory(**`time: float = 1.0, is_in_queue: bool = true`**)** _void_
+
+  Makes the inventory to show for `time` seconds and then hide. If you want to use it outside a [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  > Useful to show where the inventory is during a tutorial.
+
+```GDScript
+func on_interact() -> void:
+  # Make the inventory to show for 3 seconds
+  I.show_inventory(3.0, false)
+```
+![I show_inventory](https://user-images.githubusercontent.com/4536477/169513905-4c1d4a26-6c15-40d2-aa7f-448760ef05e1.gif)
+
+
 # Signals
+* **inventory_show_requested(** time: float **)**
+
+  Emitted when ***show_inventory()*** is called. **Inventory.gd** connects to this signal in order to show and hide itself.
+
+* **inventory_shown**
+
+  The signal that is emitted when the show and hide animation that shows the inventory has finished. **Inventory.gd** emitts this signal in its ***_show_and_hide()*** method.
+
 * **item_added(** item: PopochiuInventoryItem, animate: _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_ **)**
 
   Emitted by this class in the **add_item** method to notify the Graphic Interface that an item was added to the inventory. This is what makes the item to appear in the inventory (**Inventory.tscn**).
