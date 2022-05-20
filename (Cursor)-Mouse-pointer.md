@@ -2,6 +2,8 @@
 
 Functions and data for manipulating the mouse cursor. Is the shortcut for **Cursor.gd**, and can be used (from any script) with **Cursor** (E.g. `Cursor.set_cursor(Cursor.Type.TALK)`).
 
+The cursor's appeareance in Popochiu is an [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html) which animations are linked to a state defined by this class' `enum Type`. It also has a [Sprite](https://docs.godotengine.org/en/stable/classes/class_sprite.html) that will be visible when using another texture as the cursor appeareance (this is the case of showing the active inventory item).
+
 Some things you can do with it:
 
 * Show or hide the cursor.
@@ -17,32 +19,32 @@ Cursor.set_item_cursor(I.active.texture) # Make the cursor look as the current s
 ```
 
 # Properties
-* **is_blocked** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_
+* **is_blocked** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_ If `true` the cursor won't change its appearance.
 
 # Methods
 * **block()** _void_
 
-  ⌛ coming soon...
+  Blocks the cursor: `is_blocked = true`.
 
-* **remove_item_cursor()** _void_
+* **remove_cursor_texture()** _void_
 
-  ⌛ coming soon...
+  Hides the texture set by ***set_cursor_texture()*** and shows the default [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html).
 
 * **set_cursor(**`type: int = Type.IDLE`**)** _void_
 
-  ⌛ coming soon...
+  Changes the appearance of the cursor by one of the options (animations) defined in this class' `enum Type`.
 
-* **set_item_cursor(**`texture: Texture`**)** _void_
+* **set_cursor_texture(**`texture: Texture`**)** _void_
 
-  ⌛ coming soon...
+  Assigns `texture` to a [Sprite](https://docs.godotengine.org/en/stable/classes/class_sprite.html) that will replace the default [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html) to show a texture as the cursor.
 
 * **toggle_visibility(**`is_visible: bool`**)** _void_
 
-  ⌛ coming soon...
+  If `is_visible` is `true` then the cursor will be visible. Otherwise it will be hidden.
 
 * **unlock()** _void_
 
-  ⌛ coming soon...
+  Unlocks the cursor: `is_blocked = false`.
 
 
 # Enumerations
