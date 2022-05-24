@@ -68,7 +68,8 @@ E.run([A.play('sfx_door_open', true), 'Player: What is this place'])
   It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the AudioCue's ***is_2d*** property is `true`) that plays the audio cue.
 
   ```GDScript
-  # Plays sfx_locker_open with a fade of 2 seconds. Won't pause the queue of instructions waiting for the clip to end.
+  # Plays sfx_locker_open with a fade of 2 seconds.
+  # Won't pause the queue of instructions waiting for the clip to end.
   yield(E.run([
     C.walk_to_clicked(),
     A.play_fade('sfx_locker_open', false, 2.0),
