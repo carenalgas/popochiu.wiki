@@ -11,8 +11,8 @@ Examples
 ```GDScript
 # Plays "the forest" music, with a fade of 1.5 secs, starting from 1.2 seconds, outside an E.run()
 A.play_music('mx_forest', 1.5, 1.2, false)
-# Plays the sound effect for opening a door, and blocking its array of instructions until the audio finishes playing.
-E.run([A.play('sfx_door_open', true)])
+# Plays the sound effect for opening a door, pausing the array of instructions until the audio finishes playing.
+E.run([A.play('sfx_door_open', true), 'Player: What is this place'])
 ```
 
 # Methods
