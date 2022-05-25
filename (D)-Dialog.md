@@ -9,7 +9,7 @@ Some things you can do with it:
 * Create a list of options on the fly.
 
 Examples
-```
+```GDScript
 D.show_dialog('ConfirmAction')
 D.show_inline_dialog(['Yes', 'Nope', "Don't know..."])
 D.connect('dialog_finished', self, '_leave_room') # Calls the "_leave_room" method once the current branching dialog has finished
