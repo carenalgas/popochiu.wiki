@@ -32,7 +32,7 @@ E.run([
     "Player: I'm not human. I'm bug.",
     'Alien: No matter. Take this.',
     I.add_item('LaserPistol'), # Add the LaserPistol item to the inventory
-    A.play({cue_name = 'sfx_new_item', is_in_queue = true}), # Play the audio for a new item
+    A.play('sfx_new_item'), # Play the audio for a new item
     'Player: Thanks...', # Be polite
 ])
 ```
