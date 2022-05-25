@@ -108,8 +108,8 @@ D.show_dialog('Welcome')
 ```
 * **A. (for Audio).** The shortcut for `AudioManager.gd`. Use it to play music and sounds.
 ```gdscript
-A.play({cue = 'sfx_open_door'})
-A.play_music('mx_shop', true, 1.2, true)
+A.play('sfx_open_door')
+A.play_music('mx_shop')
 A.change_cue_pitch('sfx_alarm', 2.1)
 ```
 * **G. (for Graphic interface).** The shortcut for `IGraphicInterface.gd`. Use it to show or hide elements in the graphic interface.
