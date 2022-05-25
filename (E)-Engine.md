@@ -104,7 +104,7 @@ E.run([
 
 * **run(**`instructions: Array, show_gi: bool = true`**)** _void_
 
-  Excecutes a series of `instructions` one by one. `show_gi` determines if the Graphic Interface will appear once all instructions are ran. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Executes a series of `instructions` one by one. `show_gi` determines if the Graphic Interface will appear once all instructions have ran. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
   > When characters talk, it will continue to the next instruction after players click the screen anywhere (unless automatic text continue is enabled).
 ```GDScript
