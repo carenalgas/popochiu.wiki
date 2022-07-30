@@ -1,6 +1,5 @@
 * [Home](./)
   * [Features](./#features)
-  * [Quick example](./#a-quick-example)
   * Long example (Spanish only)
   * [Made with Popochiu](./#made-with-popochiu)
 * [Getting started](./Getting-started)
