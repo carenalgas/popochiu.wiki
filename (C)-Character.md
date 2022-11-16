@@ -67,6 +67,10 @@ func on_item_used(item: PopochiuInventoryItem) -> void:
 
   > It looks for the **PopochiuCharacter** in the array of `characters` in **Popochiu.gd**
 
+* **get_character_ignore_walkable_areas(**`chr_name: String`**)** _bool_
+
+  Gets the `ignore_walkable_areas` property value for the specified character. When this property is true, the character can move ignoring walkable areas boundaries. Useful in rooms with multiple walkable areas, when only certain actions may allow to walk from one to the other.
+
 * **is_valid_character(**`script_name: String`**)** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_
 
   Checks if the character with `script_name` exists in the array of **PopochiuCharacter** instances in this class.
@@ -99,6 +103,10 @@ func on_room_transition_finished() -> void:
     'Player: I have to climb all those steps?'
   ])
 ```
+
+* **set_character_ignore_walkable_areas(**`chr_name: String, value: bool`**)** _void_
+
+  Sets the `ignore_walkable_areas` property for the specified character. When this property is true, the character can move ignoring walkable areas boundaries. Useful in rooms with multiple walkable areas, when only certain actions may allow to walk from one to the other.
 
 * **walk_to_clicked(**`is_in_queue: bool = true`**)** _void_
 
