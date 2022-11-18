@@ -10,6 +10,7 @@
   * Room tab
   * Audio tab
   * Room (Inspector)
+    * WalkableArea (Inspector)
     * Prop (Inspector)
     * Hotspot (Inspector)
     * Region (Inspector)
