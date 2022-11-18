@@ -37,6 +37,18 @@ E.run([
 ])
 ```
 
+# Tutorials
+
+[Here](url) you can watch the tutorials (English subs. - English voice version comming soon) to learn how to:
+
+- [How to setup your project, create a room and a character](https://youtu.be/-N62S1DHbcs)
+- [What are the baselines, how to create gaps and how to use Hotspots](https://youtu.be/5RbqbG3_0ak)
+- [How to create Props with interaction and inventory items](https://youtu.be/_an0YF3Bd50)
+- [How to create dialog trees](https://youtu.be/Aql4wh2itF4)
+- [How to enable/disable dialog options and use inventory items on characters, Props and Hotspots](https://youtu.be/Ad_YBG-_wYE)
+- [How to setup a room bigger than the game window, and how to move between rooms](https://youtu.be/YFEZaSty3aw)
+- [How to add sound effects, music, voices, and graphic interface sounds](https://youtu.be/VF7V6BJmQVQ)
+
 # Made with Popochiu
 * [Pato & Lobo](https://perroviejo.itch.io/patolobo) | source code 👉 [here](https://github.com/Perro-Viejo/pato-and-lobo) 👈 
 * [Buggy Adventure (in-development)](https://agar3s.itch.io/unsolvedmysteries) | source code 👉 [here](https://github.com/TalesOfUnsolvedMysteries/game_client) 👈
