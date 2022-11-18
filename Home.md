@@ -39,6 +39,6 @@ E.run([
 
 # Made with Popochiu
 * [Pato & Lobo](https://perroviejo.itch.io/patolobo) | source code 👉 [here](https://github.com/Perro-Viejo/pato-and-lobo) 👈 
-* [Tales of unsolved mysteries (in-development)](https://agar3s.itch.io/unsolvedmysteries) | source code 👉 [here](https://github.com/TalesOfUnsolvedMysteries/game_client) 👈
+* [Buggy Adventure (in-development)](https://agar3s.itch.io/unsolvedmysteries) | source code 👉 [here](https://github.com/TalesOfUnsolvedMysteries/game_client) 👈
 * [Popochius Little Adventure (AdvJam 2022) (in-development)](https://mapedorr.itch.io/popochius) | source code 👉 [here](https://github.com/mapedorr/popochius_little_adventure) 👈
 
