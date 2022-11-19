@@ -9,15 +9,7 @@
   * Main tab
   * Room tab
   * Audio tab
-  * Room (Inspector)
-    * WalkableArea (Inspector)
-    * Prop (Inspector)
-    * Hotspot (Inspector)
-    * Region (Inspector)
-  * Character (Inspector)
-  * Inventory item (Inspector)
-  * Dialog (Inspector)
-  * AudioCue (Inspector)
+  * Settings
 * [Scripting (Singletons reference)](./Scripting-(Singletons-reference))
   * [(E) Engine](./(E)-Engine)
   * [(C) Character](./(C)-Character)
@@ -26,6 +18,16 @@
   * [(A) Audio](./(A)-Audio)
   * [(G) Graphic interface](./(G)-Graphic-Interface)
   * [(Cursor) Mouse pointer](./(Cursor)-Mouse-pointer)
+* Main classes
+  * PopochiuRoom
+    * PopochiuWalkableArea
+    * PopochiuProp
+    * PopochiuHotspot
+    * PopochiuRegion
+  * PopochiuCharacter
+  * PopochiuInventoryItem
+  * PopochiuDialog
+  * AudioCue
 * [Scripting (Your scripts)](./Scripting-(Your-scripts))
   * ![icon_room-trimmed](https://user-images.githubusercontent.com/4536477/167853940-fee272a5-8bed-4b1d-a1c8-5ed4c6735fb6.png) [Room](./Room)
     * ![icon_prop](https://user-images.githubusercontent.com/4536477/167877783-8c6c4b7c-7269-4de3-a7d9-50b28d13d11d.png) [Prop](./Prop)
