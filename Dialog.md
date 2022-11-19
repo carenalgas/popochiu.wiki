@@ -3,10 +3,10 @@
 Each dialog tree you create will have its own script file (based on **DialogTemplate.gd**). This is created with the name you give the dialog in the **Create dialog** popup prefixed by Dialog: E.g. DialogChatWithGlottis.gd, DialogQuestionare.gd.
 
 # Methods
-* **start()** _void_
+* **on_start()** _void_
 
-Called when the dialog starts. Use it to trigger something you want to happen before the dialog options appear.
-> You have to call `.start()` in order to make the dialog options to appear.
+Use it to trigger something you want to happen before the dialog options appear.
+> IMPORTANT: You must always use a yield.
 ```GDScript
 func start() -> void:
   yield(E.run([
