@@ -36,6 +36,9 @@ Rooms are the main scenes of each project.
 
 ## Virtual
 
+> 🤓 You can take a look on examples of what to do on each of this methods in the [Room](https://github.com/mapedorr/popochiu/wiki/Room) page of Your scripts section.
+
+
 * **on_room_entered()** _void_
 
   What happens when Popochiu loads the room. At this point the room is in the tree but it is not visible.
