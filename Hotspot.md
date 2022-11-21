@@ -1,4 +1,3 @@
-![icon_hotspot-x4](https://user-images.githubusercontent.com/4536477/168418929-5ee4e28b-afb4-4e39-9884-2f1ac53eea3c.png)
 # Description
 Each hotspot you create will have its own script file (based on **HotspotTemplate.gd**). This is created with the name you give the hotspot in the **Create hotspot** popup prefixed by Hotspot: E.g. HotspotWindow.gd, HotspotSky.gd.
 

@@ -1,4 +1,3 @@
-![icon_dialog-x4](https://user-images.githubusercontent.com/4536477/168418980-6ea4baff-dad6-4a47-a2ec-c71bda409de5.png)
 # Description
 Each dialog tree you create will have its own script file (based on **DialogTemplate.gd**). This is created with the name you give the dialog in the **Create dialog** popup prefixed by Dialog: E.g. DialogChatWithGlottis.gd, DialogQuestionare.gd.
 

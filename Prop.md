@@ -1,4 +1,3 @@
-![icon_prop-x4](https://user-images.githubusercontent.com/4536477/168418903-21c7ba07-63f4-4d7e-b2d0-cb817aa0cb33.png)
 # Description
 Each prop you create will have its own script file (based on **PropTemplate.gd**). This is created with the name you give the prop in the **Create prop** popup prefixed by Prop: E.g. PropWhiskyBottle.gd, PropNotebook.gd.
 
