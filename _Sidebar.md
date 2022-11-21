@@ -19,7 +19,7 @@
   * [(G) Graphic interface](./(G)-Graphic-Interface)
   * [(Cursor) Mouse pointer](./(Cursor)-Mouse-pointer)
 * Main classes
-  * PopochiuRoom
+  * [PopochiuRoom](https://github.com/mapedorr/popochiu/wiki/PopochiuRoom)
     * PopochiuWalkableArea
     * PopochiuProp
     * PopochiuHotspot
