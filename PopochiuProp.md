@@ -12,6 +12,8 @@ Inherits from [PopochiuClickable](./PopochiuClickable).
 
 When selecting a Prop in the scene tree (Scene dock), Popochiu will enable two buttons in the Canvas menu: Baseline and Walk to point. This can be used to select the nodes that allow to modify the position of each node.
 
+![canvas_baseline_walk_to_point](https://user-images.githubusercontent.com/4536477/203325431-c926974f-f4aa-470d-b51a-25a7844b6ccd.png)
+
 
 
 # Signals
