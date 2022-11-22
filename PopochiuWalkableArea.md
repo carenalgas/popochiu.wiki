@@ -10,8 +10,9 @@ Rooms are the main scenes of each project.
 
 # Inspector
 
-With this button you can select the Perimeter (NavigationPolygonInstance) node to edit its vertices in the Canvas.
+With the "Edit Polygon" button you can select the Perimeter (NavigationPolygonInstance) node to edit its vertices in the Canvas.
 
+![inspector_walkable_area](https://user-images.githubusercontent.com/4536477/203324755-365895ef-8b92-4455-8884-730dbe88084a.png)
 
 
 # Properties
