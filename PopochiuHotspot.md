@@ -1,0 +1,1 @@
+![icon_hotspot-x4](https://user-images.githubusercontent.com/4536477/168418929-5ee4e28b-afb4-4e39-9884-2f1ac53eea3c.png)
