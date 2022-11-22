@@ -1,1 +1,1 @@
-![icon_prop](https://user-images.githubusercontent.com/4536477/167877783-8c6c4b7c-7269-4de3-a7d9-50b28d13d11d.png)
+![icon_prop-x4](https://user-images.githubusercontent.com/4536477/168418903-21c7ba07-63f4-4d7e-b2d0-cb817aa0cb33.png)
