@@ -1,0 +1,8 @@
+- [PopochiuRoom](./PopochiuRoom) - _TODO_.
+  - [PopochiuWalkableArea](./PopochiuWalkableArea) - _TODO_.
+  - [PopochiuProp](./PopochiuProp-Interface) - _TODO_.
+  - [PopochiuHotspot](./PopochiuHotspot-pointer) - _TODO_.
+  - [PopochiuRegion](./PopochiuRegion-pointer) - _TODO_.
+- [PopochiuCharacter](./PopochiuCharacter) - _TODO_.
+- [PopochiuInventoryItem](./PopochiuInventoryItem) - _TODO_.
+- [PopochiuDialog](./PopochiuDialog) - _TODO_.
