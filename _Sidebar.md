@@ -19,6 +19,7 @@
   * [(G) Graphic interface](./(G)-Graphic-Interface)
   * [(Cursor) Mouse pointer](./(Cursor)-Mouse-pointer)
 * [Main classes](./Main-classes)
+  * [PopochiuClickable](./PopochiuClickable)
   * ![icon_room-trimmed](https://user-images.githubusercontent.com/4536477/167853940-fee272a5-8bed-4b1d-a1c8-5ed4c6735fb6.png) [PopochiuRoom](./PopochiuRoom)
     * ![icon_walkable_area](https://github.com/mapedorr/popochiu/blob/main/addons/Popochiu/icons/walkable_area.png?raw=true) [PopochiuWalkableArea](./PopochiuWalkableArea)
     * ![icon_prop](https://user-images.githubusercontent.com/4536477/167877783-8c6c4b7c-7269-4de3-a7d9-50b28d13d11d.png) [PopochiuProp](./PopochiuProp)
