@@ -14,7 +14,7 @@ When you select a PopochiuCharacter in the scene tree of a PopochiuRoom, you'll 
 
 You'll need to open the PopochiuCharacter' scene in order to modify its properties.
 
-<!-- PONER character_inspector_in_room.png AQUÍ -->
+![character_inspector_in_room](https://user-images.githubusercontent.com/4536477/203992276-bdbf3bcb-a1bf-4328-be04-3b3caa186b53.png)
 
 
 
