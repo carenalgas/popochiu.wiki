@@ -12,24 +12,24 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
 ## Export
 
-* **script_name** *[String](https://docs.godotengine.org/en/stable/classes/class_string.html)*. The identifier of the room.
-* **has_player** *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)*. *Default* `true`. Indicated to Popochiu if this room should add the Playable Character to its Characters node.
-* **hide_gi** *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)*. *Default* `false`. Use it to hide the graphic interface when in this room. Useful for cutscenes, splash screens and menus.
-* **limit_left** *[int](https://docs.godotengine.org/en/stable/classes/class_int.html)*. *Default* `INF`. Defines the left limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
-* **limit_right** *[int](https://docs.godotengine.org/en/stable/classes/class_int.html)*. *Default* `INF`. Defines the right limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
-* **limit_top** *[int](https://docs.godotengine.org/en/stable/classes/class_int.html)*. *Default* `INF`. Defines the top (up) limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
-* **limit_bottom** *[int](https://docs.godotengine.org/en/stable/classes/class_int.html)*. *Default* `INF`. Defines the bottom (down) limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
+* **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). The identifier of the room used in scripts.
+* **has_player** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Indicated to Popochiu if this room should add the Playable Character to its Characters node.
+* **hide_gi** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Use it to hide the graphic interface when in this room. Useful for cutscenes, splash screens and menus.
+* **limit_left** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `INF`. Defines the left limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
+* **limit_right** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `INF`. Defines the right limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
+* **limit_top** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `INF`. Defines the top (up) limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
+* **limit_bottom** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `INF`. Defines the bottom (down) limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
 
 ## Public
 
-* **is_current** *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)*. `true` if this is the room in which players are.
-* **characters_cfg** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*. Stores dictionaries with the info about each PopochiuCharacter position inside the room when it is added to the tree. Used by Popochiu to know where to place, inside the room, the global instances of each character.
+* **is_current** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). `true` if this is the room in which players are.
+* **characters_cfg** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html). Stores dictionaries with the info about each PopochiuCharacter position inside the room when it is added to the tree. Used by Popochiu to know where to place, inside the room, the global instances of each character.
 
 ## Private
 
-* **_path** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*. The points of the created path to follow when the playable character is moving through the room.
-* **_moving_character** *[PopochiuCharacter](https://github.com/mapedorr/popochiu/wiki/PopochiuCharacter)*. The instance of the current character that is moving around the room.
-* **_nav_path** *[PopochiuWalkableArea](https://github.com/mapedorr/popochiu/wiki/PopochiuWalkableArea)*. The active PopochiuWalkableArea that characters can move through.
+* **_path** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html). The points of the created path to follow when the playable character is moving through the room.
+* **_moving_character** [PopochiuCharacter](https://github.com/mapedorr/popochiu/wiki/PopochiuCharacter). The instance of the current character that is moving around the room.
+* **_nav_path** [PopochiuWalkableArea](https://github.com/mapedorr/popochiu/wiki/PopochiuWalkableArea). The active PopochiuWalkableArea that characters can move through.
 
 
 
@@ -62,11 +62,11 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
   Called by Popochiu when moving to another room, and before removing this room from the tree. It stops this room' processing, removes the global instances of the characters from it, and calls `on_room_exited()`.
 
-* **add_character(** `chr: PopochiuCharacter` **)** *void*
+* **add_character(** [PopochiuCharacter](./PopochiuCharacter) `chr` **)** *void*
 
   Adds a global PopochiuCharacter to the Characters node and connects to their `started_walk_to` and `stoped_walk` signals.
 
-* **remove_character(** `chr: PopochiuCharacter` **)** *void*
+* **remove_character(** [PopochiuCharacter](./PopochiuCharacter) `chr` **)** *void*
 
   Removes (without destroying it) a global PopochiuCharacter from the Characters node.
 
@@ -74,7 +74,7 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
   Hides all the nodes inside its Props child.
 
-* **has_character(** `character_name: String` **)** *bool*
+* **has_character(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `character_name` **)** *bool*
 
   Looks for a PopochiuCharacter inside its Characters child.
 
@@ -84,23 +84,23 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
 ## Set and get
 
-* **get_point(** `point_name: String` **)** *[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html)*
+* **get_point(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `point_name` **)** *[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html)*
 
   Returns the global position of the [Position2D](https://docs.godotengine.org/en/stable/classes/class_position2d.html) node inside `$Points` which `name` is equal to `point_name`. Returns `Vector2D.ZERO` if the node doesn't exists.
 
-* **get_prop(** `prop_name: String` **)** *[PopochiuProp](./PopochiuProp)*
+* **get_prop(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `prop_name` **)** *[PopochiuProp](./PopochiuProp)*
 
   Returns the [PopochiuProp](./PopochiuProp) inside the *"props"* group which `script_name` matches `prop_name`.
 
-* **get_hotspot(** `hotspot_name: String` **)** *[PopochiuHotspot](./PopochiuHotspot)*
+* **get_hotspot(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `hotspot_name` **)** *[PopochiuHotspot](./PopochiuHotspot)*
 
   Returns the [PopochiuHotspot](./PopochiuHotspot) inside the *"hotspots"* group which `script_name` matches `hotspot_name`.
 
-* **get_region(** `region_name: String` **)** *[PopochiuRegion](./PopochiuRegion)*
+* **get_region(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `region_name` **)** *[PopochiuRegion](./PopochiuRegion)*
 
   Returns the [PopochiuRegion](./PopochiuRegion) inside the *"regions"* group which `script_name` matches `region_name`.
 
-* **get_walkable_area(** `walkable_area_name: String` **)** *[PopochiuWalkableArea](./PopochiuWalkableArea)*
+* **get_walkable_area(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `walkable_area_name` **)** *[PopochiuWalkableArea](./PopochiuWalkableArea)*
 
   Returns the [PopochiuWalkableArea](./PopochiuWalkableArea) inside the *"walkable_areas"* group which `script_name` matches `walkable_area_name`.
 
@@ -136,24 +136,24 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
   Returns the number of childs inside the `$Characters` node.
 
-* **set_is_current(** `value: bool` **)** *void*
+* **set_is_current(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `value` **)** *void*
 
   Enables this room to listen for unhandled inputs when this is Popochiu´s current room.
 
-* **set_active_walkable_area(** `walkable_area_name: String` **)** *void*
+* **set_active_walkable_area(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `walkable_area_name` **)** *void*
 
-  Makes the [PopochiuWalkableArea](./PopochiuWalkableArea) which `name` matches `walkable_area_name` the active walkable area.
+  Makes the [PopochiuWalkableArea](./PopochiuWalkableArea) which `name` matches `walkable_area_name` the active walkable area.****
 
 ## Private
 
-* **_move_along_path(** `distance` **)** *void*
+* **_move_along_path(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `distance` **)** *void*
 
-  _TODO_
+  Makes a character moves along the path calculated inside a [PopochiuWalkableArea](./PopochiuWalkableArea) from the position where the character is and the position where a click in the room was registered.
 
-* **_update_navigation_path(** `character: PopochiuCharacter, start_position: Vector2, end_position: Vector2` **)** *void*
+* **_update_navigation_path(** [PopochiuCharacter](./PopochiuCharacter) `character`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `start_position`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `end_position` **)** *void*
 
-  _TODO_
+  Determines the path to use when moving a character inside the room. If the character is ignoring walkable areas (`PopochiuCharacter.ignore_walkable_areas == true`), the path will be a line between the character´s position and the position where the click was registered, otherwise it will be the shortest path inside the active [PopochiuWalkableArea](./PopochiuWalkableArea) from the character´s position to the position inside the walkable area where the click was registered. 
 
 * **_clear_navigation_path()** *void*
 
-  _TODO_
+  Clears the path being used by a character to move from one point to another, and makes the character to idle.

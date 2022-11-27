@@ -8,28 +8,22 @@ Can trigger events when the player walks on them. Can tint the PC.
 
 
 
-# Inspector
-
-_Nothing here yet._
-
-
-
 # Properties
 
 ## Export
 
-* **script_name** **. *Default* `''`. The identifier of the Region.
-* **description** **. *Default* `''`. A description that can be used to show more info about the Region.
-* **enabled** **. *Default* `true`. Defines if the Region can trigger behaviors when characters enters or leaves.
-* **tint** **. *Default* `Color.white`. The color to aply to the character that enters the Region.
+* **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the Region used in scripts.
+* **description** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. A description that can be used to show more info about the Region.
+* **enabled** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Defines if the Region can trigger behaviors when characters enters or leaves.
+* **tint** [Color](https://docs.godotengine.org/en/stable/classes/class_color.html). *Default* `Color.white`. The color to aply to the character that enters the Region.
 
 ## Public
 
-_Nothing here yet._
+Nothing here yet.
 
 ## Private
 
-_Nothing here yet._
+Nothing here yet.
 
 
 
@@ -38,28 +32,30 @@ _Nothing here yet._
 
 ## Virtual
 
-* **on_character_entered(** `chr: PopochiuCharacter` **)** *void*
+> For a detailed and exemplified description of all the virtual methods of this class go to the [Your scripts > Region](./Region#methods) page.
 
-  _TODO_.
+* **on_character_entered(** [PopochiuCharacter](./PopochiuCharacter) `chr` **)** *void*
 
-* **on_character_exited(** `chr: PopochiuCharacter` **)** *void*
+  Called when a `chr` ([PopochiuCharacter](./PopochiuCharacter)) enters the region.
 
-  _TODO_.
+* **on_character_exited(** [PopochiuCharacter](./PopochiuCharacter) `chr` **)** *void*
+
+  Called when a `chr` ([PopochiuCharacter](./PopochiuCharacter)) leaves the region.
 
 
 ## Public
 
-_Nothing here yet._
+Nothing here yet.
 
 ## Set and get
 
-* **_set_enabled(** `value: bool` **)** *void*
+* **_set_enabled(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `value` **)** *void*
 
-  _TODO_.
+  Enables or disables the region, updating also the `monitoring` property inherited from [Area2D](https://docs.godotengine.org/en/stable/classes/class_area2d.html) to `value`.
 
 
 ## Private
 
-* **_check_area(** `area: PopochiuCharacter, entered: bool` **)** *void*
+* **_check_area(** [PopochiuCharacter](./PopochiuCharacter) `area`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `entered` **)** *void*
 
-  _TODO_.
+  Verifies if the object that entered or exited this node is a [PopochiuCharacter](./PopochiuCharacter). If `true`, the corresponding method is called: `on_character_entered` or `on_character_exited` respectively.

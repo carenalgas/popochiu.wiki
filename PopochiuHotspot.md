@@ -20,15 +20,15 @@ When selecting a Hotspot in the scene tree (Scene dock), Popochiu will enable tw
 
 ## Export
 
-_Nothing here yet._
+Nothing here yet.
 
 ## Public
 
-_Nothing here yet._
+Nothing here yet.
 
 ## Private
 
-_Nothing here yet._
+Nothing here yet.
 
 
 
@@ -37,16 +37,16 @@ _Nothing here yet._
 
 ## Virtual
 
-_Nothing here yet._
+> For a detailed and exemplified description of all the virtual methods of this class (included those inherited from [PopochiuClickable](./PopochiuClickable)), go to the [Your scripts > Hotspot](./Hotspot#methods) page.
 
 ## Public
 
-_Nothing here yet._
+Nothing here yet.
 
 ## Set and get
 
-_Nothing here yet._
+Nothing here yet.
 
 ## Private
 
-_Nothing here yet._
+Nothing here yet.
