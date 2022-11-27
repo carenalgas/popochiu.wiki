@@ -10,13 +10,13 @@ Base class of the objects which players interact with inside rooms: Props, Hotsp
 
 ## Export
 
-* **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the object used in scripts.
-* **description** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The name shown to players when the cursor hovers the object.
-* **clickable** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Whether the object will listen to interactions.
-* **baseline** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `0`. The `y` position of the baseline relative to the center of the object..
-* **walk_to_point** [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html). *Default* `Vector2.ZERO`. The position where characters will move when aproaching the object.
-* **cursor** [Cursor](./(Cursor)-Mouse-pointer#enumerations). *Default* `Cursor.NONE`. The texture to use when the cursor hovers the object.
 * **always_on_top** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Wheter the object will be rendered always above other objects in the room.
+* **baseline** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `0`. The `y` position of the baseline relative to the center of the object..
+* **clickable** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Whether the object will listen to interactions.
+* **cursor** [Cursor](./(Cursor)-Mouse-pointer#enumerations). *Default* `Cursor.NONE`. The texture to use when the cursor hovers the object.
+* **description** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The name shown to players when the cursor hovers the object.
+* **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the object used in scripts.
+* **walk_to_point** [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html). *Default* `Vector2.ZERO`. The position where characters will move when aproaching the object.
 
 ## Public
 
@@ -36,13 +36,13 @@ Base class of the objects which players interact with inside rooms: Props, Hotsp
 
   Called when players INTERACT (click) with the object.
 
-* **on_look()** *void*
-
-  Called when players LOOK AT/EXAMINE (right click) the object.
-
 * **on_item_used(** [PopochiuInventoryItem](./PopochiuInventoryItem) `item` **)** *void*
 
   Called when a PopochiuInventoryItem is used on the object.
+
+* **on_look()** *void*
+
+  Called when players LOOK AT/EXAMINE (right click) the object.
 
 * **on_room_set()** *void*
 
@@ -50,14 +50,6 @@ Base class of the objects which players interact with inside rooms: Props, Hotsp
 
 
 ## Public
-
-* **hide_helpers()** *void*
-
-  Used by the plugin to hide the visual helpers that show the `baseline` and `walk_to_point` of the object in Godot´s 2D Canvas.
-
-* **show_helpers()** *void*
-
-  Used by the plugin to make visible the visual helpers that show the `baseline` and `walk_to_point` of the object in Godot´s 2D Canvas when a PopochiuClickable is selected in the scene tree.
 
 * **disable(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
@@ -67,28 +59,35 @@ Base class of the objects which players interact with inside rooms: Props, Hotsp
 
   Makes the object visible, and consequently enables it from registering interactions.
 
+* **hide_helpers()** *void*
+
+  Used by the plugin to hide the visual helpers that show the `baseline` and `walk_to_point` of the object in Godot´s 2D Canvas.
+
+* **show_helpers()** *void*
+
+  Used by the plugin to make visible the visual helpers that show the `baseline` and `walk_to_point` of the object in Godot´s 2D Canvas when a PopochiuClickable is selected in the scene tree.
+
 ## Set and get
 
 * **get_description()** *[String](https://docs.godotengine.org/en/stable/classes/class_string.html)*
 
   Returns the `description` of the object passing it through `E.get_text()`, which can be used to show it in different languages when using localization.
 
-* **set_baseline(** [int](https://docs.godotengine.org/en/stable/classes/class_int.html) `value` **)** *void*
-
-  When in the Editor, makes the `$BaselineHelper` child to be rendered in the Canvas showing a line where the `baseline` of this object is.
-
-* **set_walk_to_point(** [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `value` **)** *void*
-
-  When in the Editor, makes the `$WalkToHelper` child to be rendered in the Canvas showing a [Position2D](https://docs.godotengine.org/en/stable/classes/class_position2d.html) where the `walk_to_point` of this object is.
-
 * **get_walk_to_point()** *[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html)*
 
   When running the game, returns the global position of the `walk_to_point`. When in the Editor, returns the value of the `walk_to_point`.
+
+* **set_baseline(** [int](https://docs.godotengine.org/en/stable/classes/class_int.html) `value` **)** *void*
+
+  When in the Editor, makes the `$BaselineHelper` child to be rendered in the Canvas showing a line where the `baseline` of this object is.
 
 * **set_room(** [PopochiuRoom](./PopochiuRoom) `value` **)** *void*
 
   Calls `on_room_set()` when the room to which this object belongs is setted.
 
+* **set_walk_to_point(** [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `value` **)** *void*
+
+  When in the Editor, makes the `$WalkToHelper` child to be rendered in the Canvas showing a [Position2D](https://docs.godotengine.org/en/stable/classes/class_position2d.html) where the `walk_to_point` of this object is.
 
 ## Private
 

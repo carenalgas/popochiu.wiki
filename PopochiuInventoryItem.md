@@ -6,12 +6,6 @@ An object the player can grab and use in Props, Hotspots, characters and other i
 
 
 
-# Inspector
-
-_Nothing here yet_.
-
-
-
 # Properties
 
 ## Signals
@@ -21,37 +15,25 @@ _Nothing here yet_.
 
 ## Export
 
-* **description** *[String](https://docs.godotengine.org/en/stable/classes/class_string.html)*. *Default* `''`. _TODO_.
-* **stack** *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)*. *Default* `false`. _TODO_.
-* **script_name** *[String](https://docs.godotengine.org/en/stable/classes/class_string.html)*. *Default* `''`. _TODO_.
-* **cursor**. *[Cursor](./(Cursor)-Mouse-pointer#enumerations)*. *Default* `Cursor.NONE`. _TODO_.
+* **cursor**. [Cursor](./(Cursor)-Mouse-pointer#enumerations). *Default* `Cursor.NONE`. _TODO_.
+* **description** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. _TODO_.
+* **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. _TODO_.
+* **stack** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. _TODO_.
 
 ## Public
 
-* **amount** *[int](https://docs.godotengine.org/en/stable/classes/class_int.html)*. *Default* `1`. Not in use yet.
-* **in_inventory** *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)*. *Default* `false`. _TODO_.
+* **amount** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `1`. Not in use yet.
+* **in_inventory** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. _TODO_.
 
 ## Private
 
-_Nothing here yet_
+Nothing here yet.
 
 
 
 # Methods
 
 ## Virtual
-
-* **on_interact()** *void*
-
-  _TODO_.
-
-* **on_look()** *void*
-
-  _TODO_.
-
-* **on_item_used(** `item: PopochiuInventoryItem` **)** *void*
-
-  _TODO_.
 
 * **on_added_to_inventory()** *void*
 
@@ -61,14 +43,25 @@ _Nothing here yet_
 
   _TODO_.
 
+* **on_interact()** *void*
+
+  _TODO_.
+
+* **on_item_used(** [PopochiuInventoryItem](./PopochiuInventoryItem) `item` **)** *void*
+
+  _TODO_.
+
+* **on_look()** *void*
+
+  _TODO_.
 
 ## Public
 
-_Nothing here yet._
+Nothing here yet.
 
 ## Set and get
 
-* **set_in_inventory(** `value: bool` **)** *void*
+* **set_in_inventory(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `value` **)** *void*
 
   _TODO_.
 
@@ -79,10 +72,10 @@ _Nothing here yet._
 
 ## Private
 
-* **_toggle_description(** `display: bool` **)** *void*
+* **_toggle_description(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `display` **)** *void*
 
   _TODO_.
 
-* **_on_action_pressed(** `event: InputEvent` **)** *void*
+* **_on_action_pressed(** [InputEvent](https://docs.godotengine.org/en/stable/classes/class_inputevent.html) `event` **)** *void*
 
   _TODO_.

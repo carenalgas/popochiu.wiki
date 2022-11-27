@@ -12,9 +12,9 @@ Can trigger events when the player walks on them. Can tint the PC.
 
 ## Export
 
-* **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the Region used in scripts.
 * **description** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. A description that can be used to show more info about the Region.
 * **enabled** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Defines if the Region can trigger behaviors when characters enters or leaves.
+* **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the Region used in scripts.
 * **tint** [Color](https://docs.godotengine.org/en/stable/classes/class_color.html). *Default* `Color.white`. The color to aply to the character that enters the Region.
 
 ## Public
@@ -27,12 +27,11 @@ Nothing here yet.
 
 
 
-
 # Methods
 
 ## Virtual
 
-> For a detailed and exemplified description of all the virtual methods of this class go to the [Your scripts > Region](./Region#methods) page.
+> 🤓 For a detailed and exemplified description of all the virtual methods of this class go to the [Your scripts > Region](./Region#methods) page.
 
 * **on_character_entered(** [PopochiuCharacter](./PopochiuCharacter) `chr` **)** *void*
 
