@@ -34,7 +34,7 @@ When selecting a Prop in the scene tree (Scene dock), Popochiu will enable two b
 
 ## Public
 
-_Nothing here yet_
+_Nothing here yet_.
 
 ## Private
 

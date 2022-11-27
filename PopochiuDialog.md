@@ -2,13 +2,7 @@
 
 # Description
 
-_TODO_
-
-
-
-# Inspector
-
-_TODO_
+For branching dialog, can have dialog options that trigger a script.
 
 
 
@@ -16,16 +10,16 @@ _TODO_
 
 ## Export
 
-_TODO_
+* **options** **. *Default* `[]`. Array of PopochiuDialogOption.
+* **script_name** **. *Default* `''`. _TODO_.
 
 ## Public
 
-_TODO_
+Nothing here yet.
 
 ## Private
 
-_TODO_
-
+Nothing here yet.
 
 
 
@@ -33,16 +27,55 @@ _TODO_
 
 ## Virtual
 
-_TODO_
+* **on_start()** *void*
+
+  _TODO_.
+
+* **option_selected(** `opt: PopochiuDialogOption` **)** *void*
+
+  _TODO_.
+
 
 ## Public
 
-_TODO_
+* **start()** *void*
+
+  _TODO_.
+
+* **stop()** *void*
+
+  _TODO_.
+
+* **get_option(** `opt_id: String` **)** *PopochiuDialogOption*
+
+  _TODO_.
+
+* **turn_on_options(** `ids: Array` **)** *void*
+
+  _TODO_.
+
+* **turn_off_options(** `ids: Array` **)** *void*
+
+  _TODO_.
+
+* **turn_off_forever_options(** `ids: Array` **)** *void*
+
+  _TODO_.
+
 
 ## Set and get
 
-_TODO_
+* **set_options(** `value: Array` **)** *void*
+
+  _TODO_.
+
 
 ## Private
 
-_TODO_
+* **_show_options()** *void*
+
+  _TODO_.
+
+* **_on_option_selected(** `opt: PopochiuDialogOption` **)** *void*
+
+  _TODO_.
