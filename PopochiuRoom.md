@@ -25,7 +25,6 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 * **is_current** *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)*. `true` if this is the room in which players are.
 * **characters_cfg** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*. Stores dictionaries with the info about each PopochiuCharacter position inside the room when it is added to the tree. Used by Popochiu to know where to place, inside the room, the global instances of each character.
 
-
 ## Private
 
 * **_path** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*. The points of the created path to follow when the playable character is moving through the room.
@@ -57,7 +56,6 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
   Not working yet.
 
-
 ## Public
 
 * **exit_room()** *void*
@@ -84,69 +82,67 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
   Called by Popochiu when loading the room to make the camera follow the limits of this room's camera setup.
 
-
 ## Set and get
 
-* **get_point(** `point_name: String` **)** *Vector2*
+* **get_point(** `point_name: String` **)** *[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html)*
 
-  _TODO_
+  Returns the global position of the [Position2D](https://docs.godotengine.org/en/stable/classes/class_position2d.html) node inside `$Points` which `name` is equal to `point_name`. Returns `Vector2D.ZERO` if the node doesn't exists.
 
-* **get_prop(** `prop_name: String` **)** *PopochiuProp*
+* **get_prop(** `prop_name: String` **)** *[PopochiuProp](./PopochiuProp)*
 
-  _TODO_
+  Returns the [PopochiuProp](./PopochiuProp) inside the *"props"* group which `script_name` matches `prop_name`.
 
-* **get_hotspot(** `hotspot_name: String` **)** *PopochiuHotspot*
+* **get_hotspot(** `hotspot_name: String` **)** *[PopochiuHotspot](./PopochiuHotspot)*
 
-  _TODO_
+  Returns the [PopochiuHotspot](./PopochiuHotspot) inside the *"hotspots"* group which `script_name` matches `hotspot_name`.
 
-* **get_region(** `region_name: String` **)** *PopochiuRegion*
+* **get_region(** `region_name: String` **)** *[PopochiuRegion](./PopochiuRegion)*
 
-  _TODO_
+  Returns the [PopochiuRegion](./PopochiuRegion) inside the *"regions"* group which `script_name` matches `region_name`.
 
-* **get_walkable_area(** `walkable_area_name: String` **)** *PopochiuWalkableArea*
+* **get_walkable_area(** `walkable_area_name: String` **)** *[PopochiuWalkableArea](./PopochiuWalkableArea)*
 
-  _TODO_
+  Returns the [PopochiuWalkableArea](./PopochiuWalkableArea) inside the *"walkable_areas"* group which `script_name` matches `walkable_area_name`.
 
-* **get_props()** *Array*
+* **get_props()** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*
 
-  _TODO_
+  Returns all the [PopochiuProps](./PopochiuProp) inside the *"props"* group.
 
-* **get_hotspots()** *Array*
+* **get_hotspots()** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*
 
-  _TODO_
+  Returns all the [PopochiuHotspots](./PopochiuHotspot) inside the *"hotspots"* group.
 
-* **get_regions()** *Array*
+* **get_regions()** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*
 
-  _TODO_
+  Returns all the [PopochiuRegions](./PopochiuRegion) inside the *"regions"* group.
 
-* **get_points()** *Array*
+* **get_points()** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*
 
-  _TODO_
+  Returns all the [Position2D](https://docs.godotengine.org/en/stable/classes/class_position2d.html) inside the `$Points` child.
 
-* **get_walkable_areas()** *Array*
+* **get_walkable_areas()** *[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)*
 
-  _TODO_
+  Returns all the [PopochiuWalkableAreas](./PopochiuWalkableArea) inside the *"walkable_areas"* group.
 
-* **get_active_walkable_area()** *PopochiuWalkableArea*
+* **get_active_walkable_area()** *[PopochiuWalkableArea](./PopochiuWalkableArea)*
 
-  _TODO_
+  Returns the active [PopochiuWalkableArea](./PopochiuWalkableArea). That is the one that characters are currently able to navigate.
 
-* **get_active_walkable_area_name()** *String*
+* **get_active_walkable_area_name()** *[String](https://docs.godotengine.org/en/stable/classes/class_string.html)*
 
-  _TODO_
+  Returns the `name` of the active [PopochiuWalkableArea](./PopochiuWalkableArea).
 
 * **get_characters_count()** *int*
 
-  _TODO_
+  Returns the number of childs inside the `$Characters` node.
 
 * **set_is_current(** `value: bool` **)** *void*
 
-  _TODO_
+  Enables this room to listen for unhandled inputs when this is Popochiu´s current room.
 
 * **set_active_walkable_area(** `walkable_area_name: String` **)** *void*
 
-  _TODO_
-
+  Makes the [PopochiuWalkableArea](./PopochiuWalkableArea) which `name` matches `walkable_area_name` the active walkable area.
 
 ## Private
 

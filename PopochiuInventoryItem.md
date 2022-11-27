@@ -24,7 +24,7 @@ _Nothing here yet_.
 * **description** *[String](https://docs.godotengine.org/en/stable/classes/class_string.html)*. *Default* `''`. _TODO_.
 * **stack** *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)*. *Default* `false`. _TODO_.
 * **script_name** *[String](https://docs.godotengine.org/en/stable/classes/class_string.html)*. *Default* `''`. _TODO_.
-* **cursor**. *[Cursor](.//(Cursor)-Mouse-pointer#enumerations)*. *Default* `Cursor.NONE`. _TODO_.
+* **cursor**. *[Cursor](./(Cursor)-Mouse-pointer#enumerations)*. *Default* `Cursor.NONE`. _TODO_.
 
 ## Public
 
