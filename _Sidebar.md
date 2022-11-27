@@ -37,4 +37,3 @@
   * [Character](./Character)
   * [InventoryItem](./InventoryItem)
   * [Dialog](./Dialog)
-* Class reference

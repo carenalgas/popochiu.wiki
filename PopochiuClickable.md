@@ -14,7 +14,7 @@ Base class of the objects which players interact with inside rooms: Props, Hotsp
 * **baseline** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `0`. The `y` position of the baseline relative to the center of the object..
 * **clickable** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Whether the object will listen to interactions.
 * **cursor** [Cursor](./(Cursor)-Mouse-pointer#enumerations). *Default* `Cursor.NONE`. The texture to use when the cursor hovers the object.
-* **description** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The name shown to players when the cursor hovers the object.
+* **description** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The text shown to players when the cursor hovers the object.
 * **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the object used in scripts.
 * **walk_to_point** [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html). *Default* `Vector2.ZERO`. The position where characters will move when aproaching the object.
 
@@ -93,7 +93,7 @@ Base class of the objects which players interact with inside rooms: Props, Hotsp
 
 * **_toggle_description(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `display` **)** *void*
 
-  Shows and hides the `description` when the cursor hovers or leaves the object. When the cursor is over it takes into account the queue of hovered objects in Popochiu (E) to add itself to its head or tale depending on its relation to the other objects in the queue. The `description` shown by Popochiu will be always the object in the tale of the queue.
+  Shows and hides (depending on the value of `display`) the `description` when the cursor hovers or leaves the object. When the cursor is over it takes into account the queue of hovered objects in Popochiu (E) to add itself to its head or tale depending on its relation to the other objects in the queue. The `description` shown by Popochiu will be always the object in the tale of the queue.
 
 * **_toggle_input()** *void*
 
