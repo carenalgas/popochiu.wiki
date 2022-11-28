@@ -1,5 +1,7 @@
 # Description
 
+Inherits [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html).
+
 Class for manipulating a single dialog option.
 
 

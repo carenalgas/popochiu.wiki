@@ -2,6 +2,8 @@
 
 # Description
 
+Inherits [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html).
+
 Creates dialogs with options.
 
 
@@ -10,8 +12,8 @@ Creates dialogs with options.
 
 ## Export
 
-* **options** **. *Default* `[]`. Array of [PopochiuDialogOption](./PopochiuDialogOption). This are the options that are shown on screen when the dialog is running.
-* **script_name** **. *Default* `''`. The identifier of the dialog used in scripts.
+* **options** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html). *Default* `[]`. Array of [PopochiuDialogOption](./PopochiuDialogOption). This are the options that are shown on screen when the dialog is running.
+* **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the dialog used in scripts.
 
 ## Public
 
