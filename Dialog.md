@@ -2,10 +2,11 @@
 Each dialog tree you create will have its own script file (based on **DialogTemplate.gd**). This is created with the name you give the dialog in the **Create dialog** popup prefixed by Dialog: E.g. DialogChatWithGlottis.gd, DialogQuestionare.gd.
 
 # Methods
-* **on_start()** _void_
+* **on_start()** *void*
 
 Use it to trigger something you want to happen before the dialog options appear.
 > IMPORTANT: You must always use a yield.
+
 ```GDScript
 func start() -> void:
   yield(E.run([
@@ -18,9 +19,10 @@ func start() -> void:
   .start()
 ```
 
-* **option_selected(**`opt: PopochiuDialogOption`**)** _void_
+* **option_selected(** [PopochiuDialogOption](./PopochiuDialogOption) `opt` **)** *void*
 
-Called when a dialog option is clicked. `opt` have an ***id: String*** that can be used to check which was the one selected.
+Called when a dialog option is clicked. The `id` property in `opt` can be used to check which was the option selected.
+
 ```GDScript
 func option_selected(opt: PopochiuDialogOption) -> void:
   match opt.id:

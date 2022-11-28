@@ -2,7 +2,7 @@
 
 # Description
 
-For branching dialog, can have dialog options that trigger a script.
+Creates dialogs with options.
 
 
 
@@ -10,8 +10,8 @@ For branching dialog, can have dialog options that trigger a script.
 
 ## Export
 
-* **options** **. *Default* `[]`. Array of PopochiuDialogOption.
-* **script_name** **. *Default* `''`. _TODO_.
+* **options** **. *Default* `[]`. Array of [PopochiuDialogOption](./PopochiuDialogOption). This are the options that are shown on screen when the dialog is running.
+* **script_name** **. *Default* `''`. The identifier of the dialog used in scripts.
 
 ## Public
 
@@ -27,55 +27,54 @@ Nothing here yet.
 
 ## Virtual
 
+> 🤓 For a detailed and exemplified description of all the virtual methods of this class, go to the [Your scripts > Dialog](./Dialog#methods) page.
+
 * **on_start()** *void*
 
-  _TODO_.
+  Use it to define custom behaviors before the dialog starts. ⚠️ You have to use a yield in this method in order to make the dialog to work properly.
 
-* **option_selected(** `opt: PopochiuDialogOption` **)** *void*
+* **option_selected(** [PopochiuDialogOption](./PopochiuDialogOption) `opt` **)** *void*
 
-  _TODO_.
-
+  Called when a dialog option is clicked. The `id` property in `opt` can be used to check which was the option selected.
 
 ## Public
 
+* **get_option(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `opt_id` **)** *[PopochiuDialogOption](./PopochiuDialogOption)*
+
+  Returns the [PopochiuDialogOption](./PopochiuDialogOption) which `id` is equal to `opt_id`.
+
 * **start()** *void*
 
-  _TODO_.
+  Starts the dialog by showing the list of options in a menu that is rendered on the bottom of the screen. Then it yields until the `dialog_finished` signal from [IDialog](./(D)-Dialog) is triggered.
 
 * **stop()** *void*
 
-  _TODO_.
+  Finishes the dialog (which makes the menu with the options to disappear) by triggering the `dialog_finished` signal from [IDialog](./(D)-Dialog).
 
-* **get_option(** `opt_id: String` **)** *PopochiuDialogOption*
+* **turn_off_options(** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) `ids` **)** *void*
 
-  _TODO_.
+  Disables each [PopochiuDialogOption](./PopochiuDialogOption) which `id` property matches each of the values in the `ids` array.
 
-* **turn_on_options(** `ids: Array` **)** *void*
+* **turn_off_forever_options(** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) `ids` **)** *void*
 
-  _TODO_.
+  Disables forever each [PopochiuDialogOption](./PopochiuDialogOption) which `id` property matches each of the values in the `ids` array. This means that each of those options cannot be enabled by code again.
 
-* **turn_off_options(** `ids: Array` **)** *void*
+* **turn_on_options(** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) `ids` **)** *void*
 
-  _TODO_.
-
-* **turn_off_forever_options(** `ids: Array` **)** *void*
-
-  _TODO_.
-
+  Enables each [PopochiuDialogOption](./PopochiuDialogOption) which `id` property matches each of the values in the `ids` array.
 
 ## Set and get
 
-* **set_options(** `value: Array` **)** *void*
+* **set_options(** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) `value` **)** *void*
 
-  _TODO_.
-
+  Creates a [PopochiuDialogOption](./PopochiuDialogOption) each time an element is added to `options` using Godot´s Inspector.
 
 ## Private
 
+* **_on_option_selected(** [PopochiuDialogOption](./PopochiuDialogOption) `opt` **)** *void*
+
+  This makes an option to be selected when clicked. It marks `opt` as `used` and adds 1 to its `used_times` property, then makes `opt` to be the value of the `selected_option` property in [IDialog](./(D)-Dialog), and finally sends `opt` to `option_selected()`.
+
 * **_show_options()** *void*
 
-  _TODO_.
-
-* **_on_option_selected(** `opt: PopochiuDialogOption` **)** *void*
-
-  _TODO_.
+  Emits the signal that will make this dialog options to appear on screen and connects to the `option_selected` signal on each of those [PopochiuDialogOption](./PopochiuDialogOption).

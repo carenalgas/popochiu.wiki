@@ -10,7 +10,7 @@ Base class of the objects which players interact with inside rooms: Props, Hotsp
 
 ## Export
 
-* **always_on_top** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Wheter the object will be rendered always above other objects in the room.
+* **always_on_top** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Whether the object will be rendered always above other objects in the room.
 * **baseline** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `0`. The `y` position of the baseline relative to the center of the object..
 * **clickable** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Whether the object will listen to interactions.
 * **cursor** [Cursor](./(Cursor)-Mouse-pointer#enumerations). *Default* `Cursor.NONE`. The texture to use when the cursor hovers the object.
@@ -97,7 +97,7 @@ Base class of the objects which players interact with inside rooms: Props, Hotsp
 
 * **_toggle_input()** *void*
 
-  Calles when the visibility of the object changes. If it is `clickable`, then the input will be enabled or disabled wheter the object is or not visible.
+  Calles when the visibility of the object changes. If it is `clickable`, then the input will be enabled or disabled Whether the object is or not visible.
 
 * **_translate()** *void*
 

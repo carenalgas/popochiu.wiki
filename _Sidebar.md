@@ -28,6 +28,7 @@
   * ![icon_character-trimmed](https://user-images.githubusercontent.com/4536477/167877520-b473448f-629e-4f39-83a2-eadcf8824b4c.png) [PopochiuCharacter](./PopochiuCharacter)
   * ![icon_inventory_item-trimmed](https://user-images.githubusercontent.com/4536477/167877574-7a40a323-e590-40e4-ac10-8db39107530e.png) [PopochiuInventoryItem](./PopochiuInventoryItem)
   * ![icon_dialog-trimmed](https://user-images.githubusercontent.com/4536477/167877608-8844d495-102d-403c-96a5-2b3296933bb6.png) [PopochiuDialog](./PopochiuDialog)
+    * [PopochiuDialogOption](./PopochiuDialogOption)
   * AudioCue
 * [Your scripts](./Your-scripts)
   * [Room](./Room)
