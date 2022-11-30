@@ -47,11 +47,11 @@ Nothing here yet.
 
 * **start()** *void*
 
-  Starts the dialog by showing the list of options in a menu that is rendered on the bottom of the screen. Then it yields until the `dialog_finished` signal from [IDialog](./(D)-Dialog) is triggered.
+  Starts the dialog by showing the list of options in a menu that is rendered on the bottom of the screen. Then it yields until the `dialog_finished` signal from [IDialog](./IDialog) is triggered.
 
 * **stop()** *void*
 
-  Finishes the dialog (which makes the menu with the options to disappear) by triggering the `dialog_finished` signal from [IDialog](./(D)-Dialog).
+  Finishes the dialog (which makes the menu with the options to disappear) by triggering the `dialog_finished` signal from [IDialog](./IDialog).
 
 * **turn_off_options(** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) `ids` **)** *void*
 
@@ -75,7 +75,7 @@ Nothing here yet.
 
 * **_on_option_selected(** [PopochiuDialogOption](./PopochiuDialogOption) `opt` **)** *void*
 
-  This makes an option to be selected when clicked. It marks `opt` as `used` and adds 1 to its `used_times` property, then makes `opt` to be the value of the `selected_option` property in [IDialog](./(D)-Dialog), and finally sends `opt` to `option_selected()`.
+  This makes an option to be selected when clicked. It marks `opt` as `used` and adds 1 to its `used_times` property, then makes `opt` to be the value of the `selected_option` property in [IDialog](./IDialog), and finally sends `opt` to `option_selected()`.
 
 * **_show_options()** *void*
 

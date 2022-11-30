@@ -50,9 +50,13 @@ E.run([A.play('sfx_door_open'), 'Player: What is this place'])
 
   Returns the playback position of the [AudioCue](./AudioCue) identified by `cue_name`. If not found, returns `-1.0`.
 
-* **play(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[Node](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node)*
+* **play(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
-  Plays the [AudioCue](./AudioCue) identified with `cue_name` when running inside an [E.run()](./(E)-Engine#methods). If `wait_to_end` is `true` the function will pause until the audio clip finishes. You can play the clip from a specific `position_2d` in the scene if the [AudioCue](./AudioCue) has its ***is_2d*** property as `true`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  > 🤓 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🤓
+
+  Plays the [AudioCue](./AudioCue) identified with `cue_name` when running inside an [E.run()](./Popochiu#methods). If `wait_to_end` is `true` the function will pause until the audio clip finishes. You can play the clip from a specific `position_2d` in the scene if the [AudioCue](./AudioCue) has its ***is_2d*** property as `true`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
 
   ```GDScript
   # The player character (PC) will say "What is this?" once the audio clip finishes playing.
@@ -64,17 +68,15 @@ E.run([A.play('sfx_door_open'), 'Player: What is this place'])
   ]), 'completed')
   ```
 
-  > It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
+* **play_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
-* **play_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[Node](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node)*
+  Plays the [AudioCue](./AudioCue) identified with `cue_name` when running outside an [E.run()](./Popochiu#methods). If `wait_to_end` is `true` the function will pause until the audio clip finishes. You can play the clip from a specific `position_2d` in the scene if the [AudioCue](./AudioCue) has its ***is_2d*** property as `true`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-  Plays the [AudioCue](./AudioCue) identified with `cue_name` when running outside an [E.run()](./(E)-Engine#methods). If `wait_to_end` is `true` the function will pause until the audio clip finishes. You can play the clip from a specific `position_2d` in the scene if the [AudioCue](./AudioCue) has its ***is_2d*** property as `true`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
 
   ```GDScript
   A.play_no_block('sfx_key')
   ```
-
-  > It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
 
   This is what you'll have to do in order to get the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) used to play an [AudioCue](./AudioCue).
 
@@ -86,9 +88,13 @@ E.run([A.play('sfx_door_open'), 'Player: What is this place'])
   asp.pitch_scale = A.semitone_to_pitch(-5.0)
   ```
 
-* **play_fade(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `duration = 1.0`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `from = -80.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `to = INF`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[Node](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node)*
+* **play_fade(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `duration = 1.0`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `from = -80.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `to = INF`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
+  > 🤓 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🤓
+  
   Same as `play()` but with a fade that will last `duration` seconds. You can specify the starting volume with `from` and the target volume with `to`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
 
   ```GDScript
   # Plays sfx_locker_open with a fade of 2 seconds.
@@ -100,48 +106,88 @@ E.run([A.play('sfx_door_open'), 'Player: What is this place'])
   ]), 'completed')
   ```
 
-  > It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
-
-* **play_fade_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `duration = 1.0`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `from = -80.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `to = INF`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[Node](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node)*
+* **play_fade_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `duration = 1.0`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `from = -80.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `to = INF`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
   Same as `play_no_block()` but with a fade that will last `duration` seconds. You can specify the starting volume with `from` and the target volume with `to`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
+  
   ```GDScript
   # Plays sfx_locker_open with a fade of 2 seconds.
-  # Won't pause the queue of instructions waiting for the clip to end.
+  # Will pause the method waiting for the clip to end.
   yield(A.play_fade_no_block('sfx_turn_on_pc', 2.0, true), 'completed')
 
+  # Once the sound effect stops playing, characters will say something
   E.run([
     "Player: I'm ready to use this computer now",
     "Popsy: Let's check the email"
   ])
   ```
 
-  > It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
+* **play_music(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `music_position = 0.0`**)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
-* **play_music(**`cue_name: String, fade_duration: float = 0.0, music_position: float = 0.0, is_in_queue: bool = true`**)** _Node_
-
-  Plays the music track named `cue_name`. It can fade for `fade_duration` seconds. You can change the track starting position in seconds with `music_position`. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  > 🤓 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🤓
+  
+  Plays the music track named `cue_name`. It can fade for `fade_duration` seconds. You can change the track starting position in seconds with `music_position`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
   It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio track.
 
   ```GDScript
-  func on_room_entered() -> void:
-    A.play_music('mx_classic', 1.5, 0.0, false)
+  func on_room_transition_finished() -> void:
+    E.run([
+      A.play_music('mx_classic', 1.5),
+      A.play('sfx_intro),
+      "Player: I like this music..."
+    ])
+  ```
+
+* **play_music_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `music_position = 0.0`**)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
+
+  Plays the music track named `cue_name` when running outside an [E.run()](./Popochiu#methods). It can fade for `fade_duration` seconds. You can change the track starting position in seconds with `music_position`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio track.
+
+  ```GDScript
+  func on_interact() -> void:
+    A.play_music_no_block('mx_radio_emotion')
+
+    E.run([
+      "Player: Wait... that radio station",
+      '...',
+      "Player: Is it Fernando Martínez?"
+    ])
   ```
 
 * **semitone_to_pitch(**`pitch: float`**)** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_
 
   Transforms `pitch` to a value that can be used to modify the ***pitch_scale*** of an [AudioStreamPlayer]((https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale)) or an [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html#class-audiostreamplayer2d-property-pitch-scale).
 
-* **stop(**`cue_name: String, fade_duration: float = 0.0, is_in_queue: bool = true`**)** *void*
+* **stop(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0` **)** *void*
 
-  Stops the [AudioCue](./AudioCue) with `cue_name`. Can use a fade that will last `fade_duration` seconds. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  > 🍑 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑
+  
+  Stops the [AudioCue](./AudioCue) with `cue_name`. Can use a fade that will last `fade_duration` seconds. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-  > Use it to stop music too.
+  **Use it to stop music too**.
 
   ```GDScript
-  yield(C.walk_to_clicked(false), 'completed')
-  A.stop('mx_classic', 2.0, false)
-  E.run(['Player: Outside is so cold...'])
+  func on_interact() -> void:
+    E.run([
+      "Player: I'm tired of this shit!!!",
+      A.stop('mx_classic'),
+      '....',
+      "Player: That's better"
+    ])
+  ```
+
+* **stop_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0` **)** *void*
+
+  Stops the [AudioCue](./AudioCue) with `cue_name`. Can use a fade that will last `fade_duration` seconds. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+  **Use it to stop music too**.
+
+  ```GDScript
+  func on_room_exited() -> void:
+    A.stop_no_block('mx_bar', 2.0)
+    A.stop_no_block('sfx_bar_ambience', 2.0)
   ```

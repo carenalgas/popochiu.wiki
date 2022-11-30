@@ -66,7 +66,7 @@ func on_interact() -> void:
 
 * **continue_clicked**
 
-  [E](./(E)-Engine) connects to this signal to make commands in queue to progress. E.g. You could emit this signal in order to make instructions in a run to continue without the players' intervention.
+  [E](./Popochiu) connects to this signal to make commands in queue to progress. E.g. You could emit this signal in order to make instructions in a run to continue without the players' intervention.
 
 * **freed**
 

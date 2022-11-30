@@ -84,12 +84,12 @@ Nothing here yet.
 
 * **_on_item_added(** [PopochiuInventoryItem](./PopochiuInventoryItem) `item`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `_animate` **)** *void*
 
-  Called when the `item_added` signal from [singleton I](./(I)-Inventory) is emitted. This checks if the added item was the one linked to this prop to disable itself.
+  Called when the `item_added` signal from [singleton I](./IInventory) is emitted. This checks if the added item was the one linked to this prop to disable itself.
 
 * **_on_item_discarded(** [PopochiuInventoryItem](./PopochiuInventoryItem) `item` **)** *void*
 
-  Called when the `item_discarded` signal from [singleton I](./(I)-Inventory) is emitted. This checks if the discarded item was the one linked to this prop to enable itself.
+  Called when the `item_discarded` signal from [singleton I](./IInventory) is emitted. This checks if the discarded item was the one linked to this prop to enable itself.
 
 * **_on_item_removed(** [PopochiuInventoryItem](./PopochiuInventoryItem) `item`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `_animate` **)** *void*
 
-  Called when the `item_removed` signal from [singleton I](./(I)-Inventory) is emitted.
+  Called when the `item_removed` signal from [singleton I](./IInventory) is emitted.

@@ -80,7 +80,7 @@ When scripting, Popochiu gives you access to functions that will help you to mak
 
 **Let's see examples of each one:**
 
-* [E. (for Engine)](./(E)-Engine) Is the shortcut for `Popochiu.gd`. It is the system main class, and is in charge of a making the game you build to work.
+* [E. (for Engine)](./Popochiu) Is the shortcut for `Popochiu.gd`. It is the system main class, and is in charge of a making the game you build to work.
 ```gdscript
 E.goto_room('FirstFloor')
 E.run(['Player: Hi', 'Player: How is it going?'])
@@ -88,38 +88,38 @@ E.wait(3)
 E.current_room.get_props()
 E.runnable(self, 'open_vault', [], 'completed')
 ```
-* [C. (for Character)](./(C)-Character) The shortcut for `ICharacter.gd`. The singleton that you can use to make characters do actions.
+* [C. (for Character)](./ICharacter) The shortcut for `ICharacter.gd`. The singleton that you can use to make characters do actions.
 ```gdscript
 C.walk_to_clicked()
 C.player_say('My scythe!')
 C.get_character('Glottis')
 C.character_say('Glottis', 'Ey! Manny')
 ```
-* [I. (for Inventory).](./(I)-Inventory) The shortcut for `IInventory.gd`. Use it to handle the inventory.
+* [I. (for Inventory).](./IInventory) The shortcut for `IInventory.gd`. Use it to handle the inventory.
 ```gdscript
 I.add_item('Key')
 I.add_item_as_active('CeremonialBread')
 I.remove_item('Beer')
 I.set_active_item('ChewingGum')
 ```
-* [D. (for Dialog).](./(D)-Dialog) The shortcut for `IDialog.gd`. Use it to start branching dialog.
+* [D. (for Dialog).](./IDialog) The shortcut for `IDialog.gd`. Use it to start branching dialog.
 ```gdscript
 D.show_dialog('Welcome')
 D.show_inline_dialog(['Yes', 'Nope', "Don't know..."])
 ```
-* [A. (for Audio).](./(A)-Audio) The shortcut for `AudioManager.gd`. Use it to play music and sounds.
+* [A. (for Audio).](./AudioManager) The shortcut for `AudioManager.gd`. Use it to play music and sounds.
 ```gdscript
 A.play('sfx_open_door')
 A.play_music('mx_shop')
 A.change_cue_pitch('sfx_alarm', 2.1)
 ```
-* [G. (for Graphic interface).](./(G)-Graphic-Interface) The shortcut for `IGraphicInterface.gd`. Use it to show or hide elements in the graphic interface.
+* [G. (for Graphic interface).](./IGraphicInterface) The shortcut for `IGraphicInterface.gd`. Use it to show or hide elements in the graphic interface.
 ```gdscript
 G.hide_interface()
 G.show_history()
 G.show_inventory()
 ```
-* [Cursor. (for the mouse pointer).](./(Cursor)-Mouse-pointer) The shortcut for `Cursor.tscn`. Use it to show or hide the mouse pointer.
+* [Cursor. (for the mouse pointer).](./Cursor) The shortcut for `Cursor.tscn`. Use it to show or hide the mouse pointer.
 ```gdscript
 Cursor.set_cursor(Cursor.Type.WAIT)
 Cursor.toggle_visibility(false)

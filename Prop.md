@@ -50,7 +50,7 @@ func on_item_used(item: PopochiuInventoryItem) -> void:
 
 * **on_linked_item_removed()** *void*
 
-Called when the [PopochiuInventoryItem](./PopochiuInventoryItem) linked to this prop is removed (once the `item_removed` signal from [singleton I](./(I)-Inventory) is emitted) from the inventory. This may happen when the inventory item dissapears forever from the game.
+Called when the [PopochiuInventoryItem](./PopochiuInventoryItem) linked to this prop is removed (once the `item_removed` signal from [singleton I](./IInventory) is emitted) from the inventory. This may happen when the inventory item dissapears forever from the game.
 
 ```GDScript
 func on_linked_item_removed() -> void:
@@ -62,7 +62,7 @@ func on_linked_item_removed() -> void:
 
 * **on_linked_item_discarded()** *void*
 
-Called when the [PopochiuInventoryItem](./PopochiuInventoryItem) linked to this prop is discarded (once the `item_discarded` signal from [singleton I](./(I)-Inventory) is emitted) from the inventory. This may happen when the inventory item is thrown away, but it still can be grabbed and put in the inventory again.
+Called when the [PopochiuInventoryItem](./PopochiuInventoryItem) linked to this prop is discarded (once the `item_discarded` signal from [singleton I](./IInventory) is emitted) from the inventory. This may happen when the inventory item is thrown away, but it still can be grabbed and put in the inventory again.
 
 ```GDScript
 func on_linked_item_removed() -> void:

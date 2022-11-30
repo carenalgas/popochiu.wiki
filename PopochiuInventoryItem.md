@@ -17,7 +17,7 @@ An object the player can grab and use in Props, Hotspots, characters and other i
 
 ## Export
 
-* **cursor**. [Cursor](./(Cursor)-Mouse-pointer#enumerations). *Default* `Cursor.NONE`. The cursor to show when the pointer is over this object.
+* **cursor**. [Cursor](./Cursor#enumerations). *Default* `Cursor.NONE`. The cursor to show when the pointer is over this object.
 * **description** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The text shown to players when the cursor hovers the object.
 * **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the object used in scripts.
 * **stack** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Whether the object can be stacked. ⚠️ Not used yet by any script ⚠️.
@@ -53,11 +53,11 @@ Nothing here yet.
 
 * **on_item_used(** [PopochiuInventoryItem](./PopochiuInventoryItem) `item` **)** *void*
 
-  Use it to define custom behaviors when another `item` is used on this one. By default this function shows a game message ( [G.display()](./(G)-Graphic-Interface#methods) ) warning the player that there is nothing defined for that action.
+  Use it to define custom behaviors when another `item` is used on this one. By default this function shows a game message ( [G.display()](./IGraphicInterface#methods) ) warning the player that there is nothing defined for that action.
 
 * **on_look()** *void*
 
-  Use it to define custom behaviors when players LOOK AT/EXAMINE (right click) the object. By default this function shows a game message ( [G.display()](./(G)-Graphic-Interface#methods) ) warning the player that there is nothing defined for that action.
+  Use it to define custom behaviors when players LOOK AT/EXAMINE (right click) the object. By default this function shows a game message ( [G.display()](./IGraphicInterface#methods) ) warning the player that there is nothing defined for that action.
 
 ## Public
 

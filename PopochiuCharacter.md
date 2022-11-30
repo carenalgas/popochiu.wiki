@@ -102,31 +102,31 @@ You'll need to open the PopochiuCharacter' scene in order to modify its properti
 
 * **face_clicked(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Makes the character face left or right depending on the direction of the clicked [PopochiuClickable](./PopochiuClickable) stored in [E.clicked](./(E)-Engine#properties). If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Makes the character face left or right depending on the direction of the clicked [PopochiuClickable](./PopochiuClickable) stored in [E.clicked](./Popochiu#properties). If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **face_left(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Sets `_looking_dir = Looking.LEFT` and yields until `idle()` is completed. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Sets `_looking_dir = Looking.LEFT` and yields until `idle()` is completed. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **face_right(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Sets `_looking_dir = Looking.RIGHT` and yields until `idle()` is completed. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Sets `_looking_dir = Looking.RIGHT` and yields until `idle()` is completed. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **face_up(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Sets `_looking_dir = Looking.UP` and yields until `idle()` is completed. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Sets `_looking_dir = Looking.UP` and yields until `idle()` is completed. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **face_up_right(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Sets `_looking_dir = Looking.UP_RIGHT` and yields until `idle()` is completed. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Sets `_looking_dir = Looking.UP_RIGHT` and yields until `idle()` is completed. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **face_down(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Sets `_looking_dir = Looking.DOWN` and yields until `idle()` is completed. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Sets `_looking_dir = Looking.DOWN` and yields until `idle()` is completed. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **grab(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Calls `play_grab` and yields until the `character_grab_done` signal is emitted, then plays the idle animation. When running inside a cutscene ([E.run_cutscene()](./(E)-Engine#methods)), ignores the mentioned behavior if the cutscene is skipped. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Calls `play_grab` and yields until the `character_grab_done` signal is emitted, then plays the idle animation. When running inside a cutscene ([E.run_cutscene()](./Popochiu#methods)), ignores the mentioned behavior if the cutscene is skipped. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **hide_helpers()** *void*
 
@@ -134,11 +134,11 @@ You'll need to open the PopochiuCharacter' scene in order to modify its properti
 
 * **idle(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Calls `playe_idle()` and then yields 0.2 seconds. When running inside a cutscene ( [E.run_cutscene()](./(E)-Engine#methods) ), ignores calling `play_idle()` if the cutscene is skipped. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Calls `playe_idle()` and then yields 0.2 seconds. When running inside a cutscene ( [E.run_cutscene()](./Popochiu#methods) ), ignores calling `play_idle()` if the cutscene is skipped. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **say(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `dialog`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Calls `play_talk()` and emits the `character_spoke` signal sending itself as parameter and the `dialog` line to show on screen. If an audio cue is defined for the emotion set in the dialogue line, then it is played by calling `A.play_no_block()`. When running inside a cutscene ( [E.run_cutscene()](./(E)-Engine#methods) ), it will ignore the previous mentioned instructions if the cutscene is skipped. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Calls `play_talk()` and emits the `character_spoke` signal sending itself as parameter and the `dialog` line to show on screen. If an audio cue is defined for the emotion set in the dialogue line, then it is played by calling `A.play_no_block()`. When running inside a cutscene ( [E.run_cutscene()](./Popochiu#methods) ), it will ignore the previous mentioned instructions if the cutscene is skipped. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **show_helpers()** *void*
 
@@ -146,11 +146,11 @@ You'll need to open the PopochiuCharacter' scene in order to modify its properti
 
 * **stop_walking(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Makes the character stop moving and emits the `stoped_walk` signal, then yields until the next frame. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Makes the character stop moving and emits the `stoped_walk` signal, then yields until the next frame. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 * **walk(** [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `target_pos`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_in_queue = true` **)** *void*
 
-  Makes `is_moving = true` and sets the value of `_looking_dir` to `Looking.LEFT` or `Looking.RIGHT` depending on the movement direction calculated with `target_pos`. It calls `play_walk()`, and after emitting the `started_walk_to` signal, yields until the `character_move_ended` signal is triggered. When running inside a cutscene ( [E.run_cutscene()](./(E)-Engine#methods) ), ignores calling `play_walk()` if the cutscene is skipped, and also sets the `position` of the character to `target_pos`. If you want to use it outside [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Makes `is_moving = true` and sets the value of `_looking_dir` to `Looking.LEFT` or `Looking.RIGHT` depending on the movement direction calculated with `target_pos`. It calls `play_walk()`, and after emitting the `started_walk_to` signal, yields until the `character_move_ended` signal is triggered. When running inside a cutscene ( [E.run_cutscene()](./Popochiu#methods) ), ignores calling `play_walk()` if the cutscene is skipped, and also sets the `position` of the character to `target_pos`. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 ## Set and get
 
@@ -171,4 +171,4 @@ You'll need to open the PopochiuCharacter' scene in order to modify its properti
 
 * **_translate()** *void*
 
-  Makes the `description` take the value returned by [E.get_text()](./(E)-Engine#methods) sending the `description_code` as parameter. This is used by the engine when translating the game in runtime.
+  Makes the `description` take the value returned by [E.get_text()](./Popochiu#methods) sending the `description_code` as parameter. This is used by the engine when translating the game in runtime.

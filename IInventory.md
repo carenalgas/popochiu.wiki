@@ -60,7 +60,7 @@ func on_interact() -> void:
 
 * **show_inventory(**`time: float = 1.0, is_in_queue: bool = true`**)** _void_
 
-  Makes the inventory to show for `time` seconds and then hide. If you want to use it outside a [E.run()](./(E)-Engine#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Makes the inventory to show for `time` seconds and then hide. If you want to use it outside a [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
   > Useful to show where the inventory is during a tutorial.
 
 ```GDScript
