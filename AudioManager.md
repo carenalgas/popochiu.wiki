@@ -15,25 +15,32 @@ Examples
 ```GDScript
 # Plays "the forest" music, with a fade of 1.5 secs, starting from 1.2 seconds
 A.play_music_no_block('mx_forest', 1.5, 1.2)
+
 # Plays the sound effect for opening a door, pausing the array of instructions until the audio finishes playing.
-E.run([A.play('sfx_door_open'), 'Player: What is this place'])
+E.run([
+  A.play('sfx_door_open'),
+  'Player: What is this place'
+])
 ```
+
+
 
 # Properties
 
 ## Public
 
-* **twelfth_root_of_two** [float](https://docs.godotengine.org/en/stable/classes/class_float.html). *Default* `pow(2.0, (1.0 / 12.0))`.
+* **twelfth_root_of_two** [float](https://docs.godotengine.org/en/stable/classes/class_float.html). *Default* `pow(2.0, (1.0 / 12.0))`. Used to convert a pitch value in semitones to a right value to use when changing the `pitch_scale` of an [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) or an [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html). Related to [pitch adjustments](https://en.wikipedia.org/wiki/Twelfth_root_of_two#Pitch_adjustment).
 
 ## Private
 
-* **_mx_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`.
-* **_sfx_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`.
-* **_vo_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`.
-* **_ui_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`.
-* **_active** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`.
-* **_all_in_one** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`.
-* **_fading_sounds** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`.
+* **_mx_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) in the music category like a map: `{ 'cue_name': AudioCue }`.
+* **_sfx_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) in the sound effects category like a map: `{ 'cue_name': AudioCue }`.
+* **_vo_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) in the voices category like a map: `{ 'cue_name': AudioCue }`.
+* **_ui_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) in the graphic interface category like a map: `{ 'cue_name': AudioCue }`.
+* **_active** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) that are currently active like a map: `{ 'cue_name': AudioCue }`.
+* **_all_in_one** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) available in the [AudioManager](./AudioManager) like a map: `{ 'cue_name': AudioCue }`.
+* **_fading_sounds** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) that are fading like a map: `{ 'cue_name': AudioCue }`. This is used when stopping sounds that are fading.
+
 
 
 # Methods
