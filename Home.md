@@ -8,11 +8,12 @@ It is inspired in [Adventure Game Studio](https://www.adventuregamestudio.co.uk/
 * A great tool for creating 2D point n' click and graphic adventure games.
 * Designed to offer the fast and easy-to-use workflow of Adventure Game Studio and PowerQuest.
 * **Since v1.9.0** Access all the rooms, characters, inventory items, dialogs, and audio files from your code with autocompletion.
-* Camera follows the player character (PC).
+* Camera follows the player-controlled character (PC).
 * Main tab in Popochiu's dock is the hub for rooms, characters, inventory items and dialog trees.
 * Room tab allows to create and delete props, hotspots and regions for the current room in the Editor.
 * The Audio tab works as an interface to sort audio files by type: music, sound effects, voice and graphic interface. They can be added to each category automatically if the files have the corresponding prefix: mx_, sfx_, vo_, and ui_.
 * Audio cues allow to set pitch and volume (both with randomization), and the result can be listen in the Audio tab with just a click.
+* **Since v1.9.0** Save and load game sessions.
 
 ### Scripting features
 Popochiu has a function for queuing instructions: `E.run(instructions: Array)`. This is very useful to write not-branching conversations or reactions to player's actions in a simple way. **The purpose of this function is to save you from having to put each instruction in a `yield`!**.

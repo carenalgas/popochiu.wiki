@@ -68,11 +68,26 @@ Things to highlight in the screenshot:
 * Popochiu uses a set fo prefixes to automatically categorize the files for you: mx_ (for music), sfx_ (for sound effects), vo_ (for voices), and (ui_) for graphic interface sounds.
 * New audio files will be automatically scanned if you add them while the Editor is open. But the 🔍 **Search audio files** button is there in case your files doesn't appear.
 
-## Settings tab
 
-Here you can change the transition color when moving between rooms or skipping a cutscene.
+## Settings
 
-![dock_quick_view-tab_settings](https://user-images.githubusercontent.com/4536477/166223014-b090f347-fbfd-47d8-9219-1e1abb5e42a4.png)
+Allows you to change properties related to the game behavior.
+
+AQUÍ EL LA CAPTURA
+
+Things to highlight in the screenshot:
+- **Skip Cutscene Time**: Define the time it will take to skip a cutscene when players press ESC.
+- **Text Speeds**: The options to set text speeds. This are in seconds, and represent how long it will take for each character to appear.
+  > Players can switch between this values while playing
+- **Auto Continue Text**: Wheter the texts will continue to the next one once their animation finishes, or if players will have to press click to do so.
+  > Players can switch this while playing
+- **Inventory limit**: The max number of items players will be able to put in the inventory.
+- **Inventory Always Visible**: Wheter the inventory will be always visible, or players will have to do something to make it appear.
+- **Toolbar Always Visible**: Wheter the toolbar (in-game settings) will be always visible, or players will have to do something to make it appear.
+- **Fade Color**: The color to which the screen goes when moving between rooms or skipping a cutscene.
+- **Scale GUI**: Wheter the Graphic Interface should scale to match the game size. The default graphic interface is created on a 320x180 resolution.
+- **Max Dialog Options**: The number of dialog options to show before showing a scroll bar to render those that exceed this limit.
+
 
 # Popochiu core (quick view)
 
@@ -88,12 +103,25 @@ E.wait(3)
 E.current_room.get_props()
 E.runnable(self, 'open_vault', [], 'completed')
 ```
+* [R. (for Room)](./IRoom) The shortcut for `IRoom.gd`. The singleton that you can use to access props, hotspots, regions and walkable areas in the current room; or to access to data from other rooms.
+```gdscript
+R.get_prop('DeckOfcards')
+R.get_hotspot('Window')
+R.Garage.state.is_locked = false
+```
 * [C. (for Character)](./ICharacter) The shortcut for `ICharacter.gd`. The singleton that you can use to make characters do actions.
 ```gdscript
 C.walk_to_clicked()
 C.player_say('My scythe!')
 C.get_character('Glottis')
 C.character_say('Glottis', 'Ey! Manny')
+```
+> ⬇️ Since version 1.9.0 ⬇️
+```gdscript
+C.walk_to_clicked()
+C.player_say('My scythe!')
+C.Glottis.say('Ey! Manny')
+C.Glottis.walk_to_prop('Car')
 ```
 * [I. (for Inventory).](./IInventory) The shortcut for `IInventory.gd`. Use it to handle the inventory.
 ```gdscript
@@ -102,16 +130,33 @@ I.add_item_as_active('CeremonialBread')
 I.remove_item('Beer')
 I.set_active_item('ChewingGum')
 ```
+> ⬇️ Since version 1.9.0 ⬇️
+```gdscript
+I.Key.add()
+I.CeremonialBread.add_as_active()
+I.Beer.remove()
+I.ChewingGum.set_active()
+```
 * [D. (for Dialog).](./IDialog) The shortcut for `IDialog.gd`. Use it to start branching dialog.
 ```gdscript
 D.show_dialog('Welcome')
 D.show_inline_dialog(['Yes', 'Nope', "Don't know..."])
+```
+> ⬇️ Since version 1.9.0 ⬇️
+```gdscript
+D.Welcome.start()
 ```
 * [A. (for Audio).](./IAudio) The shortcut for `IAudio.gd`. Use it to play music and sounds.
 ```gdscript
 A.play('sfx_open_door')
 A.play_music('mx_shop')
 A.change_cue_pitch('sfx_alarm', 2.1)
+```
+> ⬇️ Since version 1.9.0 ⬇️
+```gdscript
+A.sfx_open_door.play()
+A.mx_shop.play_now()
+A.sfx_alarm.change_pitch(2.1)
 ```
 * [G. (for Graphic interface).](./IGraphicInterface) The shortcut for `IGraphicInterface.gd`. Use it to show or hide elements in the graphic interface.
 ```gdscript

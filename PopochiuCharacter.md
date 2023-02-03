@@ -152,6 +152,22 @@ You'll need to open the PopochiuCharacter' scene in order to modify its properti
 
   Makes `is_moving = true` and sets the value of `_looking_dir` to `Looking.LEFT` or `Looking.RIGHT` depending on the movement direction calculated with `target_pos`. It calls `play_walk()`, and after emitting the `started_walk_to` signal, yields until the `character_move_ended` signal is triggered. When running inside a cutscene ( [E.run_cutscene()](./Popochiu#methods) ), ignores calling `play_walk()` if the cutscene is skipped, and also sets the `position` of the character to `target_pos`. If you want to use it outside [E.run()](./Popochiu#methods), send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
+* **walk_to(** [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `pos` **)** *void*
+
+  Makes the character walk to a coordinate. Meant to be used in [E.run()](./Popochiu#methods). Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+* **walk_to_hotspot(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `id` **)** *void*
+
+  Makes the character walk to the [PopochiuHotspot](./PopochiuHotspot) (in the current room) which `script_name` is equal to `id`. Meant to be used in [E.run()](./Popochiu#methods). Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+* **walk_to_prop(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `id` **)** *void*
+
+  Makes the character walk to the [PopochiuProp](./PopochiuProp) (in the current room) which `script_name` is equal to `id`. Meant to be used in [E.run()](./Popochiu#methods). Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
+* **walk_to_room_point(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `id` **)** *void*
+
+  Makes the character walk to a room point ([Position2D](https://docs.godotengine.org/en/stable/classes/class_position2d.html)) (in the current room) which `name` is equal to `id`. Meant to be used in [E.run()](./Popochiu#methods). Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+
 ## Set and get
 
 * **get_dialog_pos()** *[float](https://docs.godotengine.org/en/stable/classes/class_float.html)*
