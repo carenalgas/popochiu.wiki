@@ -11,10 +11,11 @@
   * Settings
 * [Singletons](./Singletons)
   * [Popochiu (E)](./Popochiu)
+  * [IRoom (R)](./IRoom)
   * [ICharacter (C)](./ICharacter)
   * [IInventory (I)](./IInventory)
   * [IDialog (D)](./IDialog)
-  * [AudioManager (A)](./AudioManager)
+  * [IAudio (A)](./IAudio)
   * [IGraphicInterface (G)](./IGraphicInterface)
   * [Cursor](./Cursor)
 * [Main classes](./Main-classes)

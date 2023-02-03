@@ -59,7 +59,7 @@ Shows the audio files in the project. Popochiu defines four categories for this:
 ![dock_quick_view-tab_audio](https://user-images.githubusercontent.com/4536477/165959875-4c52852e-2b0e-48bf-9456-6c26dc108fba.png)
 
 Things to highlight in the screenshot:
-* Uncategorized files will be shown in the "Not assigned" group. This are audio files that Popochiu found in the popochiu folder (res://popochiu) and you won't be able to play them with the AudioManager. You can assign a category with the three-vertical-dots-button.
+* Uncategorized files will be shown in the "Not assigned" group. This are audio files that Popochiu found in the popochiu folder (res://popochiu) and you won't be able to play them with the **AudioManager**. You can assign a category with the three-vertical-dots-button.
 * If you click a row in any other group, it will open the resource (.tres) file associated to it (it is an AudioCue). There you can change some properties like pitch, volume and randomization for both.
 
   ![dock_quick_view-audio_cue_inspector](https://user-images.githubusercontent.com/4536477/166116674-a9eb8f4e-6fab-4b65-9f48-940a768f5df8.png)
@@ -107,7 +107,7 @@ I.set_active_item('ChewingGum')
 D.show_dialog('Welcome')
 D.show_inline_dialog(['Yes', 'Nope', "Don't know..."])
 ```
-* [A. (for Audio).](./AudioManager) The shortcut for `AudioManager.gd`. Use it to play music and sounds.
+* [A. (for Audio).](./IAudio) The shortcut for `IAudio.gd`. Use it to play music and sounds.
 ```gdscript
 A.play('sfx_open_door')
 A.play_music('mx_shop')

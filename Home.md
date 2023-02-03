@@ -1,4 +1,4 @@
-![cover](https://github.com/mapedorr/popochiu/blob/main/imgs/popochiu_hero.png "Popochiu")
+![cover](https://github.com/mapedorr/popochiu/blob/main/repo_imgs/popochiu_hero.png "Popochiu")
 
 **Popochiu is a Godot addon for creating 2D point n' click and graphic adventure games.**
 
@@ -7,6 +7,7 @@ It is inspired in [Adventure Game Studio](https://www.adventuregamestudio.co.uk/
 # Features
 * A great tool for creating 2D point n' click and graphic adventure games.
 * Designed to offer the fast and easy-to-use workflow of Adventure Game Studio and PowerQuest.
+* **Since v1.9.0** Access all the rooms, characters, inventory items, dialogs, and audio files from your code with autocompletion.
 * Camera follows the player character (PC).
 * Main tab in Popochiu's dock is the hub for rooms, characters, inventory items and dialog trees.
 * Room tab allows to create and delete props, hotspots and regions for the current room in the Editor.
@@ -14,7 +15,7 @@ It is inspired in [Adventure Game Studio](https://www.adventuregamestudio.co.uk/
 * Audio cues allow to set pitch and volume (both with randomization), and the result can be listen in the Audio tab with just a click.
 
 ### Scripting features
-Popochiu has a function for queuing instructions: `E.run(instructions: Array)`. This is very useful to write not-branching conversations or reactions to player's actions in a simple way.
+Popochiu has a function for queuing instructions: `E.run(instructions: Array)`. This is very useful to write not-branching conversations or reactions to player's actions in a simple way. **The purpose of this function is to save you from having to put each instruction in a `yield`!**.
 ```gdscript
 E.run([
     C.walk_to_clicked(), # Make the PC walk to the clicked node
@@ -31,10 +32,12 @@ E.run([
     'Alien: I say hello to you, human', # The character named Alien says something
     "Player: I'm not human. I'm bug.",
     'Alien: No matter. Take this.',
-    I.add_item('LaserPistol'), # Add the LaserPistol item to the inventory
-    A.play('sfx_new_item'), # Play the audio for a new item
+    I.LaserPistol.add(), # Add the LaserPistol item to the inventory
+    A.sfx_new_item.play(), # Play the audio for a new item
     'Player: Thanks...', # Be polite
 ])
+
+A.mx_new_worlds.play_now() # Play the New worlds music theme
 ```
 
 # Tutorials

@@ -1,6 +1,6 @@
 # Description
 
-Use it to play music and sounds. Is the shortcut for **AudioManager.gd**, and can be used (from any script) with **A** (E.g. `A.play_music('mx_garage')`).
+Use it to play music and sounds. Is the shortcut for **IAudio.gd**, and can be used (from any script) with **A** (E.g. `A.play_music('mx_garage')` or `E.mx_garage.play()`).
 
 It is based on an audio cue system. Each audio file you add to the project should be assigned to a category: music, sfx, voice or ui, for Popochiu to create the corresponding audio cue (AudioCue).
 
@@ -19,7 +19,19 @@ A.play_music_no_block('mx_forest', 1.5, 1.2)
 # Plays the sound effect for opening a door, pausing the array of instructions until the audio finishes playing.
 E.run([
   A.play('sfx_door_open'),
-  'Player: What is this place'
+  'Player: What is this place?'
+])
+```
+
+Or (since version 1.9.0 (no worries, the previous implementation will still work 😉)):
+```GDScript
+# Plays "the forest" music, with a fade of 1.5 secs, starting from 1.2 seconds
+A.mx_forest.play_now(1.5, 1.2)
+
+# Plays the sound effect for opening a door, pausing the array of instructions until the audio finishes playing.
+E.run([
+  A.sfx_door_open.play(),
+  'Player: What is this place?'
 ])
 ```
 
@@ -38,7 +50,7 @@ E.run([
 * **_vo_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) in the voices category like a map: `{ 'cue_name': AudioCue }`.
 * **_ui_cues** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) in the graphic interface category like a map: `{ 'cue_name': AudioCue }`.
 * **_active** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) that are currently active like a map: `{ 'cue_name': AudioCue }`.
-* **_all_in_one** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) available in the [AudioManager](./AudioManager) like a map: `{ 'cue_name': AudioCue }`.
+* **_all_in_one** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) available in the **AudioManager** like a map: `{ 'cue_name': AudioCue }`.
 * **_fading_sounds** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html). *Default* `{}`. Stores all the [AudioCues](./AudioCue) that are fading like a map: `{ 'cue_name': AudioCue }`. This is used when stopping sounds that are fading.
 
 
