@@ -10,7 +10,7 @@ Popochiu works on Godot 3.3 and later versions.
 5. Click on _**Create & Edit**_. The Editor will open.
 
 ### Get Popochiu
-[![Popochio itch.io](https://img.itch.zone/aW1nLzgwMjk3MjUucG5n/315x250%23c/tss%2Fl1.png)](https://mapedorr.itch.io/popochiu)
+[![Popochiu itch.io](https://user-images.githubusercontent.com/4536477/216588139-81f03d4c-dfed-4d60-90a0-61822c795381.png)](https://mapedorr.itch.io/popochiu)
 1. Download **Popochiu** from its [itch.io page](https://mapedorr.itch.io/popochiu). Or directly from [here](https://github.com/mapedorr/popochiu/archive/refs/heads/main.zip).
 2. Unzip the file and copy the **addons** folder into your project's folder.
    > If you don't know where your project is, right-click the _**res://**_ folder in the **FileSystem** dock and then select _**Open in File Manager**_.
@@ -25,7 +25,7 @@ Popochiu works on Godot 3.3 and later versions.
 
 # Popochiu dock (quick view)
 
-![Popochiu dock empty](https://user-images.githubusercontent.com/4536477/165502070-0a90a65b-20bd-4224-a918-24751e59c7ab.png)
+![01-installation-first_time_dock](https://user-images.githubusercontent.com/4536477/216589214-03ff1bb5-c946-42c9-89f6-2e10462f3fe2.png)
 
 ## Main tab
 Shows the Rooms, Characters, Inventory items and Dialog trees in your game. You can think of it as the hub for your project. In each group you'll see a button to create ➕ the corresponding scene for each type (in the screenshot above, to see those buttons one have to click the group header).
@@ -73,7 +73,7 @@ Things to highlight in the screenshot:
 
 Allows you to change properties related to the game behavior.
 
-AQUÍ EL LA CAPTURA
+![02-dock_quick_view-05-popochiu_settings](https://user-images.githubusercontent.com/4536477/216587909-ba7632e5-4f74-45e7-9fac-bd1b83bb756a.png)
 
 Things to highlight in the screenshot:
 - **Skip Cutscene Time**: Define the time it will take to skip a cutscene when players press ESC.
@@ -87,6 +87,11 @@ Things to highlight in the screenshot:
 - **Fade Color**: The color to which the screen goes when moving between rooms or skipping a cutscene.
 - **Scale GUI**: Wheter the Graphic Interface should scale to match the game size. The default graphic interface is created on a 320x180 resolution.
 - **Max Dialog Options**: The number of dialog options to show before showing a scroll bar to render those that exceed this limit.
+
+You can edit this properties by clicking the **Settings** button in the footer of the Popochiu dock:
+
+![02-dock_quick_view-06-settings_button](https://user-images.githubusercontent.com/4536477/216588846-cd42c481-6389-48ab-b2af-f8d96f696130.png)
+
 
 
 # Popochiu core (quick view)
