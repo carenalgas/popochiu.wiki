@@ -4,11 +4,11 @@
 * [Getting started](./Getting-started)
   * [The dock (quick view)](./Getting-started#popochiu-dock-quick-view)
   * [The core (quick view)](./Getting-started#popochiu-core-quick-view)
-* Editor manual
-  * Main tab
-  * Room tab
-  * Audio tab
-  * Settings
+* [Popochiu dock](./Popochiu-dock)
+  * [Main tab](./MainTab)
+  * [Room tab](./RoomTab)
+  * [Audio tab](./AudioTab)
+  * [Settings](./Settings)
 * [Singletons](./Singletons)
   * [Popochiu (E)](./Popochiu)
   * [IRoom (R)](./IRoom)
@@ -30,6 +30,8 @@
   * ![icon_dialog-trimmed](https://user-images.githubusercontent.com/4536477/167877608-8844d495-102d-403c-96a5-2b3296933bb6.png) [PopochiuDialog](./PopochiuDialog)
     * [PopochiuDialogOption](./PopochiuDialogOption)
   * [AudioCue](./AudioCue)
+    * [AudioCueSound](./AudioCueSound)
+    * [AudioCueMusic](./AudioCueMusic)
 * [Your scripts](./Your-scripts)
   * [Room](./Room)
     * [Prop](./Prop)

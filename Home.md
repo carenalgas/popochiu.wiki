@@ -54,7 +54,8 @@ A.mx_new_worlds.play_now() # Play the New worlds music theme
 - [How to add sound effects, music, voices, and graphic interface sounds](https://youtu.be/VF7V6BJmQVQ)
 
 # Made with Popochiu
-* [Pato & Lobo](https://perroviejo.itch.io/patolobo) | source code 👉 [here](https://github.com/Perro-Viejo/pato-and-lobo) 👈 
-* [Buggy Adventure (in-development)](https://agar3s.itch.io/unsolvedmysteries) | source code 👉 [here](https://github.com/TalesOfUnsolvedMysteries/game_client) 👈
+* [The Maid Butcher Ritual](https://skarmuse.itch.io/the-maid-butcher-ritual) by [Skarmuse](https://skarmuse.itch.io) (Made for the **G**lobal **G**ame **J**am 2023)
 * [Popochius Little Adventure (AdvJam 2022) (in-development)](https://mapedorr.itch.io/popochius) | source code 👉 [here](https://github.com/mapedorr/popochius_little_adventure) 👈
+* [Buggy Adventure (in-development)](https://agar3s.itch.io/unsolvedmysteries) | source code 👉 [here](https://github.com/TalesOfUnsolvedMysteries/game_client) 👈
+* [Pato & Lobo](https://perroviejo.itch.io/patolobo) | source code 👉 [here](https://github.com/Perro-Viejo/pato-and-lobo) 👈 
 
