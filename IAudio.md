@@ -49,11 +49,11 @@ E.run([
 
 * **change_cue_pitch(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `pitch = 0.0` **)** *void*
 
-  Sets [pitch_scale](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale) in the audio stream to `pitch` in the [AudioCue](./AudioCue) identified with `cue_name`.
+  Sets to `pitch` the [pitch_scale](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale) in the audio stream of the [AudioCue](./AudioCue) identified with `cue_name`.
 
 * **change_cue_volume(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `volume = 0.0`**)** *void*
 
-  Sets [volume](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-volume-db) in the audio stream to `volume` in the [AudioCue](./AudioCue) identified with `cue_name`.
+  Sets to `volume` the [volume_db](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-volume-db) in the audio stream of the [AudioCue](./AudioCue) identified with `cue_name`.
 
 * **get_cue_playback_position(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`**)** *[float](https://docs.godotengine.org/en/stable/classes/class_float.html)*
 
@@ -61,11 +61,11 @@ E.run([
 
 * **play(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
-  > 🤓 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🤓
+  > 🍑 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑
 
-  Plays the [AudioCue](./AudioCue) identified with `cue_name` when running inside an [E.run()](./Popochiu#methods). If `wait_to_end` is `true` the function will pause until the audio clip finishes. You can play the clip from a specific `position_2d` in the scene if the [AudioCue](./AudioCue) has its ***is_2d*** property as `true`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Plays the [AudioCue](./AudioCue) identified with `cue_name` when running inside an [E.run()](./Popochiu#methods). If `wait_to_end` is `true` the excecution will pause until the audio clip finishes. You can play the clip from a specific `position_2d` in the scene if the [AudioCue](./AudioCue) has its `is_2d` property as `true`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s `is_2d` property is `true`) that plays the audio cue.
 
   ```GDScript
   # The player character (PC) will say "What is this?" once the audio clip finishes playing.
@@ -79,9 +79,9 @@ E.run([
 
 * **play_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
-  Plays the [AudioCue](./AudioCue) identified with `cue_name` when running outside an [E.run()](./Popochiu#methods). If `wait_to_end` is `true` the function will pause until the audio clip finishes. You can play the clip from a specific `position_2d` in the scene if the [AudioCue](./AudioCue) has its ***is_2d*** property as `true`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Plays the [AudioCue](./AudioCue) identified with `cue_name` when running outside an [E.run()](./Popochiu#methods). If `wait_to_end` is `true` the excecution will pause until the audio clip finishes. You can play the clip from a specific `position_2d` in the scene if the [AudioCue](./AudioCue) has its `is_2d` property as `true`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s `is_2d` property is `true`) that plays the audio cue.
 
   ```GDScript
   A.play_no_block('sfx_key')
@@ -99,11 +99,11 @@ E.run([
 
 * **play_fade(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name = ''`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `duration = 1.0`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `from = -80.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `to = INF`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
-  > 🤓 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🤓
+  > 🍑 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑
   
   Same as `play()` but with a fade that will last `duration` seconds. You can specify the starting volume with `from` and the target volume with `to`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s `is_2d` property is `true`) that plays the audio cue.
 
   ```GDScript
   # Plays sfx_locker_open with a fade of 2 seconds.
@@ -119,7 +119,7 @@ E.run([
 
   Same as `play_no_block()` but with a fade that will last `duration` seconds. You can specify the starting volume with `from` and the target volume with `to`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio cue.
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s `is_2d` property is `true`) that plays the audio cue.
   
   ```GDScript
   # Plays sfx_locker_open with a fade of 2 seconds.
@@ -135,11 +135,11 @@ E.run([
 
 * **play_music(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `music_position = 0.0`**)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
-  > 🤓 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🤓
+  > 🍑 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑
   
   Plays the music track named `cue_name`. It can fade for `fade_duration` seconds. You can change the track starting position in seconds with `music_position`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio track.
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s `is_2d` property is `true`) that plays the audio track.
 
   ```GDScript
   func on_room_transition_finished() -> void:
@@ -154,7 +154,7 @@ E.run([
 
   Plays the music track named `cue_name` when running outside an [E.run()](./Popochiu#methods). It can fade for `fade_duration` seconds. You can change the track starting position in seconds with `music_position`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s ***is_2d*** property is `true`) that plays the audio track.
+  It returns the [AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) (or [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html) if the [AudioCue](./AudioCue)'s `is_2d` property is `true`) that plays the audio track.
 
   ```GDScript
   func on_interact() -> void:
@@ -169,7 +169,7 @@ E.run([
 
 * **semitone_to_pitch(**`pitch: float`**)** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_
 
-  Transforms `pitch` to a value that can be used to modify the ***pitch_scale*** of an [AudioStreamPlayer]((https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale)) or an [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html#class-audiostreamplayer2d-property-pitch-scale).
+  Transforms `pitch` to a value that can be used to modify the `pitch_scale` of an [AudioStreamPlayer]((https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale)) or an [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html#class-audiostreamplayer2d-property-pitch-scale).
 
 * **stop(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0` **)** *void*
 

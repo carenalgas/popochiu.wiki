@@ -29,7 +29,7 @@ Nothing here yet.
 
 ## Virtual
 
-> 🤓 For a detailed and exemplified description of all the virtual methods of this class, go to the [Your scripts > Dialog](./Dialog#methods) page.
+> 🍑 For a detailed and exemplified description of all the virtual methods of this class, go to the [Your scripts > Dialog](./Dialog#methods) page.
 
 * **on_start()** *void*
 

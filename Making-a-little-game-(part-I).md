@@ -18,7 +18,7 @@ A popup will appear. Because this is our first room, we will mark the checkbox t
 > Popochiu will create 3 files:
 > - The **Room101.tscn** file is the one that will contain all the Nodes for the room and that will be rendered on screen.
 > - The **Room101.gd** file is the script we will use to define behavior for the room (not its individual elements).
-> - The **Room101.tres** file is a Godot [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) Popochiu uses to know that the room exists. 🤓 _Those are stored in the ***rooms*** [export variable](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exports.html) of **Popochiu.gd**_. 🤓
+> - The **Room101.tres** file is a Godot [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) Popochiu uses to know that the room exists. 🍑 _Those are stored in the ***rooms*** [export variable](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_exports.html) of **Popochiu.gd**_. 🍑
 
 Click the **OK** button. Popochiu will automatically open the **.tscn** we will use to put elements in our room. In the **Scene** panel you should see something like this.
 

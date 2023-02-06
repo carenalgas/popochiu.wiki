@@ -1,4 +1,4 @@
-> **IMPORTANT:** This are not all the properties and methods for this class. I'm showing the most important ones while I manage to work on something that makes the documentation process easier 🤓 . That, and maybe some things will change in the coming weeks 😊 .
+> **IMPORTANT:** This are not all the properties and methods for this class. I'm showing the most important ones while I manage to work on something that makes the documentation process easier 🍑 . That, and maybe some things will change in the coming weeks 😊 .
 
 # Description
 

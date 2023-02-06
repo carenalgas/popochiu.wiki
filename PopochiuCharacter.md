@@ -80,7 +80,7 @@ You'll need to open the PopochiuCharacter' scene in order to modify its properti
 
 ## Virtual
 
-> 🤓 For a detailed and exemplified description of all the virtual methods of this class (included those inherited from [PopochiuClickable](./PopochiuClickable)), go to the [Your scripts > Character](./Character#methods) page.
+> 🍑 For a detailed and exemplified description of all the virtual methods of this class (included those inherited from [PopochiuClickable](./PopochiuClickable)), go to the [Your scripts > Character](./Character#methods) page.
 
 * **play_grab()** *void*
 

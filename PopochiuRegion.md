@@ -31,7 +31,7 @@ Nothing here yet.
 
 ## Virtual
 
-> 🤓 For a detailed and exemplified description of all the virtual methods of this class go to the [Your scripts > Region](./Region#methods) page.
+> 🍑 For a detailed and exemplified description of all the virtual methods of this class go to the [Your scripts > Region](./Region#methods) page.
 
 * **on_character_entered(** [PopochiuCharacter](./PopochiuCharacter) `chr` **)** *void*
 

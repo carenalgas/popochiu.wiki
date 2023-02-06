@@ -27,16 +27,16 @@ Defines the properties to use when the AudioManager wants to play the [AudioStre
 
 ## Public
 
-* **change_audio_pitch(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `pitch = 0.0` **)** *void*
+* **change_stream_pitch(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `pitch = 0.0` **)** *void*
 
-  Sets [pitch_scale](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale) in the audio stream to `pitch`.
+  Changes to `pitch` the [pitch_scale](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale) in the audio stream that is playing the audio file of this [AudioCue](./AudioCue).
 
-* **change_audio_volume(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `volume = 0.0`**)** *void*
+* **change_stream_volume(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `volume = 0.0`**)** *void*
 
-  Sets [volume](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-volume-db) in the audio stream to `volume`.
+  Changes to `volume` the [volume_db](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-volume-db) in the audio stream that is playing the audio file of this [AudioCue](./AudioCue).
 
 * **fade(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `duration = 1.0`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `from = -80.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `to = INF`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
-  > 🤓 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🤓.
+  > 🍑 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑.
 
   Plays this audie cue with a fade that will last `duration` seconds. You can specify the starting volume with `from` and the target volume with `to`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
@@ -52,7 +52,7 @@ Defines the properties to use when the AudioManager wants to play the [AudioStre
 
 * **fade_now(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `duration = 1.0`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `wait_to_end = false`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `from = -80.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `to = INF`, [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `position_2d = Vector2.ZERO` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
-  Plays this audio cue with a fade that will last `duration` seconds. You can specify the starting volume with `from` and the target volume with `to`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Plays immediately this audio cue with a fade that will last `duration` seconds. You can specify the starting volume with `from` and the target volume with `to`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield) if `wain_to_end` is `true`.
 
   ```GDScript
   # Plays sfx_turn_on_pc with a fade of 2 seconds.
@@ -68,7 +68,7 @@ Defines the properties to use when the AudioManager wants to play the [AudioStre
 
 * **get_pitch()** [float](https://docs.godotengine.org/en/stable/classes/class_float.html)
 
-  Returns the pitch to apply to the audio stream player that will play the audio linked to this audio cue. If `rnd_pitch` is different to `Vector2.ZERO`, a random pitch value (in semitones) will be generated and returned transformed to a valid pitch value. If `rnd_pitch` is equals to `Vector2.ZERO`, then the value returned will be `pitch` transformed from semitones to a valid pitch value.
+  Returns the `pitch_scale` to apply to the audio stream player that will play the audio of this audio cue. If `rnd_pitch` is different to `Vector2.ZERO`, a random pitch value (in semitones) will be generated and returned transformed to a valid pitch value. If `rnd_pitch` is equals to `Vector2.ZERO`, then the value returned will be `pitch` transformed from semitones to a valid pitch value.
 
 * **stop(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0` **)** *void*
 
@@ -101,7 +101,7 @@ Defines the properties to use when the AudioManager wants to play the [AudioStre
 
 * **set_values(** [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) `values` **)** *void*
 
-  Maps the values in `values` to the properties of the audio cue.
+  Maps the values in `values` to the properties of this audio cue.
   
   > Used by **TabAudio.gd** when changing the script of the audio cue to one of the types: [AudioCueSound](./AudioCueSound) or [AudioCueMusic](./AudioCueMusic).
 

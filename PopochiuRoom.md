@@ -37,7 +37,7 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
 ## Virtual
 
-> 🤓 You can take a look on examples of what to do on each of this methods in the [Room](https://github.com/mapedorr/popochiu/wiki/Room) page of Your scripts section.
+> 🍑 You can take a look on examples of what to do on each of this methods in the [Room](https://github.com/mapedorr/popochiu/wiki/Room) page of Your scripts section.
 
 
 * **on_room_entered()** *void*

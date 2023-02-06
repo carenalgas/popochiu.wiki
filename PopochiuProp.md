@@ -46,7 +46,7 @@ Nothing here yet.
 
 ## Virtual
 
-> 🤓 For a detailed and exemplified description of all the virtual methods of this class (included those inherited from [PopochiuClickable](./PopochiuClickable)), go to the [Your scripts > Prop](./Prop#methods) page.
+> 🍑 For a detailed and exemplified description of all the virtual methods of this class (included those inherited from [PopochiuClickable](./PopochiuClickable)), go to the [Your scripts > Prop](./Prop#methods) page.
 
 * **on_linked_item_discarded()** *void*.
 

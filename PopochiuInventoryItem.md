@@ -37,7 +37,7 @@ Nothing here yet.
 
 ## Virtual
 
-> 🤓 For a detailed and exemplified description of all the virtual methods of this class, go to the [Your scripts > Inventory item](./InventoryItem#methods) page.
+> 🍑 For a detailed and exemplified description of all the virtual methods of this class, go to the [Your scripts > Inventory item](./InventoryItem#methods) page.
 
 * **on_added_to_inventory()** *void*
 

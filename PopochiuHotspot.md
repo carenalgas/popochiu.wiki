@@ -37,7 +37,7 @@ Nothing here yet.
 
 ## Virtual
 
-> 🤓 For a detailed and exemplified description of all the virtual methods of this class (included those inherited from [PopochiuClickable](./PopochiuClickable)), go to the [Your scripts > Hotspot](./Hotspot#methods) page.
+> 🍑 For a detailed and exemplified description of all the virtual methods of this class (included those inherited from [PopochiuClickable](./PopochiuClickable)), go to the [Your scripts > Hotspot](./Hotspot#methods) page.
 
 ## Public
 
