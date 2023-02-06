@@ -123,8 +123,7 @@ C.character_say('Glottis', 'Ey! Manny')
 ```
 > ⬇️ Since version 1.9.0 ⬇️
 ```gdscript
-C.walk_to_clicked()
-C.player_say('My scythe!')
+C.Meche.face_left()
 C.Glottis.say('Ey! Manny')
 C.Glottis.walk_to_prop('Car')
 ```
@@ -161,7 +160,7 @@ A.change_cue_pitch('sfx_alarm', 2.1)
 ```gdscript
 A.sfx_open_door.play()
 A.mx_shop.play_now()
-A.sfx_alarm.change_pitch(2.1)
+A.sfx_alarm.change_stream_pitch(2.1)
 ```
 * [G. (for Graphic interface).](./IGraphicInterface) The shortcut for `IGraphicInterface.gd`. Use it to show or hide elements in the graphic interface.
 ```gdscript

@@ -51,11 +51,11 @@ E.run([
 
   Sets to `pitch` the [pitch_scale](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale) in the audio stream of the [AudioCue](./AudioCue) identified with `cue_name`.
 
-* **change_cue_volume(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `volume = 0.0`**)** *void*
+* **change_cue_volume(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `volume = 0.0` **)** *void*
 
   Sets to `volume` the [volume_db](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-volume-db) in the audio stream of the [AudioCue](./AudioCue) identified with `cue_name`.
 
-* **get_cue_playback_position(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`**)** *[float](https://docs.godotengine.org/en/stable/classes/class_float.html)*
+* **get_cue_playback_position(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name` **)** *[float](https://docs.godotengine.org/en/stable/classes/class_float.html)*
 
   Returns the playback position of the [AudioCue](./AudioCue) identified by `cue_name`. If not found, returns `-1.0`.
 
@@ -133,7 +133,7 @@ E.run([
   ])
   ```
 
-* **play_music(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `music_position = 0.0`**)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
+* **play_music(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `music_position = 0.0` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
   > 🍑 Use this to play an [AudioCue](./AudioCue) inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑
   
@@ -150,7 +150,7 @@ E.run([
     ])
   ```
 
-* **play_music_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `music_position = 0.0`**)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
+* **play_music_no_block(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `cue_name`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `fade_duration = 0.0`, [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `music_position = 0.0` **)** *[AudioStreamPlayer](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) / [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html)*
 
   Plays the music track named `cue_name` when running outside an [E.run()](./Popochiu#methods). It can fade for `fade_duration` seconds. You can change the track starting position in seconds with `music_position`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
@@ -167,7 +167,7 @@ E.run([
     ])
   ```
 
-* **semitone_to_pitch(**`pitch: float`**)** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_
+* **semitone_to_pitch(** `pitch: float` **)** _[float](https://docs.godotengine.org/en/stable/classes/class_float.html)_
 
   Transforms `pitch` to a value that can be used to modify the `pitch_scale` of an [AudioStreamPlayer]((https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale)) or an [AudioStreamPlayer2D](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer2d.html#class-audiostreamplayer2d-property-pitch-scale).
 

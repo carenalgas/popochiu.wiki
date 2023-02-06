@@ -24,13 +24,13 @@ C.player.face_left() # Makes the PC look left
 * **camera_owner** _PopochiuCharacter_. The **PopochiuCharacter.gd** the camera is following.
 
 # Methods
-* **change_camera_owner(**`c: PopochiuCharacter, is_in_queue: bool = true`**)** _void_
+* **change_camera_owner(** `c: PopochiuCharacter, is_in_queue: bool = true` **)** _void_
 
   Defines which **PopochiuCharacter** `c` will the camera follow. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-* **character_say(**`chr_name: String, dialog: String, is_in_queue: bool = true`**)** _void_
+* **character_say(** `chr_name: String, dialog: String, is_in_queue: bool = true` **)** _void_
 
-  Makes the **PopochiuCharacter** with `chr_name` (***script_name***) say a line of `dialog`. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Makes the **PopochiuCharacter** with `chr_name` (`script_name`) say a line of `dialog`. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 ```GDScript
 func on_room_transition_finished() -> void:
@@ -41,9 +41,9 @@ func on_room_transition_finished() -> void:
   C.character_say('Glottis', 'What are you doing here?', false)
 ```
 
-* **character_walk_to(**`chr_name: String, position: Vector2, is_in_queue: bool = true`**)** _void_
+* **character_walk_to(** `chr_name: String, position: Vector2, is_in_queue: bool = true` **)** _void_
 
-  Makes the **PopochiuCharacter** with `chr_name` (***script_name***) move to `position` in the current room. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
+  Makes the **PopochiuCharacter** with `chr_name` (`script_name`) move to `position` in the current room. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
 ```GDScript
 # This is the CharacterGlottis.gd script file
@@ -57,25 +57,25 @@ func on_item_used(item: PopochiuInventoryItem) -> void:
     C.character_say(self.script_name, 'What are you doing!!!???', false)
 ```
 
-* **face_clicked(**`is_in_queue: bool = true`**)** _void_
+* **face_clicked(** `is_in_queue: bool = true` **)** _void_
 
   Makes the PC (player character) look at the last clicked **PopochiuClickable**. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-* **get_character(**`script_name: String`**)** _PopochiuCharacter_
+* **get_character(** `script_name: String` **)** _PopochiuCharacter_
 
   Looks for a **PopochiuCharacter** whith `script_name` and returns it, otherwise returns `null`.
 
   > It looks for the **PopochiuCharacter** in the array of `characters` in **Popochiu.gd**
 
-* **get_character_ignore_walkable_areas(**`chr_name: String`**)** _bool_
+* **get_character_ignore_walkable_areas(** `chr_name: String` **)** _bool_
 
   Gets the `ignore_walkable_areas` property value for the specified character. When this property is true, the character can move ignoring walkable areas boundaries. Useful in rooms with multiple walkable areas, when only certain actions may allow to walk from one to the other.
 
-* **is_valid_character(**`script_name: String`**)** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_
+* **is_valid_character(** `script_name: String` **)** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_
 
   Checks if the character with `script_name` exists in the array of **PopochiuCharacter** instances in this class.
 
-* **player_say(**`dialog: String, is_in_queue: bool = true`**)** _void_
+* **player_say(** `dialog: String, is_in_queue: bool = true` **)** _void_
 
   Makes the PC (player character) say `dialog`. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
@@ -87,7 +87,7 @@ func on_room_transition_finished() -> void:
   ])
 ```
 
-* **player_walk_to(**`position: Vector2, is_in_queue: bool = true`**)** _void_
+* **player_walk_to(** `position: Vector2, is_in_queue: bool = true` **)** _void_
 
   Makes the PC (player character) walk to a `position` in the current room. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
@@ -104,11 +104,11 @@ func on_room_transition_finished() -> void:
   ])
 ```
 
-* **set_character_ignore_walkable_areas(**`chr_name: String, value: bool`**)** _void_
+* **set_character_ignore_walkable_areas(** `chr_name: String, value: bool` **)** _void_
 
   Sets the `ignore_walkable_areas` property for the specified character. When this property is true, the character can move ignoring walkable areas boundaries. Useful in rooms with multiple walkable areas, when only certain actions may allow to walk from one to the other.
 
-* **walk_to_clicked(**`is_in_queue: bool = true`**)** _void_
+* **walk_to_clicked(** `is_in_queue: bool = true` **)** _void_
 
   Makes the PC (player character) walk to the ***walk_to_point*** position of the last clicked **PopochiuClickable** (e.g. a PopochiuProp, a PopochiuHotspot, another PopochiuCharacter) in the current room.
 

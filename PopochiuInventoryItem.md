@@ -27,17 +27,13 @@ An object the player can grab and use in Props, Hotspots, characters and other i
 * **amount** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `1`. The number of this objects. ⚠️ Not used yet by any script ⚠️.
 * **in_inventory** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Whether the object is inside the inventory.
 
-## Private
-
-Nothing here yet.
-
 
 
 # Methods
 
 ## Virtual
 
-> 🍑 For a detailed and exemplified description of all the virtual methods of this class, go to the [Your scripts > Inventory item](./InventoryItem#methods) page.
+> 🍑 For a detailed and exemplified description of all the virtual methods of this class, go to the [Your scripts > Inventory item](./InventoryItem#methods) page 🍑.
 
 * **on_added_to_inventory()** *void*
 
@@ -59,9 +55,93 @@ Nothing here yet.
 
   Use it to define custom behaviors when players LOOK AT/EXAMINE (right click) the object. By default this function shows a game message ( [G.display()](./IGraphicInterface#methods) ) warning the player that there is nothing defined for that action.
 
-## Public
+## Public (since v1.9.0)
 
-Nothing here yet.
+* **add(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `animate = true` **)** *void*
+
+  > 🍑 Intended to be used inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑
+
+  Adds this item to the inventory. Pass `animate` as `false` if you do not want the inventory to animate when the item is added.
+
+  ```gdscript
+  func on_interact() -> void:
+    E.run([
+      C.walk_to_clicked(),
+      "Player: I'm gonna take this with me",
+      I.Key.add()
+    ])
+  ```
+
+* **add_now(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `animate = true` **)** *void*
+
+  Adds this item to the inventory **immediately**. Pass `animate` as `false` if you do not want the inventory to animate when the item is added.
+
+  ```gdscript
+  func on_interact() -> void:
+    I.ToyCay.add_now(false)
+
+    E.run([
+      "Narrator: Goddiu slipped the toy car into his pocket without anyone noticing",
+    ])
+  ```
+
+* **add_as_active(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `animate = true` **)** *void*
+
+  > 🍑 Intended to be used inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑
+
+  Adds this item to the inventory and makes it the current selected item (the cursor will look like the item's texture). Pass `animate` as `false` if you do not want the inventory to animate when the item is added.
+
+  ```gdscript
+  func on_interact() -> void:
+    E.run([
+      C.walk_to_clicked(),
+      I.Knife.add_as_active(),
+      "Player: Let's cut that cake"
+    ])
+  ```
+
+* **add_as_active_now(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `animate = true` **)** *void*
+
+  Adds this item to the inventory **immediately** and makes it the current selected item (the cursor will look like the item's texture). Pass `animate` as `false` if you do not want the inventory to animate when the item is added.
+
+  ```gdscript
+  func grab_blue_vase() -> void:
+    I.BlueVase.add_as_active_now(false) # Do not show the inventory
+  ```
+
+* **remove(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `animate = true` **)** *void*
+
+  > 🍑 Intended to be used inside an [E.run()](./Popochiu#methods) (a.k.a. queue of instructions) 🍑
+  
+  Removes the item from the inventory (its instance will be kept in the `_item_instances` array). Pass `animate` as `false` if you do not want the inventory to animate when the item is removed.
+
+  ```gdscript
+  func on_interact() -> void:
+    E.run([
+      C.walk_to_clicked(),
+      "Player: A cut here, a cut there",
+      "Player: And I don't need these scissors anymore",
+      I.Scissors.remove(false), # Do not show the inventory
+    ])
+  ```
+
+* **remove_now(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `animate = true` **)** *void*
+
+  Removes the item from the inventory **immediately** (its instance will be kept in the `_item_instances` array). Pass `animate` as `false` if you do not want the inventory to animate when the item is removed.
+
+  ```gdscript
+  func on_room_exited() -> void:
+    I.ToiletPaper.remove(false)
+  ```
+
+* **set_active(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `ignore_block = false` **)** *void*
+
+  Makes the cursor use the texture of this item. If `ignore_block` is `true` the cursor will change even if the cursor is blocked.
+
+  ```gdscript
+  C.Guard.say('Give me your ID card')
+  I.IDCard.set_active()
+  ```
 
 ## Set and get
 

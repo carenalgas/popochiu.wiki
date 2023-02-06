@@ -26,7 +26,7 @@ TODO
 
   Makes the Graphic Interface to block. This means that players won't be able to interact with anything until the Graphic Interface is freed. This will make the mouse pointer take the hourglass appearance.
 
-* **display(**`msg: String, is_in_queue: bool = true`**)** _void_
+* **display(** `msg: String, is_in_queue: bool = true` **)** _void_
 
   Shows `msg` in the center of the screen. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
   > Can be used as the narrator or to give instructions to players. The visual style of the node that shows this text can be modified in **DisplayBox.tscn**.
@@ -48,7 +48,7 @@ func on_interact() -> void:
 
   Makes the History popup to appear.
 
-* **show_info(**`msg: String = ''`**)** _void_
+* **show_info(** `msg: String = ''` **)** _void_
 
   Shows `msg` at the bottom-center of the screen. This is what Popochiu uses to show the name of **PopochiuClickable**s when the mouse moves over them.
 

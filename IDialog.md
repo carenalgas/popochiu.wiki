@@ -19,7 +19,7 @@ D.connect('dialog_finished', self, '_leave_room') # Calls the "_leave_room" meth
 * **active** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_. `true` if there is a dialog tree currently in excecution.
 
 # Methods
-* **show_dialog(**`script_name: String`**)** _void_
+* **show_dialog(** `script_name: String` **)** _void_
 
   Starts the **PopochiuDialog** identified with `script_name`. The dialog tree will finish when the signal `dialog_finished`, in this same script, is emitted. The list of dialogs in the ***Main dock*** shows the names you can pass to this method in order to start any of those dialog trees.
 
@@ -27,7 +27,7 @@ D.connect('dialog_finished', self, '_leave_room') # Calls the "_leave_room" meth
 
 ☝️ _Example list of dialogs for the project (in development) Tales of Unsolved Mysteries_
 
-* **show_inline_dialog(**`opts: Array`**)** _PopochiuDialogOption_
+* **show_inline_dialog(** `opts: Array` **)** _PopochiuDialogOption_
 
   Shows a list of options (like a dialog tree would do) and returns a **PopochiuDialogOption.gd** of the selected option.
 ```GDScript

@@ -37,7 +37,7 @@ func on_look() -> void:
 
 * **on_item_used(** `PopochiuInventoryItem item` **)** *void*
 
-Called when an inventory item is used on the prop. Use the ***script_name*** property of `item` to see which was used.
+Called when an inventory item is used on the prop. Use the `script_name` property of `item` to see which was used.
 > By default this calls to `.on_item_used(item)`. In case you don't overwrite this, it will use the default **PopochiuClickable.gd** ***on_item_used(item: PopochiuInventoryItem)*** call, which shows a game message.
 
 ```GDScript

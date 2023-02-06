@@ -56,15 +56,15 @@ E.text_speed_idx # The current dialog text speed
 
 # Methods
 
-* **camera_offset(**`offset: Vector2 = Vector2.ZERO, is_in_queue: bool = true`**)** _void_
+* **camera_offset(** `offset: Vector2 = Vector2.ZERO, is_in_queue: bool = true` **)** _void_
 
   Changes the main camera's `offset` (useful when zooming the camera). If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-* **camera_shake(**`strength: float = 1.0, duration: float = 1.0, is_in_queue: bool = true`**)** _void_
+* **camera_shake(** `strength: float = 1.0, duration: float = 1.0, is_in_queue: bool = true` **)** _void_
 
   Makes the camera shake with `strength` for `duration` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
-* **camera_zoom(**`target: Vector2 = Vector2.ONE, duration: float = 1.0, is_in_queue: bool = true`**)** _void_
+* **camera_zoom(** `target: Vector2 = Vector2.ONE, duration: float = 1.0, is_in_queue: bool = true` **)** _void_
 
   Changes the camera zoom. If `target` is larger than `Vector2(1, 1)` the camera will zoom out, smaller values make it zoom in. The effect will last `duration` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
@@ -80,11 +80,11 @@ E.run([
 ])
 ```
 
-* **goto_room(**`script_name: String, use_transition: bool = true`**)** _void_
+* **goto_room(** `script_name: String, use_transition: bool = true` **)** _void_
 
   Loads the room with `script_name`. `use_transition` can be used to trigger a fade out animation before loading the room, and a fade in animation once it is ready.
 
-* **play_transition(**`type: int, duration: float, is_in_queue := true`**)** _void_
+* **play_transition(** `type: int, duration: float, is_in_queue := true` **)** _void_
 
   Plays the transition `type` animation in **TransitionLayer.tscn** that last `duration` in seconds. Possible `type` values can be found in `TransitionLayer` (**TransitionLayer.gd**).
 
@@ -98,11 +98,11 @@ E.run([
 ```
 ![E play_transition](https://user-images.githubusercontent.com/4536477/168628108-662313a7-6442-40ab-a29e-45849c3b0e1b.gif)
 
-* **room_exists(**`script_name: String`**)** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_:
+* **room_exists(** `script_name: String` **)** _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_:
 
   Checks if the room with `script_name` exists in the array of rooms of Popochiu.
 
-* **run(**`instructions: Array, show_gi: bool = true`**)** _void_
+* **run(** `instructions: Array, show_gi: bool = true` **)** _void_
 
   Executes a series of `instructions` one by one. `show_gi` determines if the Graphic Interface will appear once all instructions have ran. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 
@@ -116,12 +116,12 @@ yield(E.run([
 prints('This will appear once all the instructions have run')
 ```
 
-* **run_cutscene(**`instructions: Array`**)** _void_
+* **run_cutscene(** `instructions: Array` **)** _void_
 
   Excecutes a series of `instructions` one by one **than can be skipped**. When skipped, it triggers a transition animation to give players feedback.
   > Popochiu uses the **popochiu-skip** (_Escape_ by default) in the ***InputMap*** to skip cutscenes.
 
-* **runnable(**`node: Node, method: String, params: Array = [], yield_signal: String = ''`**)** _void_
+* **runnable(** `node: Node, method: String, params: Array = [], yield_signal: String = ''` **)** _void_
 
   Makes a `method` in `node` to be able to be used in a **run** call. Method parameters can be passed with `params`, and `yield_signal` is the signal that will notify the function has been completed (so **run** can continue with the next command in the queue).
   > If **'func_comp'** is passed as `yield_signal`, then it will wait `method` to complete.
@@ -172,7 +172,7 @@ func _on_BtnPlay_pressed() -> void:
   emit_signal('clicked')
 ```
 
-* **wait(**`time: float = 1.0, is_in_queue: bool = true`**)** _void_
+* **wait(** `time: float = 1.0, is_in_queue: bool = true` **)** _void_
 
   Creates a delay timer that will last `time` seconds. If you want to use it outside a **run**, send `is_in_queue` as `false`. Can be [yield](https://docs.godotengine.org/en/stable/classes/class_%40gdscript.html#class-gdscript-method-yield).
 

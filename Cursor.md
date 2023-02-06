@@ -65,15 +65,15 @@ Cursor.set_item_cursor(I.active.texture) # Make the cursor look as the current s
 
   Hides the texture set by ***set_cursor_texture()*** and shows the default [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html).
 
-* **set_cursor(**`type: int = Type.IDLE`**)** _void_
+* **set_cursor(** `type: int = Type.IDLE` **)** _void_
 
   Changes the appearance of the cursor by one of the options (animations) defined in this class' `enum Type`.
 
-* **set_cursor_texture(**`texture: Texture`**)** _void_
+* **set_cursor_texture(** `texture: Texture` **)** _void_
 
   Assigns `texture` to a [Sprite](https://docs.godotengine.org/en/stable/classes/class_sprite.html) that will replace the default [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html) to show a texture as the cursor.
 
-* **toggle_visibility(**`is_visible: bool`**)** _void_
+* **toggle_visibility(** `is_visible: bool` **)** _void_
 
   If `is_visible` is `true` then the cursor will be visible. Otherwise it will be hidden.
 

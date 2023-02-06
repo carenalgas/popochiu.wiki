@@ -31,7 +31,7 @@ Defines the properties to use when the AudioManager wants to play the [AudioStre
 
   Changes to `pitch` the [pitch_scale](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-pitch-scale) in the audio stream that is playing the audio file of this [AudioCue](./AudioCue).
 
-* **change_stream_volume(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `volume = 0.0`**)** *void*
+* **change_stream_volume(** [float](https://docs.godotengine.org/en/stable/classes/class_float.html) `volume = 0.0` **)** *void*
 
   Changes to `volume` the [volume_db](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html#class-audiostreamplayer-property-volume-db) in the audio stream that is playing the audio file of this [AudioCue](./AudioCue).
 
