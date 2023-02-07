@@ -14,27 +14,31 @@ _TODO_.
 
 # Properties
 
+## Signals
+
+* **signal_name(** [param_type](url) `param_name` **)**. _TODO_.
+
 ## Enumerations
 
 * **Name**
 
   **FIRST_OPTION = 0** --- _TODO_.
 
-## Signals
+## Constants
 
-* **signal_name(** [param_type](url) `param_name` **)**. _TODO_.
+* **property_name** [type](url). _Default_ `default_value`. _TODO_.
 
 ## Export
 
-* **property_name** [type](url). *Default* `default_value`. _TODO_.
+* **property_name** [type](url). _Default_ `default_value`. _TODO_.
 
 ## Public
 
-* **property_name** [type](url). *Default* `default_value`. _TODO_.
+* **property_name** [type](url). _Default_ `default_value`. _TODO_.
 
 ## Private
 
-* **_property_name** [type](url). *Default* `default_value`. _TODO_.
+* **_property_name** [type](url). _Default_ `default_value`. _TODO_.
 
 
 

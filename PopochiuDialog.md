@@ -10,18 +10,14 @@ Creates dialogs with options.
 
 # Properties
 
+## Constants
+
+* **PopochiuDialogOption** [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html). *Default* `preload('PopochiuDialogOption.gd')`. Used to cast variables as [PopochiuDialogOption](./PopochiuDialogOption).
+
 ## Export
 
 * **options** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html). *Default* `[]`. Array of [PopochiuDialogOption](./PopochiuDialogOption). This are the options that are shown on screen when the dialog is running.
 * **script_name** [String](https://docs.godotengine.org/en/stable/classes/class_string.html). *Default* `''`. The identifier of the dialog used in scripts.
-
-## Public
-
-Nothing here yet.
-
-## Private
-
-Nothing here yet.
 
 
 
@@ -47,7 +43,7 @@ Nothing here yet.
 
 * **start()** *void*
 
-  Starts the dialog by showing the list of options in a menu that is rendered on the bottom of the screen. Then it yields until the `dialog_finished` signal from [IDialog](./IDialog) is triggered.
+  Starts this dialog by calling `show_dialog` in [IDialog](./IDialog) passing as argument its own `script_name`.
 
 * **stop()** *void*
 
@@ -80,3 +76,7 @@ Nothing here yet.
 * **_show_options()** *void*
 
   Emits the signal that will make this dialog options to appear on screen and connects to the `option_selected` signal on each of those [PopochiuDialogOption](./PopochiuDialogOption).
+
+* **_start()** *void*
+
+  Starts the dialog by showing the list of options in a menu that is rendered on the bottom of the screen. Then it yields until the `dialog_finished` signal from [IDialog](./IDialog) is triggered.

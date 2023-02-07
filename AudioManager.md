@@ -12,7 +12,7 @@ It is loaded as a child of **Popochiu.tscn** at run time.
 
 ## Constants
 
-* **AudioCue** [AudioCue](./AudioCue). *Default* `preload('AudioCue.gd')`. Used to cast properties as [AudioCue](./AudioCue).
+* **AudioCue** [AudioCue](./AudioCue). *Default* `preload('AudioCue.gd')`. Used to cast variables as [AudioCue](./AudioCue).
 
 ## Private
 
