@@ -12,7 +12,7 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
 ## Export
 
-* **has_player** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Indicated to Popochiu if this room should add the Playable Character to its Characters node.
+* **has_player** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Indicates Popochiu if this room should add the Player-controlled Character to its Characters node.
 * **hide_gi** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Use it to hide the graphic interface when in this room. Useful for cutscenes, splash screens and menus.
 * **limit_bottom** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `INF`. Defines the bottom (down) limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
 * **limit_left** [int](https://docs.godotengine.org/en/stable/classes/class_int.html). *Default* `INF`. Defines the left limit of the camera relative to the size of the game window. Use this on rooms that are bigger than the game window to make Popochiu know where the camera should start moving.
@@ -29,7 +29,7 @@ Rooms are the scenes in Popochiu. They can have: Walkable areas, Props, Hotspots
 
 * **_moving_character** [PopochiuCharacter](https://github.com/mapedorr/popochiu/wiki/PopochiuCharacter). The instance of the current character that is moving around the room.
 * **_nav_path** [PopochiuWalkableArea](https://github.com/mapedorr/popochiu/wiki/PopochiuWalkableArea). The active PopochiuWalkableArea that characters can move through.
-* **_path** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html). The points of the created path to follow when the playable character is moving through the room.
+* **_path** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html). The points of the created path to follow when the player-controlled character is moving through the room.
 
 
 

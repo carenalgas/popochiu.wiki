@@ -57,7 +57,7 @@ You'll need to open the PopochiuCharacter' scene in order to modify its properti
 
 * **can_move** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `true`. Whether the character can or not move.
 * **flips_when** [FlipsWhen](./PopochiuCharacter#enumerations). *Default* `FlipsWhen.NONE`. When using the `$Sprite` child to render the character, it will flip horizontally when this node moves to the left if the property is equal to `FlipsWhen.LEFT`, it will flip when moving to the right if it is equal to `FlipsWhen.RIGHT`. Set the value of this property to `FlipsWhen.NONE` if you remove the `$Sprite` child in order to use another node to render the character.
-* **follow_player** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Whether the character should follor the playable character when it moves through the room.
+* **follow_player** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Whether the character should follor the player-controlled character when it moves through the room.
 * **ignore_walkable_areas** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Whether the character ignores or not walkable areas. If `true`, the character will move to any point where players click without taking into account walkable areas.
 * **is_player** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html). *Default* `false`. Whether the character is the one controller by the player.
 * **text_color** [Color](https://docs.godotengine.org/en/stable/classes/class_color.html). *Default* `Color.white`. The color in which the dialogue lines of the character are rendered.
