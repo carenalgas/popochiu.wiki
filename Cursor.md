@@ -57,26 +57,30 @@ Cursor.set_item_cursor(I.active.texture) # Make the cursor look as the current s
 
 ## Public
 
-* **block()** _void_
+* **block()** *void*
 
   Blocks the cursor: `is_blocked = true`.
 
-* **remove_cursor_texture()** _void_
+* **remove_cursor_texture()** *void*
 
   Hides the texture set by ***set_cursor_texture()*** and shows the default [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html).
 
-* **set_cursor(** `type: int = Type.IDLE` **)** _void_
+* **scale_cursor(** [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) `factor` **)** *void*
 
-  Changes the appearance of the cursor by one of the options (animations) defined in this class' `enum Type`.
+  Scales the [Sprite](https://docs.godotengine.org/en/stable/classes/class_sprite.html) and [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html) childs of this scene to `factor`. Used by **Popochiu** when the game is scaled based on the viewport size.
 
-* **set_cursor_texture(** `texture: Texture` **)** _void_
+* **set_cursor(** [int](https://docs.godotengine.org/en/stable/classes/class_int.html) `type = Type.IDLE`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `ignore_block = false` **)** *void*
 
-  Assigns `texture` to a [Sprite](https://docs.godotengine.org/en/stable/classes/class_sprite.html) that will replace the default [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html) to show a texture as the cursor.
+  Changes the appearance of the cursor by one of the options (animations) defined in this class' `enum Type`. If `ignore_block` is `true` the cursor texture will change no matter the graphic interface is blocked (that is when, by default, the cursor texture is an hourglass).
 
-* **toggle_visibility(** `is_visible: bool` **)** _void_
+* **set_cursor_texture(** [Texture](https://docs.godotengine.org/en/stable/classes/class_texture.html) `texture`, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `ignore_block = false` **)** *void*
+
+  Assigns `texture` to a [Sprite](https://docs.godotengine.org/en/stable/classes/class_sprite.html) that will replace the default [AnimatedSprite](https://docs.godotengine.org/en/stable/classes/class_animatedsprite.html) to show a texture as the cursor. If `ignore_block` is `true` the cursor texture will change no matter the graphic interface is blocked (that is when, by default, the cursor texture is an hourglass).
+
+* **toggle_visibility(** [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) `is_visible` **)** *void*
 
   If `is_visible` is `true` then the cursor will be visible. Otherwise it will be hidden.
 
-* **unlock()** _void_
+* **unlock()** *void*
 
   Unlocks the cursor: `is_blocked = false`.
