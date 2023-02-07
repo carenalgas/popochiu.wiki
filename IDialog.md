@@ -1,6 +1,6 @@
 # Description
 
-Use it to start branching dialogs. Is the shortcut for **IDialog.gd**, and can be used (from any script) with **D** (E.g. `D.show_dialog('ChatWithGlottis')`).
+Use it to start branching dialogs. Is the shortcut for **IDialog.gd**, and can be used (from any script) with **D** (i.e. `D.show_dialog('ChatWithGlottis')` or `D.ChatWithGlottis.start()`).
 
 Some things you can do with it:
 
@@ -81,37 +81,38 @@ D.ChatWithGlottis.start()
 * **show_inline_dialog(** [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) `opts` **)** _[PopochiuDialogOption](./PopochiuDialogOption)_
 
   Shows a list of options (like a dialog tree would do) and returns a [PopochiuDialogOption](./PopochiuDialogOption) of the selected option. The IDs of this options will always be a [String](https://docs.godotengine.org/en/stable/classes/class_string.html) with text "**Opt#**" where # is a consecutive number starting at 1.
-```GDScript
-func on_interact() -> void:
-  yield(E.run([
-    C.walk_to_clicked(),
-    'Player: What should I do with this?'
-  ]), 'completed')
 
-  # This Resource is a PopochiuDialogOption.gd
-  var opt: Resource = yield(D.show_inline_dialog([
-    'Move it left',
-    'Move it right',
-    'Nothing'
-  ]), 'completed')
+  ```gdscript
+  func on_interact() -> void:
+    yield(E.run([
+      C.walk_to_clicked(),
+      'Player: What should I do with this?'
+    ]), 'completed')
 
-  # The options ID will go from 1 to the size of the options passed prefixed by Opt
-  match opt.id:
-    case 'Opt1':
-      E.run([
-        'Player: ' + opt.text,
-        'Player: Done'
-      ])
-      # TODO: Move the thing to the left
-    case 'Opt2':
-      E.run([
-        'Player: ' + opt.text,
-        'Player: Done'
-      ])
-      # TODO: Move the thing to the right
-    case 'Opt3':
-      E.run([
-        'Player: Yeah, better to leave like it is.'
-      ])
-```
-![D show_inline_dialog](https://user-images.githubusercontent.com/4536477/168792517-59d5b67e-36ce-4f82-a734-4019f7f0cab6.gif)
+    # This Resource is a PopochiuDialogOption.gd
+    var opt: Resource = yield(D.show_inline_dialog([
+      'Move it left',
+      'Move it right',
+      'Nothing'
+    ]), 'completed')
+
+    # The options ID will go from 1 to the size of the options passed prefixed by Opt
+    match opt.id:
+      case 'Opt1':
+        E.run([
+          'Player: ' + opt.text,
+          'Player: Done'
+        ])
+        # TODO: Move the thing to the left
+      case 'Opt2':
+        E.run([
+          'Player: ' + opt.text,
+          'Player: Done'
+        ])
+        # TODO: Move the thing to the right
+      case 'Opt3':
+        E.run([
+          'Player: Yeah, better to leave like it is.'
+        ])
+  ```
+  ![D show_inline_dialog](https://user-images.githubusercontent.com/4536477/168792517-59d5b67e-36ce-4f82-a734-4019f7f0cab6.gif)
