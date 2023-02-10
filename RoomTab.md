@@ -1,4 +1,4 @@
-! SCREENSHOT HERE
+![Room tab](https://user-images.githubusercontent.com/4536477/218083127-1839f745-4840-4cc9-9de9-c4ea37157d3b.png)
 
 # What can you do here?
 

@@ -33,11 +33,15 @@ Popochiu works on Godot 3.3 and later versions.
 
 Shows the Rooms, Characters, Inventory items and Dialog trees in your game. You can think of it as the hub for your project. In each group you'll see a button to create ➕ a new object for each type.
 
+You can read more about this [here](./MainTab).
+
 ## Room tab
 
 ![Room tab](https://user-images.githubusercontent.com/4536477/218083127-1839f745-4840-4cc9-9de9-c4ea37157d3b.png)
 
 Shows the Props, Hotspots, Walkable areas, Regions and Points (not working at the moment) in the Room that is being edited in the Editor. The Props, Hotspots, Walkable areas and Regions groups have a create ➕ button that will allow you to create a node of each type. The name of the room appears on the top with a blue background.
+
+You can read more about this [here](./RoomTab).
 
 ## Audio tab
 
@@ -45,21 +49,25 @@ Shows the Props, Hotspots, Walkable areas, Regions and Points (not working at th
 
 Shows the audio files in the project. Popochiu defines four categories for this: music, sound effects (sfx), voices, and graphic interface (a.k.a. UI).
 
+You can read more about this [here](./AudioTab).
+
 ## Settings
 
-![02-dock_quick_view-05-popochiu_settings](https://user-images.githubusercontent.com/4536477/216587909-ba7632e5-4f74-45e7-9fac-bd1b83bb756a.png)
+![Settings](https://user-images.githubusercontent.com/4536477/216587909-ba7632e5-4f74-45e7-9fac-bd1b83bb756a.png)
 
 Allows you to change properties related to the game behavior.
 
 You can edit this properties by clicking the **Settings** button in the footer of the Popochiu dock:
 
-![02-dock_quick_view-06-settings_button](https://user-images.githubusercontent.com/4536477/218083183-52f612c3-1a2b-4f6b-bb7a-fe51b452c3b8.png)
+![Settings button](https://user-images.githubusercontent.com/4536477/218083183-52f612c3-1a2b-4f6b-bb7a-fe51b452c3b8.png)
+
+You can read more about this [here](./Settings).
 
 
 
 # Popochiu core (quick view)
 
-When scripting, Popochiu gives you access to functions that will help you to make an adventure game. Those functions are split between Engine (**E**), Character (**C**), Inventory (**I**), Dialog (**D**), Audio (**A**), Graphic interface (**G**), and Cursor (**Cursor**). The letters are the names you have to use when writting code. Those are Singleton classes you can use in any script.
+When scripting, Popochiu gives you access to functions that will help you to make an adventure game. Those functions are split between Engine ([E](./Popochiu)), Room ([R](./IRoom)), Character ([C](./ICharacter)), Inventory ([I](./IInventory)), Dialog ([D](./IDialog)), Audio ([A](./IAudio)), Graphic interface ([G](./IGraphicInterface)), and Cursor ([Cursor](./Cursor)). The letters are the names you have to use when writting code. Those are Singleton classes you can use in any script.
 
 **Let's see examples of each one:**
 

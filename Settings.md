@@ -1,9 +1,9 @@
-![02-dock_quick_view-05-popochiu_settings](https://user-images.githubusercontent.com/4536477/216587909-ba7632e5-4f74-45e7-9fac-bd1b83bb756a.png)
+![Settings](https://user-images.githubusercontent.com/4536477/216587909-ba7632e5-4f74-45e7-9fac-bd1b83bb756a.png)
 
 # What can you do here?
 
 - **Graphic Interface**: Drag or load a `.tscn` file here to replace the default graphic interface of the plugin. ⚠️ If you do so, you'll have to build ALL the interface. You can connect to signals in [G](./IGraphicInterface) to know when a component of the UI is requested.
-- **Transition Layer**: Drag or load a `.tscn` file here to replace the default graphic interface of the plugin.
+- **Transition Layer**: Drag or load a `.tscn` file here to replace the default scene that will handle transitions.
 - **Skip Cutscene Time**: Define the time it will take to skip a cutscene when players press ESC.
 - **Text Speeds**: The options to set text speeds. This are in seconds, and represent how long it will take for each character to appear.
   > Players can switch between this values while playing
