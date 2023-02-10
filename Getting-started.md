@@ -25,22 +25,23 @@ Popochiu works on Godot 3.3 and later versions.
 
 # Popochiu dock (quick view)
 
-![01-installation-first_time_dock](https://user-images.githubusercontent.com/4536477/216589214-03ff1bb5-c946-42c9-89f6-2e10462f3fe2.png)
+![First time](https://user-images.githubusercontent.com/4536477/216589214-03ff1bb5-c946-42c9-89f6-2e10462f3fe2.png)
 
 ## Main tab
-![Popochiu Main tab](https://user-images.githubusercontent.com/4536477/165510846-987e071b-904b-4be6-bb59-105c3eeac8c4.png)
+
+![Main tab](https://user-images.githubusercontent.com/4536477/218082858-23592bba-7d49-4bd5-87eb-41643585730e.png)
 
 Shows the Rooms, Characters, Inventory items and Dialog trees in your game. You can think of it as the hub for your project. In each group you'll see a button to create ➕ a new object for each type.
 
 ## Room tab
 
-![Popochiu Room tab](https://user-images.githubusercontent.com/4536477/165951991-02780465-2f0f-417d-9aa3-bec73f3097fa.png)
+![Room tab](https://user-images.githubusercontent.com/4536477/218083127-1839f745-4840-4cc9-9de9-c4ea37157d3b.png)
 
 Shows the Props, Hotspots, Walkable areas, Regions and Points (not working at the moment) in the Room that is being edited in the Editor. The Props, Hotspots, Walkable areas and Regions groups have a create ➕ button that will allow you to create a node of each type. The name of the room appears on the top with a blue background.
 
 ## Audio tab
 
-![dock_quick_view-tab_audio](https://user-images.githubusercontent.com/4536477/165959875-4c52852e-2b0e-48bf-9456-6c26dc108fba.png)
+![Audio tab](https://user-images.githubusercontent.com/4536477/218083145-bd66b198-d7f2-4ddb-a555-b7cf771d5750.png)
 
 Shows the audio files in the project. Popochiu defines four categories for this: music, sound effects (sfx), voices, and graphic interface (a.k.a. UI).
 
@@ -52,7 +53,7 @@ Allows you to change properties related to the game behavior.
 
 You can edit this properties by clicking the **Settings** button in the footer of the Popochiu dock:
 
-![02-dock_quick_view-06-settings_button](https://user-images.githubusercontent.com/4536477/216588846-cd42c481-6389-48ab-b2af-f8d96f696130.png)
+![02-dock_quick_view-06-settings_button](https://user-images.githubusercontent.com/4536477/218083183-52f612c3-1a2b-4f6b-bb7a-fe51b452c3b8.png)
 
 
 
