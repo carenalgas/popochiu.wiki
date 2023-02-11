@@ -5,7 +5,7 @@
   * [The dock (quick view)](./Getting-started#popochiu-dock-quick-view)
   * [The core (quick view)](./Getting-started#popochiu-core-quick-view)
 * [Popochiu dock](./Popochiu-dock)
-  * [Main tab](./MainTab)
+  * [Main tab](./Main-tab)
   * [Room tab](./RoomTab)
   * [Audio tab](./AudioTab)
   * [Settings](./Settings)

@@ -72,7 +72,7 @@ D.ChatWithGlottis.start()
 
 * **show_dialog(** [String](https://docs.godotengine.org/en/stable/classes/class_string.html) `script_name` **)** _void_
 
-  Starts the [PopochiuDialog](./PopochiuDialog) identified with `script_name`. The dialog tree will finish when the signal `dialog_finished`, in this script, is emitted. The list of dialogs in the [Main tab](https://github.com/mapedorr/popochiu/wiki/MainTab) shows the names you can pass to this method in order to start any of those dialog trees.
+  Starts the [PopochiuDialog](./PopochiuDialog) identified with `script_name`. The dialog tree will finish when the signal `dialog_finished`, in this script, is emitted. The list of dialogs in the [Main tab](https://github.com/mapedorr/popochiu/wiki/Main-tab) shows the names you can pass to this method in order to start any of those dialog trees.
 
   ![idialog-dialog_script_names](https://user-images.githubusercontent.com/4536477/168791094-36abc4a4-90df-4e6b-8bb4-9ef52a292d87.png)
 

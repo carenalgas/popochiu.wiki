@@ -4,7 +4,7 @@
 
 - **Graphic Interface**: Drag or load a `.tscn` file here to replace the default graphic interface of the plugin. ⚠️ If you do so, you'll have to build ALL the interface. You can connect to signals in [G](./IGraphicInterface) to know when a component of the UI is requested.
 - **Transition Layer**: Drag or load a `.tscn` file here to replace the default scene that will handle transitions.
-- **Skip Cutscene Time**: Define the time it will take to skip a cutscene when players press ESC.
+- **Skip Cutscene Time**: Define the time it will take to skip a cutscene (`E.run_cutscene([])`) when players press ESC.
 - **Text Speeds**: The options to set text speeds. This are in seconds, and represent how long it will take for each character to appear.
   > Players can switch between this values while playing
 - **Auto Continue Text**: Wheter the texts will continue to the next one once their animation finishes, or if players will have to press click to do so.

@@ -33,7 +33,7 @@ Popochiu works on Godot 3.3 and later versions.
 
 Shows the Rooms, Characters, Inventory items and Dialog trees in your game. You can think of it as the hub for your project. In each group you'll see a button to create ➕ a new object for each type.
 
-You can read more about this [here](./MainTab).
+You can read more about this [here](./Main-tab).
 
 ## Room tab
 
