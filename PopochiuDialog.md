@@ -4,7 +4,7 @@
 
 Inherits [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html).
 
-Creates dialogs with options.
+Branching dialogs that show options for players to select and trigger actions.
 
 
 

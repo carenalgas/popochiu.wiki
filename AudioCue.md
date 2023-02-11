@@ -2,7 +2,7 @@
 
 Inherits [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html).
 
-Defines the properties to use when the AudioManager wants to play the [AudioStream](https://docs.godotengine.org/en/stable/classes/class_audiostream.html) linked to this object.
+Audio clips (music or sounds) that can be played, faded, or stopped. Defines the properties to use when the AudioManager wants to play the [AudioStream](https://docs.godotengine.org/en/stable/classes/class_audiostream.html) linked to this object.
 
 
 

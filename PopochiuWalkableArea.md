@@ -4,7 +4,7 @@
 
 Inherits from [Navigation2D](https://docs.godotengine.org/en/stable/classes/class_navigation2d.html).
 
-Rooms are the main scenes of each project.
+The areas where characters can move.
 
 
 
