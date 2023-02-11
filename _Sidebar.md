@@ -7,7 +7,7 @@
 * [Popochiu dock](./Popochiu-dock)
   * [Main tab](./Main-tab)
   * [Room tab](./Room-tab)
-  * [Audio tab](./AudioTab)
+  * [Audio tab](./Audio-tab)
   * [Settings](./Settings)
 * [Singletons](./Singletons)
   * [Popochiu (E)](./Popochiu)

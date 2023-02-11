@@ -2,5 +2,5 @@
 
 * [Main tab](./Main-tab)
 * [Room tab](./Room-tab)
-* [Audio tab](./AudioTab)
+* [Audio tab](./Audio-tab)
 * [Settings](./Settings)

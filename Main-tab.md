@@ -2,21 +2,42 @@
 
 
 
+# Things to know
+
+Popochiu uses four main Objects:
+
+### Rooms
+
+Are the scenes of the game. Here is where characters can move. You can use them to build other scenes like: the main menu, a splash screen, and so on.
+
+### Characters
+
+Antthing that can talk, walk, move between rooms, etc.
+
+### Inventory items
+
+Items that can be collected and used on other objects (like props, hotspots, characters, other inventory items).
+
+### Dialogs
+
+Branching dialogs that show options for players to select and trigger actions.
+
+
 # What can you do here?
 
 Here you will be able to see, create and delete the Rooms, Characters, Inventory items and Dialog trees of your game.
 
 Click the name of the row to go to the folder (in the **FileSystem** dock) where the files for its Object are stored.
 
-In each row you can use the following buttons to:
+In each row you will see the following buttons:
 
 ![Main tab row buttons](./images/main_tab-row_buttons.png)
 
 - 🎬 Opens the Object's scene in the Editor,
 - 📜 opens its script,
-- 📦 opens its `Resource` file in the **Inspector** (variables set as `export` in the ⚙️ **State script** will show here),
+- 📦 opens its [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) file in the **Inspector** (variables set as `export` in the ⚙️ **State script** will show here),
 - ⚙️ opens the **State script** of the Object (where you define the properties to store, or load, when saving, or loading, the game),
-- 🚦 and shows the context menu for this Object.
+- 🚦 and the three-vertical-dots button shows the context menu for this Object.
 
 
 

@@ -10,7 +10,7 @@ Popochiu works on Godot 3.3 and later versions.
 5. Click on _**Create & Edit**_. The Editor will open.
 
 ### Get Popochiu
-[![Popochiu itch.io](https://user-images.githubusercontent.com/4536477/216588139-81f03d4c-dfed-4d60-90a0-61822c795381.png)](https://mapedorr.itch.io/popochiu)
+[![Popochiu itch.io](./images/getting_started-itch_cover.png)
 1. Download **Popochiu** from its [itch.io page](https://mapedorr.itch.io/popochiu). Or directly from [here](https://github.com/mapedorr/popochiu/archive/refs/heads/main.zip).
 2. Unzip the file and copy the **addons** folder into your project's folder.
    > If you don't know where your project is, right-click the _**res://**_ folder in the **FileSystem** dock and then select _**Open in File Manager**_.
@@ -23,9 +23,22 @@ Popochiu works on Godot 3.3 and later versions.
 ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ \( o )3(o)/ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
 ```
 
+# Popochiu Objects
+
+- ![Room icon](./images/icon_room-trimmed.png) **Rooms**: Are the scenes of the game. Here is where characters can move. You can use them to build other scenes like: main menu, a splash screen, logo, and so on.
+  - ![Prop icon](./images/icon_prop-trimmed.png) **Props**: The visual Objects in the room, including background and foreground. They can have interaction.
+  - ![Hotspot icon](./images/icon_hotspot-trimmed.png) **Hotspots**: Clickable areas in the room.
+  - ![Walkable area icon](./images/icon_walkable_area-trimmed.png) **Walkable areas**: The areas where characters can move.
+  - ![Region icon](./images/icon_region-trimmed.png) **Regions**: Areas that can trigger events when the player walks on them.
+  - ![Point icon](./images/icon_point-trimmed.png) **Points**: Named [Position2D](https://docs.godotengine.org/en/stable/classes/class_position2d.html) that can be easily accessed in scripts (i.e. to make characters move to them).
+- ![Character icon](./images/icon_character-trimmed.png) **Characters**: Antthing that can talk, walk, move between rooms, etc.
+- ![Inventory item icon](./images/icon_inventory_item-trimmed.png) **Inventory items**: Items that can be collected and used on other objects (like props, hotspots, characters, other inventory items).
+- ![Dialog icon](./images/icon_dialog-trimmed.png) **Dialogs**: Branching dialogs that show options for players to select and trigger actions.
+- **AudioCues**: Audio clips (music or sounds) that can be played, faded, or stopped. You can modify their properties to alter how they sound. They are grouped in: music, sound effects, voices, and graphic interface (UI).
+
 # Popochiu dock (quick view)
 
-![First time](https://user-images.githubusercontent.com/4536477/216589214-03ff1bb5-c946-42c9-89f6-2e10462f3fe2.png)
+![First time](./images/getting_started-popochiu_dock.png)
 
 ## Main tab
 
@@ -49,17 +62,17 @@ You can read more about this [here](./Room-tab).
 
 Shows the audio files in the project. Popochiu defines four categories for this: music, sound effects (sfx), voices, and graphic interface (a.k.a. UI).
 
-You can read more about this [here](./AudioTab).
+You can read more about this [here](./Audio-tab).
 
 ## Settings
 
-![Settings](https://user-images.githubusercontent.com/4536477/216587909-ba7632e5-4f74-45e7-9fac-bd1b83bb756a.png)
+![Settings](./images/settings.png)
 
 Allows you to change properties related to the game behavior.
 
 You can edit this properties by clicking the **Settings** button in the footer of the Popochiu dock:
 
-![Settings button](https://user-images.githubusercontent.com/4536477/218083183-52f612c3-1a2b-4f6b-bb7a-fe51b452c3b8.png)
+![Settings button](./images/getting_started-settings_button.png)
 
 You can read more about this [here](./Settings).
 
