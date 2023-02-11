@@ -1,3 +1,5 @@
+These are the main classes Popochiu uses to define the Objects used during the game for players to interact with it.
+
 - [PopochiuClickable](./PopochiuClickable) - Base class of the objects which players interact with inside rooms: Props, Hotspots and characters.
 - [PopochiuRoom](./PopochiuRoom) - Rooms are the scenes in Popochiu.
   - [PopochiuWalkableArea](./PopochiuWalkableArea) - The areas where characters can move.

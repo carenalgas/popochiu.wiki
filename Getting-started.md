@@ -68,7 +68,7 @@ You can read more about this [here](./Audio-tab).
 
 ![Settings](./images/settings.png)
 
-Allows you to change properties related to the game behavior.
+Allows you to modify properties related to the game behavior.
 
 You can edit this properties by clicking the **Settings** button in the footer of the Popochiu dock:
 
