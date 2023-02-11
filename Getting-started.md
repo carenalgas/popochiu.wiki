@@ -29,7 +29,7 @@ Popochiu works on Godot 3.3 and later versions.
 
 ## Main tab
 
-![Main tab](https://user-images.githubusercontent.com/4536477/218082858-23592bba-7d49-4bd5-87eb-41643585730e.png)
+![Main tab](./images/main_tab.png)
 
 Shows the Rooms, Characters, Inventory items and Dialog trees in your game. You can think of it as the hub for your project. In each group you'll see a button to create ➕ a new object for each type.
 
@@ -37,15 +37,15 @@ You can read more about this [here](./Main-tab).
 
 ## Room tab
 
-![Room tab](https://user-images.githubusercontent.com/4536477/218083127-1839f745-4840-4cc9-9de9-c4ea37157d3b.png)
+![Room tab](./images/room_tab.png)
 
 Shows the Props, Hotspots, Walkable areas, Regions and Points (not working at the moment) in the Room that is being edited in the Editor. The Props, Hotspots, Walkable areas and Regions groups have a create ➕ button that will allow you to create a node of each type. The name of the room appears on the top with a blue background.
 
-You can read more about this [here](./RoomTab).
+You can read more about this [here](./Room-tab).
 
 ## Audio tab
 
-![Audio tab](https://user-images.githubusercontent.com/4536477/218083145-bd66b198-d7f2-4ddb-a555-b7cf771d5750.png)
+![Audio tab](./images/audio_tab.png)
 
 Shows the audio files in the project. Popochiu defines four categories for this: music, sound effects (sfx), voices, and graphic interface (a.k.a. UI).
 

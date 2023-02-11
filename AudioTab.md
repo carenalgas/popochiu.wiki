@@ -1,4 +1,4 @@
-![Audio tab](https://user-images.githubusercontent.com/4536477/218083145-bd66b198-d7f2-4ddb-a555-b7cf771d5750.png)
+![Audio tab](./images/audio_tab.png)
 
 # What can you do here?
 

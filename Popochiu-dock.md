@@ -1,6 +1,6 @@
 # To do
 
 * [Main tab](./Main-tab)
-* [Room tab](./RoomTab)
+* [Room tab](./Room-tab)
 * [Audio tab](./AudioTab)
 * [Settings](./Settings)
