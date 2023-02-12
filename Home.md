@@ -1,4 +1,4 @@
-![cover](https://github.com/mapedorr/popochiu/blob/main/repo_imgs/popochiu_hero.png "Popochiu")
+![cover](./images/home_cover.png "Popochiu")
 
 **Popochiu is a Godot addon for creating 2D point n' click and graphic adventure games.**
 
