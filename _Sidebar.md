@@ -40,5 +40,5 @@
   * [Character](./Character)
   * [InventoryItem](./InventoryItem)
   * [Dialog](./Dialog)
-* [Contributing](./Contributing.md)
-  * [Coding guidelines](./Coding-guidelines.md)
+* [Contributing](./Contributing)
+  * [Coding guidelines](./Coding-guidelines)
