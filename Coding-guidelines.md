@@ -97,7 +97,7 @@ func _on_create_pressed() -> void:
 
 ## Code order
 
-```gdscript
+```
 01. tool
 02. class_name
 03. extends
