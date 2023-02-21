@@ -1,10 +1,13 @@
 # Complete example
 
+The coding guidelines used in the project are based on the [GDQuest GDScript guidelines](https://gdquest.gitbook.io/gdquests-guidelines/godot-gdscript-guidelines) and [Godot's GDScript style guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html).
+
 ```gdscript
-# A brief description of the class's role and functionality.
+# Example class of coding guidelines.
 #
-# A longer description if needed, possibly of multiple paragraphs. Properties and method names
-# should be in backticks like so: `_process`, `x` etc.
+# This fake GDScript class shows how the code in most of the Popochiu scripts
+# is ordered and written.
+tool
 class_name PopochiuCodeGuidelines
 extends Node
 
@@ -17,37 +20,78 @@ enum Types {
 	DIALOG,
 }
 
-const SaveLoad := preload('res://addons/Popochiu/Engine/Others/PopochiuSaveLoad.gd')
+const PopochiuClickable := preload('res://addons/Popochiu/Engine/Objects/Clickable/PopochiuClickable.gd')
 
 export var is_clickable := true
+export var object_name := '' setget set_object_name
 
 var cutscene_skipped := false
+var hovered: PopochiuClickable = PopochiuClickable.new() setget set_hovered, get_hovered
 
 # Private variables and methods start with _
 var _shake_timer := 0.0
 var _is_camera_shaking := false
+var _config := ConfigFile.new()
+var _hovered_queue := []
+
+onready var btn_create: Button = find_node('BtnCreate')
+onready var creation_popup: Popup = find_node('Loading')
 
 
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ GODOT ░░░░
 func _ready() -> void:
 	_config = PopochiuResources.get_data_cfg()
+	btn_create.connect('pressed', self, '_on_create_pressed')
+
 
 func _process(delta: float) -> void:
 	if _is_camera_shaking:
 		_shake_timer -= delta
+
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_released('popochiu-skip'):
 		cutscene_skipped = true
 
 
+# ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ VIRTUAL ░░░░
+func on_click() -> void:
+	pass
+
+
+func on_right_click() -> void:
+	pass
+
+
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ PUBLIC ░░░░
 func wait(time := 1.0, is_in_queue := true) -> void:
 	if is_in_queue: yield()
+
 	if cutscene_skipped:
 		yield(get_tree(), 'idle_frame')
+		
 		return
+	
 	yield(get_tree().create_timer(time), 'timeout')
+
+
+# ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ SET & GET ░░░░
+func set_hovered(value: PopochiuClickable) -> void:
+	hovered = value
+	
+	if not hovered:
+		G.show_info()
+
+
+func get_hovered() -> PopochiuClickable:
+	return null if _hovered_queue.empty() else _hovered_queue[-1]
+
+
+
+# ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ PRIVATE ░░░░
+func _on_create_pressed() -> void:
+	creation_popup.popup_centered_minsize(Vector2(640, 360))
+
 ```
 
 
