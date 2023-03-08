@@ -7,11 +7,15 @@ The coding guidelines used in the project are based on the [GDQuest GDScript gui
 #
 # This fake GDScript class shows how the code in most of the Popochiu scripts
 # is ordered and written.
+# Group things according to the Code order section.
 tool
+# Use PascalCase for class and node names
 class_name PopochiuCodeGuidelines
 extends Node
 
+# Use the past tense to name signals
 signal game_loaded(data)
+signal ui_requested
 
 enum Types {
 	ROOM,
@@ -19,19 +23,31 @@ enum Types {
 	INVENTORY_ITEM,
 	DIALOG,
 }
+enum FlipsWhen { NONE, MOVING_RIGHT, MOVING_LEFT }
 
-const PopochiuClickable := preload('res://addons/Popochiu/Engine/Objects/Clickable/PopochiuClickable.gd')
+# Use SNAKE_CASE (in uppercase) when defining constants
+const STAT_TEMPLATE := "%s: %d%%"
+# Keep individual lines of code under 100 characters. If you can, try to keep
+# lines under 80 characters
+const PLAYER_CHARACTER_ICON :=\
+preload('res://addons/Popochiu/icons/player_character.png')
+# Use PascalCase when loading a class into a constant (or a variable)
+const PopochiuClickable :=\
+preload('res://addons/Popochiu/Engine/Objects/Clickable/PopochiuClickable.gd')
 
 export var is_clickable := true
 export var object_name := '' setget set_object_name
 
-var cutscene_skipped := false
-var hovered: PopochiuClickable = PopochiuClickable.new() setget set_hovered, get_hovered
+# Whenever you can use static typing when defining variables and method
+# parameters
+var is_cutscene_skipped := false
+var hovered: PopochiuClickable = null setget set_hovered, get_hovered
 
-# Private variables and methods start with _
-var _shake_timer := 0.0
-var _is_camera_shaking := false
+# Private variables and methods start with underscore: _
+#   > It will also apply to virtual methods from Popochiu 2.0 onwards
 var _config := ConfigFile.new()
+var _is_camera_shaking := false
+var _shake_timer := 0.0
 var _hovered_queue := []
 
 onready var btn_create: Button = find_node('BtnCreate')
@@ -39,11 +55,15 @@ onready var creation_popup: Popup = find_node('Loading')
 
 
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ GODOT ░░░░
+# Surround functions with two blank lines
 func _ready() -> void:
 	_config = PopochiuResources.get_data_cfg()
+	
 	btn_create.connect('pressed', self, '_on_create_pressed')
 
-
+	_do_the_private_thing()
+#     blank line 1   \ ( u.u)>
+#     blank line 2   <(u.u ) /
 func _process(delta: float) -> void:
 	if _is_camera_shaking:
 		_shake_timer -= delta
@@ -51,7 +71,7 @@ func _process(delta: float) -> void:
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_released('popochiu-skip'):
-		cutscene_skipped = true
+		is_cutscene_skipped = true
 
 
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ VIRTUAL ░░░░
@@ -67,12 +87,18 @@ func on_right_click() -> void:
 func wait(time := 1.0, is_in_queue := true) -> void:
 	if is_in_queue: yield()
 
-	if cutscene_skipped:
+	if is_cutscene_skipped:
 		yield(get_tree(), 'idle_frame')
 		
 		return
 	
 	yield(get_tree().create_timer(time), 'timeout')
+
+
+# Declare the return type of functions whenever you can
+func do_something() -> bool:
+	prints('I have to do something')
+	return true
 
 
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ SET & GET ░░░░
@@ -92,6 +118,11 @@ func get_hovered() -> PopochiuClickable:
 func _on_create_pressed() -> void:
 	creation_popup.popup_centered_minsize(Vector2(640, 360))
 
+
+func _do_the_private_thing() -> void:
+	prints('Shhhhhhhh', '...', 'This is stupid!')
+
+
 ```
 
 
@@ -110,18 +141,26 @@ func _on_create_pressed() -> void:
 09. private variables
 10. onready variables
 
+
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ GODOT ░░░░
 11. Godot built-in methods
+
 
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ VIRTUAL ░░░░
 12. Virtual methods
 
+
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ PUBLIC ░░░░
 13. Public methods
+
 
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ SET & GET ░░░░
 14. Setters and getters
 
+
 # ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ PRIVATE ░░░░
 15. Private methods
+
+
+16. Subclasses
 ```
