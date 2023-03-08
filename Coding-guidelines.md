@@ -26,7 +26,7 @@ enum Types {
 enum FlipsWhen { NONE, MOVING_RIGHT, MOVING_LEFT }
 
 # Use SNAKE_CASE (in uppercase) when defining constants
-const STAT_TEMPLATE := "%s: %d%%"
+const SELECTED_FONT_COLOR := Color('706deb')
 # Keep individual lines of code under 100 characters. If you can, try to keep
 # lines under 80 characters
 const PLAYER_CHARACTER_ICON :=\
@@ -163,4 +163,25 @@ func _do_the_private_thing() -> void:
 
 
 16. Subclasses
+```
+
+## File naming
+
+For naming scene, resource and script files, use PascalCase:
+
+```
+PopochiuClickable.gd
+AnimationPlayerInspectorDock.gd
+AnimationPlayerInspectorDock.tscn
+RoomHouseState.tres
+```
+
+> This will change in Popochiu 2.0. There we'll use snake_case instead :D .
+
+Use snake_case when naming other type of files:
+
+```
+icon_room.png
+icon_walkable_area.png
+monkey_island_1991.ttf
 ```
