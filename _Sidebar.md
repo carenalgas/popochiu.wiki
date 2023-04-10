@@ -9,6 +9,8 @@
   * [Room tab](./Room-tab)
   * [Audio tab](./Audio-tab)
   * [Settings](./Settings)
+* [Editor tools](./EditorTools)
+  * [Aseprite Importer](/EditorTools#aseprite-importer)
 * [Singletons](./Singletons)
   * [Popochiu (E)](./Popochiu)
   * [IRoom (R)](./IRoom)
