@@ -45,31 +45,44 @@ The plugin allows you to set a single source file at a time, so if you have mult
 
 ## Importer settings
 
-The Aseprite Importer exposes its configuration in the **Popochiu -> Import** section of the **Project Settings**.
+The Aseprite Importer exposes its configuration under the **Popochiu -> Import** sections in both the **Editor Settings** and the **Project Settings**.
 
-![Aseprite importer settings](./images/aseprite_importer-settings.png "Aseprite importer settings")
+### Editor Settings
 
-### Command Path
+Among the Editor Settings contain those configurations that may change between team members local development environment, like the Aseprite command path, or that have no meaning at project-level.
+
+![Editor Settings](./images/aseprite_importer-settings-es.png "Editor Settings")
+
+> **Note**: In Popochiu 1.x, all the settings are "Project Settings". If you're working with 1.x release on Godot 3, you can find the following settings under the next section.
+
+#### Command Path
 
 This is the single most important setting to make the plugin work. On Windows, this field **must** contain the full path to Aseprite executable (having the command in `PATH` won't work due to some Godot limitations on command execution under Windows). In *nix systems (Linux and MacOS), you can choose to provide the Aseprite command (if in `PATH`) or the full path, as you prefer.  
 Anyways the plugin will check for the correct execution of the command before initializing itself. If something goes wrong, the output panel will give useful information to fix the problem.
 
-### Import Animation by Default
+#### Remove JSON file
+
+When Aseprite is invoked by the importing procedure, it generates a JSON file with metadata that is necessary to complete the job. This file is then useless and can be safely erased, most of all if you are versioning your code (you are, aren't you?!). If for some reason you want to keep the output file, just unflag this setting.
+
+### Project Settings
+
+Among the Project Settings you'll find settings more pertaining the project, thay you may want to share with your team. They mostly impact the importing workflow, setting sensible defaults for each instance of the plugin.
+
+![Project Settings](./images/aseprite_importer-settings-ps.png "Project Settings")
+
+> **Note**: since Godot 4, Project Settings have an "Advanced Settings" filter. Plugins can't declare their settings as _basic_, so please make sure you have the upper left toggle _activated_ or you won't see Popochiu's settings section.
+
+#### Import Animation by Default
 
 When the source file is scanned, a list of the contained tags is populated. For each element in the list, you can choose if you want that tag imported or not. This is useful if you have half-baked animations or reference tags of some sort. When this setting is flagged, all new animations in the list will be automatically flagged as "to be imported". When this setting is off, they will be flagged as "not to be imported".
 
-### Loop Animation by Default
+#### Loop Animation by Default
 
 When the source file is scanned, a list of the contained tags is populated. For each element in the list, you can choose if you want that animation to loop or if it has to be run a single time. Animations like talk or walk are usually looping, but animations specific for cutscenes or special cases may be single runs. When this setting is flagged, all new animations in the list will be automatically flagged as "looping". When this setting is off, they will be flagged as "non-looping".
 
-### Wipe old Animations
+#### Wipe old Animations
 
 This is the default value for the option with the same name that appears in the importer interface (see below for more information). Set this as you prefer so you don't have to do it all the times, depending on your workflow.
-
-
-### Remove JSON file
-
-When Aseprite is invoked by the importing procedure, it generates a JSON file with metadata that is necessary to complete the job. This file is then useless and can be safely erased, most of all if you are versioning your code (you are, aren't you?!). If for some reason you want to keep the output file, just unflag this setting.
 
 ## Importer interface
 
