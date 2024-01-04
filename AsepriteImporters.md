@@ -3,7 +3,7 @@
 These tools enable a smooth workflow for the creation of graphical elements in the game.  
 The main goal is to integrate with Aseprite in a way that promotes quick iterations, starting from a visual draft and evolving game scripting and graphics together as things take shape.
 
-Importers are available for [Characters](./PopochiuCharacter.md) and [Rooms](./PopochiuRoom.md], allowing an almost one-click creation of the complete room structure.
+Importers are available for [Characters](./PopochiuCharacter.md) and [Rooms](./PopochiuRoom.md), allowing an almost one-click creation of the complete room structure.
 
 Next releases will introduce an Importer for [Inventory items](./PopochiuInventoryItem.md) too.
 
@@ -14,7 +14,7 @@ The plugin works by reading [tags](https://www.aseprite.org/docs/tags/) from a p
 The result of the process differs depending on the target object type:
 
 * For **Characters**, every tag represents a specific animation (ex. the talk animation), and when applicable, the animation direction (ex. up, down, left or right). So in a typical project of medium size, there will be specific tags for _talk up_, _talk down_, _walk left_, _walk right_, and so on, plus very specific tags for special cutscene animations (_eat multifolded pizza_, _brush alien dog hair_, _jump across cakes chasm_, etc).
-* For **Rooms**, every tag represents a [Prop](./PopochiuProp.md] and for each tag, a new prop with its own animation is created and populated by the appropriate animation (or sprite). Background and foreground elements are props, of course, and it will be possible to configure each prop visibility and clickability at import.
+* For **Rooms**, every tag represents a [Prop](./PopochiuProp.md) and for each tag, a new prop with its own animation is created and populated by the appropriate animation (or sprite). Background and foreground elements are props, of course, and it will be possible to configure each prop visibility and clickability at import.
 
 Despite having slightly different outputs, the structure of a Character's or Room's Aseprite source file is basically the same.  
 Let's see examples for both.
