@@ -10,7 +10,7 @@
   * [Audio tab](./Audio-tab)
   * [Settings](./Settings)
 * [Editor tools](./EditorTools)
-  * [Aseprite Importers](/AsepriteImporters)
+  * [Aseprite Importers](./AsepriteImporters)
 * [Singletons](./Singletons)
   * [Popochiu (E)](./Popochiu)
   * [IRoom (R)](./IRoom)
