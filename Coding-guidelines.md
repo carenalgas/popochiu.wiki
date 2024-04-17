@@ -8,7 +8,7 @@ The coding guidelines used in the project are based on the [GDQuest GDScript gui
 # This fake GDScript class shows how the code in most of the Popochiu scripts
 # is ordered and written.
 # Group things according to the Code order section.
-tool
+@tool
 # Use PascalCase for class and node names
 class_name PopochiuCodeGuidelines
 extends Node
